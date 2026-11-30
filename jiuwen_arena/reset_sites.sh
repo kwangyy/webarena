@@ -29,9 +29,9 @@ remote() { ssh -o BatchMode=yes -o ConnectTimeout=15 "$SSH_TARGET" "$@"; }
 # until its base URL is set, so it never answers 200 before that step.
 # host=the name to ask for: once a Magento's base URL is set, it redirects every other host
 # name (localhost included) to that one, so the check after setup uses the public name.
-wait_ok() {  # name port max_seconds [any|exact] [host]
+wait_ok() {  # name port max_seconds [any|exact] [host] [path]
     remote "for i in \$(seq 1 \$(( $3 / 5 ))); do
-                c=\$(curl -s -o /dev/null -w '%{http_code}' http://${5:-localhost}:$2/ || true)
+                c=\$(curl -s -o /dev/null -w '%{http_code}' http://${5:-localhost}:$2${6:-/} || true)
                 { [ \"\$c\" = 200 ] || { [ '${4:-}' = any ] && [ \"\$c\" != 000 ]; }; } && { echo '$1 up (http 200) after ~'\$((i*5))'s'; exit 0; }
                 sleep 5
             done; echo '$1 NOT up after $3 s (last http '\$c')'; exit 1"
@@ -74,10 +74,13 @@ for site in "$@"; do
             ;;
         gitlab)
             replace gitlab -d -p 8023:8023 gitlab-populated-final-port8023 /opt/gitlab/embedded/bin/runsvdir-start
-            remote "docker exec gitlab update-permissions &&
+            # GitLab needs its services up (about 1-5 min) before the external URL can be set: wait for the
+            # container's own health check, then set the URL and reconfigure (tested 2026-11-27, ~3 min).
+            remote "for i in \$(seq 1 120); do [ \"\$(docker inspect -f '{{.State.Health.Status}}' gitlab)\" = healthy ] && break; sleep 10; done
+                    docker exec gitlab update-permissions >/dev/null &&
                     docker exec gitlab sed -i \"s|^external_url.*|external_url 'http://$HOST:8023'|\" /etc/gitlab/gitlab.rb &&
-                    docker exec gitlab gitlab-ctl reconfigure"
-            wait_ok gitlab 8023 900
+                    docker exec gitlab gitlab-ctl reconfigure >/dev/null && echo 'gitlab reconfigured'"
+            wait_ok gitlab 8023 900 exact "$HOST" /explore
             ;;
         *)
             echo "unknown site: $site (forum, shopping, shopping_admin, gitlab)" >&2
