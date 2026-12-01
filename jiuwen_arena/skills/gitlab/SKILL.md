@@ -15,6 +15,11 @@ description: Guide to the GitLab site (port 8023): which repo a name means, issu
 - An issue list's URL has a slash after `issues` and before the parameters: `.../-/issues/?label_name[]=help%20wanted`, not `.../-/issues?label_name[]=...`. When you type or edit an issue-list URL yourself, always write `/-/issues/?`.
 - For "the most recent" issues, sort the list by created date, newest first, with the list's sort control, so that the URL has `sort=created_date`. Do not stop on the unsorted list, even if it looks the same.
 
+## Radio buttons and checkboxes (New project page and settings)
+- GitLab's radio buttons and checkboxes (Visibility Level: Private / Internal / Public; the project templates; "Initialize repository with a README") are hidden inputs under their labels. Clicking the input itself always fails with "… intercepts pointer events", and so does set_checked on it. Click the visible label text instead ("Private", or a template's "Use template" button); the browser then selects the input.
+- The New project page holds three copies of the same form (Create blank project, Create from template, Import project). Click the label inside the section you are using, by a target from a probe or snapshot of that section; a page-wide selector such as `#project_visibility_level_0` or `label[for=project_visibility_level_0]` matches three elements and fails.
+- To change a radio group, select the option you want. Never try to uncheck the current option ("Cannot uncheck radio button").
+
 ## Branches and commits
 - When a task names a branch that does not exist (often `main`), use the repo's default branch: the branch the repo page opens on. It is not always `master` (for example it can be `development`).
 
@@ -28,3 +33,6 @@ description: Guide to the GitLab site (port 8023): which repo a name means, issu
 - When you write a license's text, put each paragraph on one single line, with no line breaks inside it, so that GitLab shows each paragraph as one element. Separate paragraphs with one empty line. This applies to GitLab's own license templates too: they wrap paragraphs over several lines, so join those lines before committing.
 - A LICENSE that already has the requested license text, but with its paragraphs wrapped over several lines, still has to be changed: rewrite it with each paragraph on one line and commit. A repo with no LICENSE file needs a new file named LICENSE.
 - A Christopher Nolan movie list "after 2010" includes Inception (2010).
+- When a README is to hold facts about Christopher Nolan (his movies, awards, career timeline), take them from his article on the local Wikipedia, http://157.230.85.206:8888/wikipedia_en_all_maxi_2022-05/A/Christopher_Nolan, not from memory. For a career timeline, copy the article's Career section headings exactly, en dashes included, as the README's sections: "1993–2003: Early career and breakthrough", "2003–2013: Widespread recognition", "2014–2019: Established Hollywood auteur", "2020–present", each with a short summary of that period.
+- In browser_batch_interact, a `press` step takes the key as `key` (`{"op": "press", "key": "Control+a"}`), not `value`; a step with `value` is rejected before it runs.
+- To replace a file's whole content in GitLab's editor, do not use browser_batch_interact. Use three separate tools: browser_click on the editor's text area, then browser_press_key with key "Control+a", then browser_type with the new content on the same editor. Then commit.

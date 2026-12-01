@@ -98,6 +98,13 @@ calculation and do not round it, not even to the nearest cent: 12.99 / 2 is 6.49
 - When a task asks you to draft something (a price rule, a message, a form), fill in every field the task \
 gives and then stop with the filled form on screen: do not press Save or Submit. The filled, unsaved form must be \
 the final page.
+- A browser_evaluate script must never throw. Write it to check the page's state before it acts: that each \
+element it needs exists and is in the state you expect (for example a radio button or checkbox is there and not \
+already selected, an editor is loaded). When something is missing or not as expected, do not act: return an \
+object that says so, such as {ok: false, reason: 'no #project_visibility_level_0', found: [...]}. Wrap the body in \
+try/catch and return the error as a value ({ok: false, error: String(e)}) instead of letting it throw. On success \
+return {ok: true, ...} with what the script did or read. A script that throws leaves the browser unsure whether it \
+changed the page, and further changes are then refused.
 - End by calling submit_answer exactly once. For a question, the answer is only the requested information, \
 exactly as the site shows it. If the task is impossible here, submit 'N/A'.
 """
@@ -247,11 +254,37 @@ def final_text(result) -> str:
     return result if isinstance(result, str) else ""
 
 
+def set_action_timeout(ms: int) -> None:
+    """Raise the browser's per-action time limits to ms (experiment; off when ms is 0).
+
+    Two limits end a click while the page it submitted is still loading, and a click that ends that way is
+    recorded as an uncertain write, which locks later writes (results/jiuwen_arena/write_lock_issue.md):
+    Playwright MCP's action timeout (5000 ms, its --timeout-action option) and agent-core's default per-step
+    timeout in browser_batch_interact (2500 ms when the model passes none). The first is set through
+    PLAYWRIGHT_MCP_ARGS, which agent-core reads; the second by raising the batch payload's timeout_ms.
+    """
+    if ms <= 0:
+        return
+    from openjiuwen.harness.tools.browser_move.controllers import action
+    from openjiuwen.harness.tools.browser_move.utils.env import DEFAULT_PLAYWRIGHT_MCP_ARGS
+
+    os.environ["PLAYWRIGHT_MCP_ARGS"] = f"{DEFAULT_PLAYWRIGHT_MCP_ARGS} --timeout-action {ms}"
+    normalize = action._normalize_batch_interact_payload  # raises if agent-core renames it
+
+    def with_timeout(kwargs):
+        payload = normalize(kwargs)
+        payload["timeout_ms"] = max(int(payload.get("timeout_ms") or 0), ms)
+        return payload
+
+    action._normalize_batch_interact_payload = with_timeout
+
+
 async def run(args: argparse.Namespace) -> None:
     with open(args.instruction_file, encoding="utf-8") as f:
         instruction = f.read().strip()
     os.makedirs(args.workspace, exist_ok=True)
     set_browser_deadline(args.browser_deadline)
+    set_action_timeout(int(os.environ.get("WEBARENA_ACTION_TIMEOUT_MS") or 0))
 
     submit = SubmitAnswerTool(args.results_dir, cdp_url=args.cdp_url, shopping_base=os.environ.get("SHOPPING"))
     trajectory_path = os.path.join(args.results_dir, "trajectory.jsonl")
