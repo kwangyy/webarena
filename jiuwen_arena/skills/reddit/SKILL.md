@@ -1,6 +1,6 @@
 ---
 name: reddit
-description: Guide to the Reddit-like forum (Postmill, port 9999): which post is "the newest", and who counts as a book's or post's author. Load it for any task that starts on the forum.
+description: "Guide to the Reddit-like forum (Postmill, port 9999): which post is \"the newest\", and who counts as a book's or post's author. Load it for any task that starts on the forum."
 ---
 
 # The forum (Postmill, port 9999)

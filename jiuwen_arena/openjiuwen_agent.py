@@ -179,9 +179,9 @@ def enable_runtime_image_input() -> None:
 # openjiuwen's SkillUseRail (the model sees each skill's name and description and loads it with skill_tool);
 # with --site-guidance inline their text is appended to the system prompt instead.
 SKILLS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "skills")
-SITE_SKILL_BY_PORT = {"7770": "shopping", "7780": "shopping_admin", "9999": "reddit", "8023": "gitlab"}
+SITE_SKILL_BY_PORT = {"7770": "shopping", "7780": "shopping_admin", "9999": "reddit", "8023": "gitlab", "3000": "map"}
 SKILLS_RULE = """
-- Each site has a guide, offered to you as a skill named after the site (shopping, shopping_admin, reddit, gitlab). \
+- Each site has a guide, offered to you as a skill named after the site (shopping, shopping_admin, reddit, gitlab, map). \
 Before your first browser action, call skill_tool for the skill of each site in the start tabs, and follow it.
 """
 

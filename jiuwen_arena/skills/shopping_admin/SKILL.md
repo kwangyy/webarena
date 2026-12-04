@@ -1,6 +1,6 @@
 ---
 name: shopping_admin
-description: Guide to the store's admin panel (Magento admin, port 7780/admin): orders and order status, reports (Orders, Order Count, refunds), product reviews, product stock, editing order addresses, and drafting price rules. Load it for any task that starts on the admin panel.
+description: "Guide to the store's admin panel (Magento admin, port 7780/admin): orders and order status, reports (Orders, Order Count, refunds), product reviews, product stock, editing order addresses, and drafting price rules. Load it for any task that starts on the admin panel."
 ---
 
 # The store's admin panel (Magento admin, port 7780/admin)

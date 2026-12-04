@@ -1,6 +1,6 @@
 ---
 name: shopping
-description: Guide to the online store "One Stop Market" (port 7770), as the logged-in customer: my orders and spending, order status, checkout, product reviews, browsing categories, and which page to end on. Load it for any task that starts on the store.
+description: "Guide to the online store \"One Stop Market\" (port 7770), as the logged-in customer: my orders and spending, order status, checkout, product reviews, browsing categories, and which page to end on. Load it for any task that starts on the store."
 ---
 
 # The online store (One Stop Market, port 7770)

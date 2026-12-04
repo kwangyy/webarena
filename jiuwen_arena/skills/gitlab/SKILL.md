@@ -1,6 +1,6 @@
 ---
 name: gitlab
-description: Guide to the GitLab site (port 8023): which repo a name means, issue-list URLs and sorting, contributions and branches, clone commands, answer formats, and editing files such as LICENSE and index.html. Load it for any task that starts on GitLab.
+description: "Guide to the GitLab site (port 8023): which repo a name means, issue-list URLs and sorting, contributions and branches, clone commands, answer formats, and editing files such as LICENSE and index.html. Load it for any task that starts on GitLab."
 ---
 
 # GitLab (port 8023)
