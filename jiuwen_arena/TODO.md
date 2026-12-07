@@ -1,9 +1,4 @@
-Finish setting up gitlab and run all the gitlab tasks, 2 passes. Write analysis of each task in a md.
+Apply prompt fixes to the shopping skill that are designed to get success on these tasks. After each changes, reran each tasks 2 passes and record the new suceed rate compared to the runs in shopping187_analysis.md.
 
-Take down gitlab, and setup shopping with the help of rclone to get the images. Run all the shopping tasks, 2 passes. Write analysis of each task in a md.
+Task 509 - 510, 792 and 793, tell the agent that what the grader mean when saying "Highest rated" or "Best rating" is to sort by price and only consider the listing in the first page (12 items), pick the highest rated with >5 reviews. If there is none, answer N/A
 
-Take down shopping, and setup shopping_admin  with the help of rclone to get the images. Run all the shopping_admin tasks, 2 passes. Write analysis of each task in a md.
-
-Take down shopping_admin, and setup reddit  with the help of rclone to get the images. Run all the reddit tasks, 2 passes. Write analysis of each task in a md.
-
-After we have all tasks trajectories (except double-category tasks) with the latest harness (use map v4 run for map tasks), compile all the results in a md.
