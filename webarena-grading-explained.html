@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How WebArena Grades Tasks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: one reading column, three numbered answers, data tables and code inline. */
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #18202b;
+  --muted: #5a6573;
+  --line: #dde2e8;
+  --accent: #1f5fbf;
+  --accent-soft: #e6eefb;
+  --pass: #1d7a4a;
+  --fail: #b3362c;
+  --code-bg: #eef1f5;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11151b; --surface: #181e26; --ink: #e5e9ef; --muted: #9aa5b3;
+    --line: #2a323d; --accent: #7aa7ee; --accent-soft: #1c2a40;
+    --pass: #5cc48d; --fail: #ee7d72; --code-bg: #1e252f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11151b; --surface: #181e26; --ink: #e5e9ef; --muted: #9aa5b3;
+  --line: #2a323d; --accent: #7aa7ee; --accent-soft: #1c2a40;
+  --pass: #5cc48d; --fail: #ee7d72; --code-bg: #1e252f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 16px/1.6 var(--font-body);
+}
+main { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; display: grid; gap: 40px; }
+header { display: grid; gap: 10px; }
+h1 { font: 600 2.2rem/1.15 var(--font-display); margin: 0; text-wrap: balance; }
+h2 { font: 600 1.55rem/1.25 var(--font-display); margin: 0; text-wrap: balance; display: flex; gap: 12px; align-items: baseline; }
+h2 .qn { font: 500 0.9rem/1 var(--font-mono); color: var(--accent); background: var(--accent-soft); padding: 5px 8px; border-radius: 4px; }
+h3 { font-size: 1.05rem; margin: 8px 0 0; }
+p, li { max-width: 68ch; }
+p { margin: 0; }
+.lede { color: var(--muted); font-size: 1.05rem; }
+.meta { font: 400 0.85rem/1.5 var(--font-mono); color: var(--muted); }
+section { display: grid; gap: 16px; }
+.answer { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; font-weight: 500; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+code { font: 0.88em var(--font-mono); background: var(--code-bg); padding: 1px 5px; border-radius: 3px; }
+pre { margin: 0; background: var(--code-bg); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; overflow-x: auto; font: 0.82rem/1.55 var(--font-mono); }
+pre code { background: none; padding: 0; font-size: inherit; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+tr:last-child td { border-bottom: none; }
+td.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.bar { display: inline-block; height: 8px; background: var(--accent); border-radius: 2px; vertical-align: middle; margin-left: 8px; opacity: 0.75; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: grid; gap: 8px; align-content: start; }
+.card h3 { margin: 0; font-family: var(--font-mono); font-size: 0.95rem; color: var(--accent); }
+.card p, .card li { font-size: 0.93rem; }
+.flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+.step { flex: 1 1 150px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; font-size: 0.88rem; display: grid; gap: 4px; }
+.step b { font: 500 0.78rem var(--font-mono); color: var(--accent); }
+.note { background: var(--accent-soft); border-radius: 6px; padding: 12px 16px; font-size: 0.93rem; }
+.pass { color: var(--pass); font-weight: 600; }
+.fail { color: var(--fail); font-weight: 600; }
+footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 16px; display: grid; gap: 6px; }
+@media (max-width: 420px) { h1 { font-size: 1.75rem; } main { padding: 28px 16px 60px; } }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>How WebArena splits, grades and connects its tasks</h1>
+  <p class="lede">Answers to three questions, read from the WebArena repo's own code and its 812 task configs, not from the paper.</p>
+  <p class="meta">Sources: config_files/test.raw.json · evaluation_harness/evaluators.py · evaluation_harness/helper_functions.py · browser_env/env_config.py · browser_env/auto_login.py · run.py · scripts/generate_test_data.py</p>
+</header>
+
+<!-- Q1 -->
+<section id="splits">
+  <h2><span class="qn">Q1</span>How are the tasks split?</h2>
+  <p class="answer">There is no train, dev or test split. The repo ships one test set of 812 tasks. The main grouping is by website (the <code>sites</code> field), and 48 tasks span two sites. Tasks can also be grouped by how they are graded and by the template they came from.</p>
+
+  <h3>By website</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Sites in the task</th><th style="text-align:right">Tasks</th></tr></thead>
+    <tbody>
+      <tr><td>shopping</td><td class="num">187<span class="bar" style="width:93px"></span></td></tr>
+      <tr><td>shopping_admin</td><td class="num">182<span class="bar" style="width:91px"></span></td></tr>
+      <tr><td>gitlab</td><td class="num">180<span class="bar" style="width:90px"></span></td></tr>
+      <tr><td>map</td><td class="num">109<span class="bar" style="width:54px"></span></td></tr>
+      <tr><td>reddit</td><td class="num">106<span class="bar" style="width:53px"></span></td></tr>
+      <tr><td>gitlab + reddit</td><td class="num">18<span class="bar" style="width:9px"></span></td></tr>
+      <tr><td>map + wikipedia</td><td class="num">17<span class="bar" style="width:8px"></span></td></tr>
+      <tr><td>gitlab + wikipedia</td><td class="num">6<span class="bar" style="width:3px"></span></td></tr>
+      <tr><td>reddit + shopping</td><td class="num">5<span class="bar" style="width:3px"></span></td></tr>
+      <tr><td>map + shopping_admin</td><td class="num">2<span class="bar" style="width:1px"></span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Wikipedia never appears on its own: it is only a reference source inside multi-site tasks, and no task starts on it. The Homepage site is never a task site.</p>
+
+  <h3>Other groupings that matter</h3>
+  <ul>
+    <li><b>Templates.</b> The 812 tasks come from 190 intent templates (<code>intent_template_id</code>), about 4 tasks per template. For example, "What is the top-1 best-selling product in {{year}}" is filled in with different years. Tasks from the same template are near-duplicates, which is why tuning prompts on the test tasks would inflate scores.</li>
+    <li><b>Grading type</b> (<code>eval.eval_types</code>): string_match 325, program_html 282, url_match + program_html 129, url_match 66, string_match + url_match 10. This lines up roughly with the paper's three intent types: information seeking is graded by answer, site navigation by URL, and content or configuration changes by page checks. The configs have no field for the paper's categories.</li>
+    <li><b>Unachievable tasks.</b> 36 tasks have the reference answer <code>"N/A"</code>. The agent must recognise that the task can't be done.</li>
+    <li><b>State flags.</b> Every task has <code>require_login: true</code>, and none sets <code>require_reset</code>. Tasks that change site data still leave it changed, so you reset by recreating the containers. VisualWebArena does use <code>require_reset</code>, on 62 tasks.</li>
+  </ul>
+</section>
+
+<!-- Q2 -->
+<section id="grading">
+  <h2><span class="qn">Q2</span>How is a task graded?</h2>
+  <p class="answer">Each task scores 1 or 0. The grader looks at only two things the agent leaves behind: the text of its final answer, and the browser page it ends on. Each grading type listed for the task gives 0 or 1, and the results are multiplied, so the task passes only if every check passes.</p>
+
+  <div class="flow" aria-label="Scoring pipeline">
+    <div class="step"><b>1 · agent stops</b>It sends a stop action carrying its answer. Hitting 30 steps, repeated parse failures or repeated identical actions also force a stop.</div>
+    <div class="step"><b>2 · router</b><code>evaluator_router</code> reads <code>eval_types</code> from the task config.</div>
+    <div class="step"><b>3 · graders</b>Each grader looks at the answer, <code>page.url</code> or the live page.</div>
+    <div class="step"><b>4 · combine</b>The scores are multiplied. The success rate is the mean over tasks.</div>
+  </div>
+  <p>Earlier steps in the trajectory are never read. Only the final answer and the final page count, so a run that wandered but ended in the right state still passes.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>string_match</h3>
+      <p>Grades the agent's answer text. First it trims whitespace, removes one pair of wrapping quotes and lowercases. Then, depending on the key in <code>reference_answers</code>:</p>
+      <ul>
+        <li><b>exact_match</b> (45 tasks): the whole answer must equal the reference.</li>
+        <li><b>must_include</b> (176): every listed phrase must appear as a substring. If the list has one single-character reference such as "0", the answer is split into words first, so "10" doesn't count as containing "0".</li>
+        <li><b>fuzzy_match</b> (118): an LLM judge (<code>gpt-4-1106-preview</code>, temperature 0) grades the answer against each reference. "partially correct" scores 0.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>url_match</h3>
+      <p>Grades <code>page.url</code> when the agent stops. Rule "GOLD in PRED":</p>
+      <ul>
+        <li>The reference host and path must appear inside the agent's host and path (a substring check, after removing trailing slashes).</li>
+        <li>Every query parameter in the reference must be present with one of its reference values. Extra parameters are fine.</li>
+        <li><code>|OR|</code> separates alternative reference URLs.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>program_html</h3>
+      <p>Checks the site's actual state. For each target in the list:</p>
+      <ul>
+        <li><b>url</b>: <code>last</code> means stay on the agent's page. Otherwise it's a fixed URL, or a helper such as <code>shopping_get_latest_order_url()</code> that queries Magento's REST API. The grader opens that URL and waits 3 s.</li>
+        <li><b>locator</b>: empty means the whole page HTML. Otherwise it's a JavaScript expression run in the page (for example <code>document.querySelector(...).outerText</code>), or a helper such as <code>gitlab_get_project_memeber_role(...)</code>.</li>
+        <li>The text found must <b>exact_match</b> the reference or <b>must_include</b> every phrase (with <code>|OR|</code> alternatives). Matching is case-insensitive.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>The two LLM judges</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Judge</th><th>Used when</th><th>Gets</th><th>Pass rule</th></tr></thead>
+    <tbody>
+      <tr><td><code>llm_fuzzy_match</code></td><td>The reference is fuzzy_match and not "N/A"</td><td>question, reference answer, student answer</td><td>Reply says "correct". <span class="fail">"incorrect"</span> or <span class="fail">"partially correct"</span> → 0</td></tr>
+      <tr><td><code>llm_ua_match</code></td><td>The reference is "N/A" and the answer isn't exactly "N/A"</td><td>task, actual unachievable reason (<code>string_note</code>), reported reason</td><td>Reply says <span class="pass">"same"</span>. "different" → 0</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>For unachievable tasks, a bare <code>N/A</code> answer passes immediately. Any other answer passes only if the judge agrees that the agent's stated reason matches the real one. Both judges call OpenAI, so grading needs <code>OPENAI_API_KEY</code> even if your agent uses a different model.</p>
+
+  <h3>What each type looks like in a task config</h3>
+<pre><code>// task 0 · string_match: the answer must equal the reference exactly
+"intent": "What is the top-1 best-selling product in 2022",
+"eval": { "eval_types": ["string_match"],
+          "reference_answers": { "exact_match": "Quest Lumaflex™ Band" } }
+
+// task 44 · url_match: end on the right page
+"intent": "Check out my todos",
+"eval": { "eval_types": ["url_match"],
+          "reference_url": "__GITLAB__/dashboard/todos", "url_note": "GOLD in PRED" }
+
+// task 590 · url_match + program_html: make the change, end on the list page
+"intent": "Create a milestone for the upcoming event of product launch
+           starting on 1/16/2023 and ending on 1/30/2023",
+"eval": { "eval_types": ["url_match", "program_html"],
+  "reference_url": "__GITLAB__/primer/design/-/milestones",
+  "program_html": [
+    { "url": "last", "locator": "document.querySelector(\"#content-body\").outerText",
+      "required_contents": { "must_include": ["product launch"] } },
+    { "url": "last", "locator": "document.querySelector('.block.start_date').outerText",
+      "required_contents": { "must_include": ["Jan 16, 2030"] } } ] }</code></pre>
+  <p class="note">Task 590 shows how literal these checks are: the intent says 2023, but the stored reference expects "Jan 16, 2030", and the grader checks the stored string. Fixing mismatches like this is the point of the re-audited WebArena-Verified task set.</p>
+</section>
+
+<!-- Q3 -->
+<section id="links">
+  <h2><span class="qn">Q3</span>How do the agent and the Docker sites connect?</h2>
+  <p class="answer">Over plain HTTP. Each site is a Docker container that serves a web app on a port. You tell WebArena each site's URL in an environment variable. The agent's browser and the grader then load those URLs like any other web page, so they need nothing else from Docker.</p>
+
+  <div class="flow" aria-label="How URLs flow">
+    <div class="step"><b>1 · env vars</b><code>SHOPPING=http://HOST:7770</code> and so on. <code>env_config.py</code> refuses to start unless all 7 are set.</div>
+    <div class="step"><b>2 · fill configs</b><code>generate_test_data.py</code> replaces <code>__SHOPPING__</code> and the other placeholders, then writes <code>config_files/&lt;id&gt;.json</code>.</div>
+    <div class="step"><b>3 · log in</b><code>auto_login.py</code> logs in with the fixed test accounts and saves cookies to <code>.auth/*_state.json</code>. This is redone before every task.</div>
+    <div class="step"><b>4 · run</b>The browser opens <code>start_url</code> with those cookies. The agent works, then the grader inspects the same page.</div>
+  </div>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Variable</th><th>Our port</th><th>Name shown to the model</th></tr></thead>
+    <tbody>
+      <tr><td><code>SHOPPING</code></td><td class="num">7770</td><td>onestopmarket.com</td></tr>
+      <tr><td><code>SHOPPING_ADMIN</code></td><td class="num">7780</td><td>luma.com/admin</td></tr>
+      <tr><td><code>REDDIT</code></td><td class="num">9999</td><td>reddit.com</td></tr>
+      <tr><td><code>GITLAB</code></td><td class="num">8023</td><td>gitlab.com</td></tr>
+      <tr><td><code>WIKIPEDIA</code></td><td class="num">8888</td><td>wikipedia.org</td></tr>
+      <tr><td><code>MAP</code></td><td class="num">3000</td><td>openstreetmap.org</td></tr>
+      <tr><td><code>HOMEPAGE</code></td><td class="num">4399</td><td>homepage.com</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>The official prompt never shows the model your IP and port. <code>URL_MAPPINGS</code> rewrites them to the real-world names above, and when the model types a URL it's mapped back to your host. Classifieds (VisualWebArena only) works the same way on port 9980.</p>
+
+  <h3>What this means for our setup on 157.230.85.206</h3>
+  <ul>
+    <li><b>Both the browser and the grader must reach every port.</b> The grader also calls some sites directly: the shopping helpers use Magento's REST API through <code>requests</code>.</li>
+    <li><b>Option A, firewall allowlist:</b> open the 8 ports only to the IP of the machine that runs the agent, and set <code>SHOPPING=http://157.230.85.206:7770</code> and so on.</li>
+    <li><b>Option B, SSH tunnel:</b> keep the ports closed and forward them, for example <code>ssh -L 7770:localhost:7770 …</code>, then use <code>http://localhost:7770</code>. Or run the agent on the server itself.</li>
+    <li><b>The sites must be configured with the same URL the agent uses.</b> Magento's base URL and GitLab's <code>external_url</code> are set in the post-start steps. Magento redirects to whatever base URL it's configured with, so if you set it to the public IP but browse through a localhost tunnel, every page redirects away from the tunnel.</li>
+    <li>The Map site also needs its separate tile, geocoding and routing backend. That part isn't Docker on this host.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Counts were computed from <code>config_files/test.raw.json</code> in the local WebArena clone. Our harness runs the VisualWebArena repo's grader with <code>DATASET=webarena</code>, which loads the same 812 tasks. Its evaluator code was not compared line by line with the WebArena copy described here.</p>
+</footer>
+
+</main>
+</body>
+</html>
