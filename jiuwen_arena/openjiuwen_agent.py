@@ -236,6 +236,8 @@ def parse_args() -> argparse.Namespace:
                    help="give the site guides (jiuwen_arena/skills) as openjiuwen skills, or inline in the system prompt")
     p.add_argument("--vision", action="store_true",
                    help="declare the model as taking image input, which enables the screenshot tools")
+    p.add_argument("--gate-only", action="store_true",
+                   help="with --feasibility-gate: stop after the gate's verdict and never start the agent")
     p.add_argument("--feasibility-gate", action="store_true",
                    help="run the pre-task feasibility gate first (jiuwen_arena/feasibility_gate.py)")
     return p.parse_args()
@@ -325,6 +327,10 @@ async def run(args: argparse.Namespace) -> None:
         if verdict["infeasible"]:
             # WebArena's answer for an unachievable task, as OSWorld's FAIL action: the agent never starts.
             submit.record("N/A", by="feasibility_gate")
+            await Runner.stop()
+            return
+        if args.gate_only:
+            submit.record("FEASIBLE", by="feasibility_gate")
             await Runner.stop()
             return
         await restore_start_tabs(args.cdp_url, args.start_url, start_tabs)

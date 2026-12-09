@@ -38,6 +38,8 @@ def run_agent_child(args: argparse.Namespace, cdp_url: str, task: dict[str, Any]
         cmd += ["--start-url", url]
     if getattr(args, "feasibility_gate", False):
         cmd.append("--feasibility-gate")
+    if getattr(args, "gate_only", False):
+        cmd.append("--gate-only")
     if getattr(args, "vision", False):
         cmd.append("--vision")
     env = {**os.environ, "PYTHONIOENCODING": "utf-8",

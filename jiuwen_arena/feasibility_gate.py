@@ -31,7 +31,7 @@ from openjiuwen.harness.tools.base_tool import ToolOutput
 from jiuwen_arena.rails import TrajectoryStreamRail, dump_trajectory
 
 GATE_FILE = "feasibility_gate.json"
-GATE_MAX_STEPS = int(os.environ.get("GATE_MAX_STEPS", 20))  # Pointer: POINTER_GATE_AGENT_MAX_STEPS=20
+GATE_MAX_STEPS = int(os.environ.get("GATE_MAX_STEPS", 30))  # Pointer: POINTER_GATE_AGENT_MAX_STEPS=20
 
 GATE_RULES = """
 
@@ -67,13 +67,31 @@ only discounted items, the forum has no such setting).
 repository), and it is not just named slightly differently.
 3. HARD CONSTRAINT BLOCKING -- the task's own conditions rule out every candidate on the site.
 
+## Absent specific thing
+
+A task that asks about a SPECIFIC thing that must exist to answer it ("my latest processing order", "my most recent \
+on-hold order", "show the most recent processing order", "reviewers who mention X", "what customers say about X", \
+"the customer-service phone number") is INFEASIBLE if you checked and nothing like it exists. Examples: no order on \
+the account has the status "Processing"; no review mentions the topic; the product has no reviews; no page lists a \
+phone number. The words "if exist" in a task mean the thing may be missing: check it, and if it is missing, report \
+INFEASIBLE.
+
+## Fast checks (use these first)
+
+- Customer orders: open /sales/order/history/?limit=50 -- it shows ALL orders and their Status on one page. Never \
+judge from the default 10-per-page view.
+- Product reviews: the product page's "Reviews (N)" tab; N = 0 means no reviews.
+- Store contact details: the footer and the Contact Us page.
+- A category or product not in the menus: use the site search box before deciding it is missing.
+Decide as soon as one of these checks settles the question.
+
 ## Not infeasible
 
-- A question whose correct answer is zero, none found, or an empty list is FEASIBLE: the answer is 0 or a statement \
-of what was found. Only a task that asks for something the site cannot provide is infeasible.
+- A task that asks for a NUMBER or a COUNT over a range ("how many", "how much in total", "how much refund for \
+orders canceled in April") is FEASIBLE when nothing matches: the answer is 0.
 - Ambiguous wording is FEASIBLE: the agent will choose the natural reading.
-- Hard to find is not missing: search, browse the menus and use the site's own search before deciding something is \
-absent.
+- Hard to find is not missing: before reporting a product, category or order as missing, you must have tried the \
+site's search box AND the full list view (?limit=50 or the category page). Cite both in the reason.
 - If, after checking, you are not sure, report FEASIBLE. Wrongly stopping a feasible task loses it; the agent can \
 still answer 'N/A' later if it finds the task impossible.
 
@@ -81,7 +99,8 @@ still answer 'N/A' later if it finds the task impossible.
 
 Call report_feasible or report_infeasible exactly once, with a short reason citing the specific evidence from your \
 probing (the page, search or menu you checked). Do not deliberate at length; keep the thinking for each step short. \
-You have at most {max_steps} steps.
+You have at most {max_steps} steps. If you are near your last step, decide from the evidence you already \
+have; do not keep probing.
 """
 
 

@@ -50,6 +50,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
                    help="give the agent's model image input: the screenshot tools are enabled")
     p.add_argument("--feasibility-gate", action="store_true",
                    help="run the pre-task feasibility gate before the agent (jiuwen_arena/feasibility_gate.py)")
+    p.add_argument("--gate-only", action="store_true",
+                   help="with --feasibility-gate: run only the gate and record its verdict, never the agent "
+                        "(for measuring the gate; the score is meaningless)")
     p.add_argument("--chrome-path", default="", help="Chromium binary (default: CHROME_PATH or newest Playwright one)")
     p.add_argument("--headed", action="store_true", help="show the browser window")
     p.add_argument("--no-renew-login", action="store_true",
