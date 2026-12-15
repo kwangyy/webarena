@@ -2,10 +2,11 @@
 # Build one venv per agent in the repository root, from the clones setup_server.sh pins:
 #   .venv-agent-s3     Agent S3      ./agent-s      (gui_agents.s3)
 #   .venv-vlaa-gui     VLAA-GUI      ./vlaa-gui     (vlaa_gui)
+#   .venv-os-symphony  OS-Symphony   ./os-symphony  (mm_agents.os_symphony, used from the clone)
 # Then runs each adapter's test in its venv. Re-runnable. Needs uv, and the system packages in
 # other_agents/README.md (xvfb, xclip, tesseract-ocr).
-#   other_agents/setup_agents.sh                 # all of them
-#   other_agents/setup_agents.sh agent_s3        # one
+#   other_agents/setup_agents.sh                 # all three
+#   other_agents/setup_agents.sh vlaa_gui        # one
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -27,13 +28,21 @@ vlaa_gui() {
   uv pip install -q --python .venv-vlaa-gui/bin/python psutil pydantic requests $COMMON
 }
 
+os_symphony() {
+  uv venv -q --allow-existing -p 3.12 .venv-os-symphony
+  # Its requirements.txt is a full conda export (file:// pins, 300+ packages); these are what
+  # mm_agents/os_symphony imports. easyocr brings torch: take the CPU build first.
+  uv pip install -q --python .venv-os-symphony/bin/python torch --index-url https://download.pytorch.org/whl/cpu
+  uv pip install -q --python .venv-os-symphony/bin/python openai anthropic backoff numpy pyautogui pytesseract \
+      easyocr imagehash rapidfuzz scikit-image pyyaml $COMMON
+}
 
-declare -A CLONE=([agent_s3]=agent-s [vlaa_gui]=vlaa-gui)
-declare -A VENV=([agent_s3]=.venv-agent-s3 [vlaa_gui]=.venv-vlaa-gui)
+declare -A CLONE=([agent_s3]=agent-s [vlaa_gui]=vlaa-gui [os_symphony]=os-symphony)
+declare -A VENV=([agent_s3]=.venv-agent-s3 [vlaa_gui]=.venv-vlaa-gui [os_symphony]=.venv-os-symphony)
 agents=("$@")
-[ ${#agents[@]} -eq 0 ] && agents=(agent_s3 vlaa_gui)
+[ ${#agents[@]} -eq 0 ] && agents=(agent_s3 vlaa_gui os_symphony)
 for a in "${agents[@]}"; do
-  [ -n "${CLONE[$a]:-}" ] || { echo "unknown agent: $a (agent_s3, vlaa_gui)" >&2; exit 2; }
+  [ -n "${CLONE[$a]:-}" ] || { echo "unknown agent: $a (agent_s3, vlaa_gui, os_symphony)" >&2; exit 2; }
   [ -d "${CLONE[$a]}" ] || { echo "${CLONE[$a]}/ missing: run ./setup_server.sh first" >&2; exit 1; }
   echo "== $a"
   "$a"
