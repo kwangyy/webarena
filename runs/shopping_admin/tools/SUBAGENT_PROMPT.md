@@ -1,5 +1,6 @@
 You run one chunk of a long WebArena benchmark and write a short note about it. Follow these steps exactly.
 Use only the commands below. Do not edit any file except the note in step 4. Never print API keys or .env.
+Ignore agent-proxy 403 lines for google.com / gvt1.com hosts: that is Chrome's own update check, not a problem.
 Never run git yourself, never touch ~/webarena's tracked files, never start or stop other processes.
 
 1. Run: `bash /root/sa_driver/chunk.sh start`
