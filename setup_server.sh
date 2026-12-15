@@ -15,3 +15,6 @@ pin() {  # pin <dir> <url> <commit>
 pin webarena       https://github.com/web-arena-x/webarena.git        dce04686a56253aefba7b18a4fa0937cf1dc987b
 pin visualwebarena https://github.com/web-arena-x/visualwebarena.git  89f5af29305c3d1e9f97ce4421462060a70c9a03
 pin agent-core     https://github.com/openjiuwen-ai/agent-core.git    5c7c2662b7bcf3998cef975e59f75a07d3b27b22
+
+# Other computer-use agents for other_agents/ (setup_agents.sh then builds a venv for each)
+pin agent-s        https://github.com/simular-ai/Agent-S.git          e1415a86ab9fda3a7bb3c9022a2c21c1997d80e0
