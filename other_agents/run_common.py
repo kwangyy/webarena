@@ -14,7 +14,7 @@ import signal
 import subprocess
 from typing import Any
 
-from other_agents.protocol import EXIT_NO_ANSWER
+from other_agents.protocol import EXIT_MODEL_UNAVAILABLE, EXIT_NO_ANSWER
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHILD = os.path.join(REPO_ROOT, "other_agents", "gui_agent.py")
@@ -50,7 +50,7 @@ def run_agent_child(args: argparse.Namespace, display: str, cdp_url: str, task: 
     cmd = [agent_python(args.agent), CHILD, "--agent", args.agent, "--task-id", str(task["task_id"]),
            "--instruction-file", instruction_file, "--results-dir", results_dir,
            "--max-steps", str(args.max_steps), "--screen-size", args.screen_size,
-           "--sleep-after", str(args.sleep_after),
+           "--sleep-after", str(args.sleep_after), "--max-failed-calls", str(args.max_failed_calls),
            # Only to log the front tab's URL with each step; the agent never drives the browser over CDP.
            "--cdp-url", cdp_url]
     for url in start_urls:
@@ -71,6 +71,8 @@ def run_agent_child(args: argparse.Namespace, display: str, cdp_url: str, task: 
             return "timeout"
     if code == EXIT_NO_ANSWER:
         return "stopped at the step limit without done() or fail()"
+    if code == EXIT_MODEL_UNAVAILABLE:
+        return "stopped early: no model call succeeded"
     return "completed" if code == 0 else f"failed (exit {code})"
 
 

@@ -77,7 +77,7 @@ def run_scripted(desktop, tmp_path, actions, answer, urls):
     script.write_text(json.dumps({"actions": actions, "answer": answer}), encoding="utf-8")
     os.environ["SCRIPTED_ACTIONS"] = str(script)
     args = argparse.Namespace(agent="scripted", max_steps=len(actions) + 2, screen_size="1280x800",
-                              sleep_after=0.5, skills_dir="", time_budget=120)
+                              sleep_after=0.5, skills_dir="", time_budget=120, max_failed_calls=10)
     status = run_agent_child(args, desktop.display, desktop.cdp_url, {"task_id": 0, "intent": "test"}, urls,
                              str(tmp_path))
     return status, json.loads((tmp_path / "answer.json").read_text(encoding="utf-8"))

@@ -33,7 +33,8 @@ from dotenv import load_dotenv  # noqa: E402
 load_dotenv(os.path.join(REPO_ROOT, ".env"))
 
 from other_agents import action_guard  # noqa: E402
-from other_agents.protocol import ANSWER_FILE, EXIT_NO_ANSWER, SUMMARY_FILE  # noqa: E402
+from other_agents.model_guard import ModelUnavailable, install as guard_model_calls  # noqa: E402
+from other_agents.protocol import ANSWER_FILE, EXIT_MODEL_UNAVAILABLE, EXIT_NO_ANSWER, SUMMARY_FILE  # noqa: E402
 from other_agents.prompt import build_instruction  # noqa: E402
 
 MARKERS = {"DONE", "FAIL", "WAIT", "NEXT"}
@@ -52,6 +53,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--cdp-url", default="")
     p.add_argument("--start-url", action="append", default=[])
     p.add_argument("--skills-dir", default="")
+    p.add_argument("--max-failed-calls", type=int, default=10)
     return p.parse_args(argv)
 
 
@@ -125,6 +127,7 @@ def run(args: argparse.Namespace) -> int:
         models = Models("scripted", "", "", "", "", "", 0, 0)
     else:
         models = Models.from_env()
+        guard_model_calls(args.max_failed_calls)
     print(f"Agent {args.agent}: model={models.model}, grounding={models.ground_model} "
           f"({models.grounding_width}x{models.grounding_height}), screen={screen}, display={os.environ.get('DISPLAY')}, "
           f"max_steps={args.max_steps}", flush=True)
@@ -133,6 +136,7 @@ def run(args: argparse.Namespace) -> int:
     summary: dict[str, Any] = {"agent": args.agent, "steps": 0, "blocked_actions": 0, "exec_errors": 0,
                                "ended_by": "step_limit"}
     answer: str | None = None
+    stopped_early = False
     trajectory = open(os.path.join(args.results_dir, "trajectory.jsonl"), "a", encoding="utf-8")
     try:
         for step in range(1, args.max_steps + 1):
@@ -171,6 +175,11 @@ def run(args: argparse.Namespace) -> int:
             trajectory.flush()
             if answer is not None:
                 break
+    except ModelUnavailable as exc:
+        stopped_early = True
+        summary["ended_by"] = "model_unavailable"
+        summary["error"] = str(exc)
+        print(f"Stopped early: {exc}", flush=True)
     except Exception:
         summary["ended_by"] = "error"
         summary["error"] = traceback.format_exc()
@@ -183,6 +192,8 @@ def run(args: argparse.Namespace) -> int:
                         "blocked_actions": summary["blocked_actions"]})
         write_json(os.path.join(args.results_dir, SUMMARY_FILE), summary)
     print(f"Ended by {summary['ended_by']} after {summary['steps']} step(s); answer: {answer!r}", flush=True)
+    if stopped_early:
+        return EXIT_MODEL_UNAVAILABLE
     return 0 if answer is not None else EXIT_NO_ANSWER
 
 

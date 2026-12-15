@@ -132,8 +132,39 @@ def test_run_defaults_match_jiuwen():
     from other_agents.run_task import parse_args
 
     args = parse_args(["41", "--agent", "scripted"])
-    assert args.max_steps == 100 and args.skills_dir == ""
+    assert args.max_steps == 100 and args.max_failed_calls == 10 and args.skills_dir == ""
 
+
+def test_model_guard_stops_only_after_failures_in_a_row_over_time():
+    from other_agents.model_guard import CallGuard, ModelUnavailable
+
+    now = [0.0]
+    guard = CallGuard(limit=3, min_seconds=60, clock=lambda: now[0])
+    results = iter([RuntimeError("502"), "ok", RuntimeError("403"), RuntimeError("403"), RuntimeError("403"),
+                    RuntimeError("403"), "never reached"])
+
+    def call():
+        r = next(results)
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+    guarded = guard.wrap(call)
+    with pytest.raises(RuntimeError):
+        guarded()
+    now[0] = 10
+    assert guarded() == "ok" and guard.failures == 0  # a success resets the count
+    for t in (20, 30, 40):  # 3 in a row, but only 30 s since the last success: the agent's own retry goes on
+        now[0] = t
+        with pytest.raises(RuntimeError):
+            guarded()
+    now[0] = 75
+    with pytest.raises(ModelUnavailable, match="4 model calls in a row failed"):
+        guarded()
+    with pytest.raises(ModelUnavailable):  # and every later call, without calling the model
+        guarded()
+    assert not issubclass(ModelUnavailable, Exception)  # the agents' `except Exception` retries let it through
+    assert CallGuard(limit=0).wrap(lambda: 1)() == 1
 
 
 def test_site_guides_inline_only_the_start_sites(tmp_path):

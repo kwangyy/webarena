@@ -57,6 +57,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--skills-dir", default="",
                    help="inline the site guides from this folder (<site>/SKILL.md, e.g. jiuwen_arena/skills of a "
                         "jiuwen-agent checkout) into the instruction; default none")
+    p.add_argument("--max-failed-calls", type=int, default=10,
+                   help="stop the agent when this many model calls in a row have failed and none has succeeded "
+                        "for 60 s (a dead key, a model that is down); 0 = never")
     p.add_argument("--chrome-path", default="", help="Chromium binary (default: CHROME_PATH or newest Playwright one)")
     p.add_argument("--no-renew-login", action="store_true",
                    help="use the task's .auth/ cookie file as is instead of logging in afresh")

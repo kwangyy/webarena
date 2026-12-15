@@ -148,6 +148,10 @@ other_agents/run_site_passes.sh vlaa_gui none map109 map_readers.txt map_writers
 **`run_task.py` options:**
 
 - `--max-steps`: one screenshot and one action per step. Default 100, as jiuwen_arena's `--max-iterations`.
+- `--max-failed-calls`: stop the agent early when this many model calls in a row have failed and none has succeeded
+  for 60 s, for example with a key out of credit or a model that is down. Default 10; 0 never stops.
+  `result.json` then says `agent_status: "stopped early: no model call succeeded"`, and `agent_summary.json` has
+  the last error. Without it, such a run retries until `--time-budget`.
 - `--time-budget`: seconds for the agent. Default 1800, as jiuwen_arena; 0 means no limit.
 - `--screen-size`: default `1920x1080`.
 - `--sleep-after`: seconds to wait after each action. Default 1.
