@@ -31,8 +31,9 @@ vlaa_gui() {
 os_symphony() {
   uv venv -q --allow-existing -p 3.12 .venv-os-symphony
   # Its requirements.txt is a full conda export (file:// pins, 300+ packages); these are what
-  # mm_agents/os_symphony imports. easyocr brings torch: take the CPU build first.
-  uv pip install -q --python .venv-os-symphony/bin/python torch --index-url https://download.pytorch.org/whl/cpu
+  # mm_agents/os_symphony imports. easyocr brings torch and torchvision: take both CPU builds first, from the
+  # same index (PyPI's torchvision is built for its own torch and fails with "torchvision::nms does not exist").
+  uv pip install -q --python .venv-os-symphony/bin/python torch torchvision --index-url https://download.pytorch.org/whl/cpu
   uv pip install -q --python .venv-os-symphony/bin/python openai anthropic backoff numpy pyautogui pytesseract \
       easyocr imagehash rapidfuzz scikit-image pyyaml $COMMON
 }
