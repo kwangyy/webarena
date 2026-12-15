@@ -5,7 +5,9 @@ Runs WebArena and VisualWebArena tasks with the openJiuwen agent-core browser ag
 - `jiuwen_arena/`: the harness (`orchestrate.py`, `run_agent.py`, `task_env.py`). See its README.
 - `Running WebArena & VisualWebArena with openJiuwen agent-core.md`: background, setup steps and open questions.
 - `webarena-grading-explained.html`: how WebArena splits and grades its tasks.
-- `setup_server.sh`: clones the upstream repos at pinned commits.
+- `other_agents/`: the same WebArena testing as the `jiuwen-agent` branch's `jiuwen_arena/`, for three other
+  computer-use agents (Agent S3, VLAA-GUI, OS-Symphony). See its README.
+- `setup_server.sh`: clones the upstream repos and the three agents at pinned commits.
 
 ## On the server
 
