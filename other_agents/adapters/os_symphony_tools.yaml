@@ -1,0 +1,34 @@
+# OS-Symphony's tool config for WebArena (its own is mm_agents/os_symphony/tool/all_tool_config.yaml).
+# Off: call_code_agent (runs code on the machine), call_search_agent (searches the public internet), open (apps).
+# done and fail are other_agents.adapters.os_symphony.WebArenaOSACI's: done takes the task's answer.
+description: "WebArena: GUI tools on one browser window"
+
+tools:
+  click:
+    enabled: true
+  type:
+    enabled: true
+  scroll:
+    enabled: true
+  drag_and_drop:
+    enabled: true
+  highlight_text_span:
+    enabled: true
+  locate_cursor:
+    enabled: true
+  hotkey:
+    enabled: true
+  hold_and_press:
+    enabled: true
+  wait:
+    enabled: true
+  done:
+    enabled: true
+  fail:
+    enabled: true
+  call_code_agent:
+    enabled: false
+  call_search_agent:
+    enabled: false
+  open:
+    enabled: false

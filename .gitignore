@@ -2,6 +2,9 @@
 /webarena/
 /visualwebarena/
 /agent-core/
+/agent-s/
+/vlaa-gui/
+/os-symphony/
 
 # Original harness bundle (its contents live in jiuwen_arena/)
 /jiuwen_arena.zip
@@ -30,4 +33,6 @@ summary.jsonl
 __pycache__/
 *.pyc
 .venv/
+.venv-*/
 venv/
+jiuwen_skills/
