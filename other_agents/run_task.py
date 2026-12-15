@@ -36,6 +36,7 @@ from other_agents.protocol import ANSWER_FILE, FINAL_URL_FILE, SUMMARY_FILE  # n
 from other_agents.run_common import (AGENTS, agent_python, results_dir_of, run_agent_child,  # noqa: E402
                                      save_run_record)
 from other_agents.tasks import WEBARENA_ROOT, load_task, renew_login, start_urls, write_task_config  # noqa: E402
+from other_agents.watch import Watcher, add_watch_args  # noqa: E402
 
 sys.path.insert(1, WEBARENA_ROOT)  # browser_env, evaluation_harness (also importable if WebArena is pip install -e'd)
 
@@ -58,6 +59,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--chrome-path", default="", help="Chromium binary (default: CHROME_PATH or newest Playwright one)")
     p.add_argument("--no-renew-login", action="store_true",
                    help="use the task's .auth/ cookie file as is instead of logging in afresh")
+    add_watch_args(p)
     args = p.parse_args(argv)
     parse_screen_size(args.screen_size)
     if args.skills_dir:
@@ -140,11 +142,14 @@ def run(args: argparse.Namespace) -> int:
                     "model": os.environ.get("OTHER_AGENT_MODEL") or os.environ.get("MODEL_NAME", ""),
                     "ground_model": os.environ.get("GROUND_MODEL", ""), "max_steps": args.max_steps,
                     "screen_size": args.screen_size, "site_guidance": bool(args.skills_dir)}
+    watcher = start_watcher(args, results_dir)
     desktop = TaskDesktop(args.chrome_path, screen=parse_screen_size(args.screen_size))
     try:
         desktop.start()
         print(f"Display {desktop.display}, Chromium {desktop.cdp_url} ({desktop.chrome_path})", flush=True)
         desktop.setup_task(task, urls)
+        if watcher:
+            watcher.display, watcher.status = desktop.display, "running"
 
         started = time.monotonic()
         status = run_agent_child(args, desktop.display, desktop.cdp_url, task, urls, results_dir)
@@ -170,7 +175,28 @@ def run(args: argparse.Namespace) -> int:
         save_run_record(results_dir, record)
         return 0
     finally:
+        if watcher:
+            watcher.finish("graded" if os.path.isfile(os.path.join(results_dir, "result.json")) else "stopped")
         desktop.close()
+        if watcher:
+            time.sleep(3)  # let an open page fetch the final state before the server goes
+            watcher.stop()
+            print(f"Replay: python other_agents/watch.py {os.path.relpath(results_dir, REPO_ROOT)}", flush=True)
+
+
+def start_watcher(args: argparse.Namespace, results_dir: str) -> Watcher | None:
+    """The live page (watch.py), if --watch. A port in use (another run's page) falls back to a free one."""
+    if args.watch is None:
+        return None
+    title = f"{args.agent} · task {args.task_id} · {args.tag}"
+    try:
+        watcher = Watcher(results_dir, port=args.watch, host=args.watch_host, title=title)
+    except OSError:
+        watcher = Watcher(results_dir, port=0, host=args.watch_host, title=title)
+    watcher.status = "starting"
+    watcher.start()
+    print(f"Watch: {watcher.url}", flush=True)
+    return watcher
 
 
 def main() -> None:
