@@ -65,7 +65,7 @@ def main() -> int:
     shutil.copy(os.path.join(HOME, "driver.log"), os.path.join(OUT, "driver.log"))
     for n in glob.glob(os.path.join(HOME, "notes", "*.md")):
         shutil.copy(n, os.path.join(OUT, "notes", os.path.basename(n)))
-    for t in ("driver.py", "report.py", "publish.py", "chunk.sh"):
+    for t in ("driver.py", "report.py", "publish.py", "chunk.sh", "SUBAGENT_PROMPT.md"):
         if os.path.exists(os.path.join(HOME, t)):
             shutil.copy(os.path.join(HOME, t), os.path.join(OUT, "tools", t))
 
