@@ -37,6 +37,7 @@ npx -y playwright install --with-deps chromium
 cd webarena && uv venv -p 3.10 .venv && uv pip install --python .venv/bin/python -r requirements.txt python-dotenv pytest \
   && uv pip install --python .venv/bin/python -e . \
   && .venv/bin/python -c "import nltk, sys; [nltk.download(r, download_dir=sys.prefix + '/nltk_data') for r in ('punkt', 'punkt_tab')]" && cd ..
+webarena/.venv/bin/python -m playwright install chromium   # Chromium 1055 for WebArena's Playwright 1.32 (auto_login)
 other_agents/setup_agents.sh agent_s3  # one agent first
 ```
 

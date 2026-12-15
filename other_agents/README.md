@@ -83,6 +83,7 @@ the harness in WSL2, see `LOCAL_RUN.md`.
    uv pip install --python .venv/bin/python -r requirements.txt python-dotenv pytest
    uv pip install --python .venv/bin/python -e .
    .venv/bin/python -c "import nltk, sys; [nltk.download(r, download_dir=sys.prefix + '/nltk_data') for r in ('punkt', 'punkt_tab')]"
+   .venv/bin/python -m playwright install chromium   # the build its Playwright 1.32 needs (1055), for auto_login
    cd ..
    ```
 
