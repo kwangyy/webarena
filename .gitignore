@@ -30,4 +30,5 @@ summary.jsonl
 __pycache__/
 *.pyc
 .venv/
+.venv-*/
 venv/
