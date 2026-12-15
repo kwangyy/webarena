@@ -194,9 +194,10 @@ xvfb-run -a .venv-agent-s3/bin/python -m pytest other_agents/tests/test_adapters
 
 ## Known gaps and caveats
 
-- **Not yet run on the WebArena sites or with a real model.** `test_harness.py` and `test_adapters.py` pass
-  (Windows, Python 3.11, against the pinned commits). `test_desktop.py` needs Linux with Xvfb and has not been run
-  yet.
+- **Not yet run on a WebArena task or with a real model.** `test_harness.py` and `test_adapters.py` pass
+  (Windows, Python 3.11, against the pinned commits; and in WSL2 Ubuntu, Python 3.10 and 3.12, on 2026-12-15).
+  `test_desktop.py` ran in WSL2 the same day: all pass but `test_setup_opens_start_tabs_with_cookies`, which
+  expects the first tab to be graded (see "Graded tab").
 - **Two agent quirks are handled in `action_guard.normalize`.**
   - Before every `type()`, OS-Symphony runs `sudo apt-get install -y xclip xsel`, and Agent S3 and VLAA-GUI run a
     `pip install pyperclip` fallback. Both set up their OSWorld VM.
@@ -209,8 +210,10 @@ xvfb-run -a .venv-agent-s3/bin/python -m pytest other_agents/tests/test_adapters
     can take 2–4 model calls: worker, reflection, grounding, and the verifier in VLAA-GUI.
 - **Grounding endpoint.** UI-TARS-1.5-7B on OpenRouter is the cheapest way to start. The agents' papers used
   their own vLLM servers; check its clicks land on target in the first runs' `trajectory.jsonl`.
-- **Graded tab.** It is the tab that is visible, which in a headed window is the selected one. A popup window would
-  be a second page; the last opened is used when none reports visible.
+- **Graded tab.** It is the last tab opened, not the one the agent ended on. Through Playwright every tab reports
+  `document.visibilityState` "visible" (checked headed and headless), so `grading_page()` always picks the last
+  page. jiuwen_arena's check (visible and focused) picks the last tab the same way, so this is kept to match it.
+  A task where the agent opens a second tab and answers from the first is graded on the second.
 - **WebArena's Chromium versus this one.** WebArena's own environment uses a 1280x720 headless viewport. Here the
   page is as large as the window (1920x1080 minus the browser's toolbar). Layout-dependent tasks are rare, but
   note it.

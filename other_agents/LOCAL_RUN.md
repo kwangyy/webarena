@@ -1,18 +1,29 @@
 # Running other_agents on this PC (sites at localhost)
 
-Notes from 2026-12-08/09 for the first local run: the WebArena sites in Docker on the same machine, the harness in
-WSL2. None of this has been run end to end yet.
+Notes from 2026-12-08/09, checked on 2026-12-15 (Windows 11, WSL2 Ubuntu 26.04, Docker Desktop 4.101): the
+WebArena sites in Docker on the same machine, the harness in WSL2. Steps 0, 1 and 4's tests have run; the
+shopping_admin site has run from `reset_sites.sh`. No task has run end to end yet.
 
 ## 0. Linux side (one time)
 
-- WSL2 Ubuntu (`wsl --install -d Ubuntu` from Windows) and Docker Desktop with WSL integration on for that distro.
-  Containers published by Docker Desktop are reachable at `localhost` from inside WSL2.
+- WSL2 Ubuntu (`wsl --install -d Ubuntu` from Windows) and Docker Desktop with WSL integration on for that distro
+  (Settings > Resources > WSL integration > "Enable integration with my default WSL distro"; then
+  `wsl --terminate Ubuntu`). Containers published by Docker Desktop are reachable at `localhost` from inside WSL2.
+- Turn WSLg off. It mounts `/tmp/.X11-unix` read-only, and Xvfb then fails with "Mode of /tmp/.X11-unix should be
+  set to 1777" and "failed to bind listener". In `C:\Users\<you>\.wslconfig`:
+
+  ```ini
+  [wsl2]
+  guiApplications=false
+  ```
+
+  then `wsl --shutdown` from Windows.
 - The harness needs Linux: Xvfb, X screenshots, `pyautogui`, and venvs with `bin/python`.
-- Work in the WSL filesystem. The `other_agents` work is not committed yet, so copy it rather than cloning
-  (or run from `/mnt/d`, slower):
+- Work in the WSL filesystem (`/mnt/d` works, but is slower). `uv` makes the venvs:
 
   ```bash
-  rsync -a --exclude '.venv*' --exclude webarena --exclude agent-s /mnt/d/webarena/webarena/ ~/webarena/ && cd ~/webarena
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  git clone -b other-agents-harness https://github.com/kwangyy/webarena.git ~/webarena && cd ~/webarena
   ```
 
   The `.sh` files are LF (`.gitattributes`), so they run as they are.
@@ -20,7 +31,7 @@ WSL2. None of this has been run end to end yet.
 ## 1. Code and environments
 
 ```bash
-./setup_server.sh                     # clones webarena + the 3 agents at the pinned commits
+bash setup_server.sh                  # clones webarena + the 3 agents at the pinned commits (not executable in git)
 sudo apt-get install -y xvfb xclip tesseract-ocr fonts-liberation fonts-noto-color-emoji
 npx -y playwright install --with-deps chromium
 cd webarena && uv venv -p 3.10 .venv && uv pip install --python .venv/bin/python -r requirements.txt python-dotenv pytest \
@@ -42,6 +53,11 @@ WEBARENA_SSH=local other_agents/reset_sites.sh forum   # starts it and trusts th
 Other sites: `docker load` each image once (links in `webarena/environment_docker/README.md`), then
 `WEBARENA_SSH=local other_agents/reset_sites.sh shopping` (or `shopping_admin`, `gitlab`) starts it and sets its
 host name to `localhost`.
+
+- Downloading the images (2026-12-15): the CMU mirror (`metis.lti.cs.cmu.edu`) refused connections, the
+  archive.org copy has no files, and the Google Drive links answered a scripted download with a "Quota exceeded"
+  page. Downloading from Drive in a browser while signed in to a Google account worked
+  (`shopping_admin_final_0719.tar`, 9.6 GB; 19.9 GB once loaded). `docker load -i D:\...\x.tar` from Windows loads it into the same engine WSL uses.
 
 - Every site must be told the host the `.env` URLs use, or it redirects elsewhere: Magento's base URL (shopping,
   shopping_admin), GitLab's `external_url`. `reset_sites.sh` does both; `WEBARENA_HOST` overrides `localhost`.
@@ -94,14 +110,17 @@ SCRIPTED_ACTIONS=/tmp/noop.json webarena/.venv/bin/python other_agents/run_task.
 webarena/.venv/bin/python other_agents/run_task.py 27 --agent agent_s3 --tag smoke --watch
 ```
 
-- The tests need no sites or model. `test_desktop.py` has never been run (needs Linux with Xvfb).
+- The tests need no sites or model. On 2026-12-15: 32 passed, 1 failed. The failure is
+  `test_setup_opens_start_tabs_with_cookies`: it expects the first tab to be graded, but the grader takes the last
+  tab opened, as jiuwen_arena does (README, "Graded tab").
+- Each agent's adapter tests (`xvfb-run -a .venv-<agent>/bin/python -m pytest other_agents/tests/test_adapters.py`)
+  passed on 2026-12-15: Agent S3 3, VLAA-GUI 2, OS-Symphony 3; the other agents' tests skip.
 - The scripted run needs no model: it checks login, display, answer and grading against the local forum.
 - `--watch` prints a URL; open it in the Windows browser.
 
 ## Not yet tried
 
-- `test_desktop.py`, any run against real sites, any run with a real model.
-- `reset_sites.sh` with `WEBARENA_SSH=local` against real Docker (checked only with stub `docker`/`curl`/`ssh`:
-  the same 35 commands as ssh mode). Its shopping, shopping_admin and gitlab steps have never run from the script
-  in either mode.
+- Any task against real sites, any run with a real model.
+- `reset_sites.sh` with `WEBARENA_SSH=local` for forum, shopping and gitlab. shopping_admin ran on 2026-12-15:
+  the site answered in about 10 s, and the base-URL steps and the final check passed.
 - The judge through OpenRouter.

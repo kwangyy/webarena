@@ -14,8 +14,8 @@
 #
 # Sites: forum (reddit, :9999), shopping (:7770), shopping_admin (:7780),
 # gitlab (:8023). Map and Wikipedia are read-only and never need a reset.
-# Tested: forum (2026-11-25), shopping and shopping_admin (2026-11-26). The shopping, shopping_admin and gitlab steps follow
-# the README but have not been run from this script yet.
+# Tested: forum (2026-11-25), shopping and shopping_admin (2026-11-26). The shopping and gitlab steps follow the README
+# but have not been run from this script yet; shopping_admin ran from it with WEBARENA_SSH=local (2026-12-15).
 set -euo pipefail
 
 SSH_TARGET="${WEBARENA_SSH:-root@157.230.85.206}"
