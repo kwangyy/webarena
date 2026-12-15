@@ -69,6 +69,12 @@ class Adapter:
                            memory_root_path=results_dir, coding_agent_flag=False,
                            enable_gate=True, loop_detection=True, feasibility_check=True)
         self.verifier = VerifierAgent(engine_params, platform="linux")
+        # The verifier always asks for thinking (call_llm_safe_with_thinking), which the vllm engine lacks:
+        # every DONE then fails with "Thinking is not enabled for this engine". Give it the fallback
+        # LMMEngineOpenAI has when thinking is off: a plain call, no thoughts.
+        engine = self.verifier.agent.engine
+        engine.thinking = True
+        engine.generate_with_thinking = lambda messages, **kw: (engine.generate(messages, **kw), None)
         self.instruction: Optional[str] = None
         self.traj_lines: list[str] = []
         self.agent.reset()
