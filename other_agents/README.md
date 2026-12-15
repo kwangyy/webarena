@@ -53,12 +53,24 @@ What the adapters (`adapters/`) change in each agent, and nothing more:
 - **The generated code is checked before it runs.** `action_guard.py` allows only mouse, keyboard and clipboard
   calls and `time.sleep`. Anything else, such as `subprocess`, `requests` or file access, is refused, and the step
   is logged as `blocked`.
-- **The task text** (`prompt.py`) gives the intent, the open tabs, and the site-independent WebArena answer
-  conventions from jiuwen_arena's prompt: bare values, `0` versus `N/A`, and the final page counting as the answer.
-  - jiuwen_arena's per-site skills are **not** included by default. They were written for openjiuwen's tools and
-    tuned on WebArena's test tasks.
-  - `--skills-dir <jiuwen-agent checkout>/jiuwen_arena/skills` inlines them, for a comparison under the same
-    guidance. `result.json` records which was used.
+- **The task text** (`prompt.py`) is jiuwen_arena's, word for word (`jiuwen-agent` at `8877b53`): the intent and
+  open tabs as its `build_query`, its `WEBARENA_RULES`, and the answer rules from its `submit_answer` tool.
+  - Changes, for agents that act on a screen: a short note first that the screen is only a browser; two bullets
+    about openjiuwen's own tools left out (`browser_probe_cards`, `browser_evaluate`); "submit" said as
+    `agent.done(answer=...)`. `instruction_full.txt` in each run is the exact text.
+  - When jiuwen's rules change, copy them again; `test_harness.py` checks the main markers.
+- **Site skills, with and without.** jiuwen_arena always gives openjiuwen its site skills (`skills/<site>/SKILL.md`).
+  Here they are off by default, and `--skills-dir` inlines them, as jiuwen_arena's `--site-guidance inline` does.
+  Run a site both ways, with different tags; `result.json` records which was used (`site_guidance`).
+  - The skills mention a few openjiuwen tools by name (`browser_evaluate`, `read_text`, `browser_click`); they are
+    inlined as they are.
+  - To get them, from the repository root (a gitignored folder; use the commit of the jiuwen runs you compare with):
+
+    ```bash
+    git fetch origin jiuwen-agent
+    mkdir -p jiuwen_skills && git archive 8877b53 jiuwen_arena/skills | tar -x -C jiuwen_skills --strip-components=2
+    # then: run_task.py ... --skills-dir jiuwen_skills
+    ```
 
 ## One-time setup (Linux server)
 
@@ -135,11 +147,11 @@ other_agents/run_site_passes.sh vlaa_gui none map109 map_readers.txt map_writers
 
 **`run_task.py` options:**
 
-- `--max-steps`: one screenshot and one action per step. Default 50, as OS-Symphony and Agent S3 report on OSWorld.
+- `--max-steps`: one screenshot and one action per step. Default 100, as jiuwen_arena's `--max-iterations`.
 - `--time-budget`: seconds for the agent. Default 1800, as jiuwen_arena; 0 means no limit.
 - `--screen-size`: default `1920x1080`.
 - `--sleep-after`: seconds to wait after each action. Default 1.
-- `--skills-dir`: see above.
+- `--skills-dir`: the site skills folder; see above. Default none.
 - `--no-renew-login`: use the existing `.auth/` cookie files instead of logging in afresh.
 - `--chrome-path`: the Chromium to run.
 - `--watch [PORT]`: serve a live, view-only page at `http://127.0.0.1:8765` (or PORT; another run's port in use
@@ -207,8 +219,12 @@ xvfb-run -a .venv-agent-s3/bin/python -m pytest other_agents/tests/test_adapters
 - **Comparability with jiuwen.**
   - The agents see the screen and act with mouse and keyboard; openjiuwen reads the page's DOM. That difference
     is the point of the comparison, but report it with the scores.
-  - The step limits also differ: jiuwen_arena caps model calls at 100 per task. A step here is one action, which
-    can take 2–4 model calls: worker, reflection, grounding, and the verifier in VLAA-GUI.
+  - Both cap a task at 100 turns: jiuwen_arena at 100 model calls, each an openjiuwen turn; here at 100 steps,
+    each one action. A step can take 2–4 model calls (worker, reflection, grounding, and the verifier in VLAA-GUI),
+    so these agents make more calls for the same cap.
+  - The task text is the same apart from the changes above. Not the same: jiuwen's `submit_answer` refuses a first
+    "Done" on a store page filtered with `?cat=`, and jiuwen grades the agent's last message when it never submits.
+    These agents get neither.
 - **Grounding endpoint.** UI-TARS-1.5-7B on OpenRouter is the cheapest way to start. The agents' papers used
   their own vLLM servers; check its clicks land on target in the first runs' `trajectory.jsonl`.
 - **Graded tab.** It is the last tab opened, not the one the agent ended on. Through Playwright every tab reports

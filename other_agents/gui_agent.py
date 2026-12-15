@@ -46,7 +46,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--task-id", required=True)
     p.add_argument("--instruction-file", required=True)
     p.add_argument("--results-dir", required=True)
-    p.add_argument("--max-steps", type=int, default=50)
+    p.add_argument("--max-steps", type=int, default=100)
     p.add_argument("--screen-size", default="1920x1080")
     p.add_argument("--sleep-after", type=float, default=1.0)
     p.add_argument("--cdp-url", default="")

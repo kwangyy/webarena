@@ -123,6 +123,17 @@ def test_instruction_has_task_tabs_and_rules(tmp_path):
     assert text.startswith("Task: What is the top-1 best-selling product in 2022")
     assert "- http://h:7780/admin\n- http://h:7770/" in text
     assert "agent.done(answer=" in text and "agent.fail()" in text and "Guide to" not in text
+    # jiuwen_arena's rules, without the bullets about openjiuwen's own tools
+    assert "Zero is an answer." in text and "hard to find is not missing" in text
+    assert "browser_probe_cards" not in text and "browser_evaluate" not in text and "submit_answer" not in text
+
+
+def test_run_defaults_match_jiuwen():
+    from other_agents.run_task import parse_args
+
+    args = parse_args(["41", "--agent", "scripted"])
+    assert args.max_steps == 100 and args.skills_dir == ""
+
 
 
 def test_site_guides_inline_only_the_start_sites(tmp_path):

@@ -46,8 +46,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("task_id", type=int, help="task_id in config_files/test.raw.json (0-811)")
     p.add_argument("--agent", required=True, choices=AGENTS)
     p.add_argument("--tag", default="run", help="results go to results/other_agents/<agent>/<task_id>_<tag>/")
-    p.add_argument("--max-steps", type=int, default=50,
-                   help="agent steps (one screenshot and one action each); OSWorld runs use 50 or 100")
+    p.add_argument("--max-steps", type=int, default=100,
+                   help="agent steps (one screenshot and one action each); 100, as jiuwen_arena's --max-iterations "
+                        "(openjiuwen's agent turns)")
     p.add_argument("--time-budget", type=int, default=1800, help="seconds for the agent; 0 = no limit")
     p.add_argument("--screen-size", default="1920x1080",
                    help="the display, which the browser window fills (OSWorld's default, which the agents and "
