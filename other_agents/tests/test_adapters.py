@@ -3,6 +3,7 @@
 Run in each agent's venv; the agents that are not installed there are skipped:
 
     .venv-agent-s3/bin/python -m pytest other_agents/tests/test_adapters.py
+    .venv-vlaa-gui/bin/python -m pytest other_agents/tests/test_adapters.py
 
 It checks what the WebArena runs rely on, through the agents' own code paths:
 the model is offered done(answer) and not the hidden actions; the action the
@@ -49,12 +50,13 @@ def offered(cls) -> set[str]:
 
 def create_code(name: str, aci, code: str):
     """The agent's own create_pyautogui_code: how its worker turns the model's code into an action."""
-    utils = {"agent_s3": "gui_agents.s3.utils.common_utils"}[name]
+    utils = {"agent_s3": "gui_agents.s3.utils.common_utils",
+             "vlaa_gui": "vlaa_gui.utils.common_utils"}[name]
     result = importlib.import_module(utils).create_pyautogui_code(aci, code, {"screenshot": b""})
     return result[0] if isinstance(result, tuple) else result
 
 
-@pytest.mark.parametrize("name", ["agent_s3"])
+@pytest.mark.parametrize("name", ["agent_s3", "vlaa_gui"])
 def test_done_takes_the_answer_and_hidden_actions_are_gone(name, tmp_path):
     _, adapter = adapter_or_skip(name, tmp_path)
     actions = offered(type(adapter.aci))
@@ -80,7 +82,7 @@ def test_agent_s3_prompt_lists_done_with_answer(tmp_path):
     assert "def open(" not in prompt and "def switch_applications(" not in prompt
 
 
-@pytest.mark.parametrize("name", ["agent_s3"])
+@pytest.mark.parametrize("name", ["agent_s3", "vlaa_gui"])
 def test_gui_actions_pass_the_guard(name, tmp_path, monkeypatch):
     _, adapter = adapter_or_skip(name, tmp_path)
     aci = adapter.aci

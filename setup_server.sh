@@ -18,3 +18,4 @@ pin agent-core     https://github.com/openjiuwen-ai/agent-core.git    5c7c2662b7
 
 # Other computer-use agents for other_agents/ (setup_agents.sh then builds a venv for each)
 pin agent-s        https://github.com/simular-ai/Agent-S.git          e1415a86ab9fda3a7bb3c9022a2c21c1997d80e0
+pin vlaa-gui       https://github.com/UCSC-VLAA/VLAA-GUI.git          6a086a3e345bc5aa56418d0939e6435c09b5e0e9
