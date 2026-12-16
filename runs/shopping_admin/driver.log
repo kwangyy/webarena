@@ -351,3 +351,11 @@
 2026-12-16 10:06:33 start agent_s3 sa_noskills_a_w task 543
 2026-12-16 10:33:21 done  agent_s3 sa_noskills_a_w task 543: score=0.0 status=stopped at the step limit without done() or fail()
 2026-12-16 10:33:21 chunk end (window over, writers left)
+2026-12-16 10:48:33 starting dockerd
+2026-12-16 10:48:33 removed stale docker.pid (pid 500 is gone)
+2026-12-16 10:48:34 chunk start (launch window 2100s)
+2026-12-16 10:48:40 start agent_s3 sa_noskills_a_w task 544
+2026-12-16 11:17:08 done  agent_s3 sa_noskills_a_w task 544: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-16 11:17:08 start agent_s3 sa_noskills_a_w task 545
+2026-12-16 11:47:15 done  agent_s3 sa_noskills_a_w task 545: score=0.0 status=timeout
+2026-12-16 11:47:15 chunk end (window over, writers left)
