@@ -1,10 +1,10 @@
-# shopping_admin benchmark report (2026-12-16 04:44:07 UTC)
+# shopping_admin benchmark report (2026-12-16 05:43:53 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 readers, 91 writers, 182 total.
 
 | Agent | Skills | Pass | Readers | Writers | Total | Timeouts | Stopped early | Gave up | Median s/task |
 |---|---|---|---|---|---|---|---|---|---|
-| agent_s3 | noskills | a | 61/91 = 67.0% | 21/91 = 23.1% (23/91 run) | 82/182 = 45.1% (114/182 run) | 11 | 0 | 0 | 128 |
+| agent_s3 | noskills | a | 61/91 = 67.0% | 23/91 = 25.3% (27/91 run) | 84/182 = 46.2% (118/182 run) | 13 | 0 | 0 | 128 |
 | agent_s3 | noskills | b | not run | | | | | | |
 | os_symphony | noskills | a | not run | | | | | | |
 | os_symphony | noskills | b | not run | | | | | | |
