@@ -338,3 +338,16 @@
 2026-12-16 09:04:42 start agent_s3 sa_noskills_a_w task 538
 2026-12-16 09:04:46 PAUSED by user request: driver stopped after launching the task above; that task runs to completion
 2026-12-16 09:10:46 paused: last task finished, nothing running
+2026-12-16 09:48:12 --- back on the cloud machine: pass a writers 423-505 taken from the local machine's run; writers from 538 on run on this machine's site, whose earlier writer changes came from the cloud's own earlier runs of 423-503 (see RESUME.md) ---
+2026-12-16 09:48:34 chunk start (launch window 2100s)
+2026-12-16 09:48:34 start agent_s3 sa_noskills_a_w task 539
+2026-12-16 09:52:08 done  agent_s3 sa_noskills_a_w task 539: score=1.0 status=completed
+2026-12-16 09:52:08 start agent_s3 sa_noskills_a_w task 540
+2026-12-16 09:55:28 done  agent_s3 sa_noskills_a_w task 540: score=1.0 status=completed
+2026-12-16 09:55:28 start agent_s3 sa_noskills_a_w task 541
+2026-12-16 09:59:00 done  agent_s3 sa_noskills_a_w task 541: score=1.0 status=completed
+2026-12-16 09:59:00 start agent_s3 sa_noskills_a_w task 542
+2026-12-16 10:06:33 done  agent_s3 sa_noskills_a_w task 542: score=1.0 status=completed
+2026-12-16 10:06:33 start agent_s3 sa_noskills_a_w task 543
+2026-12-16 10:33:21 done  agent_s3 sa_noskills_a_w task 543: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-16 10:33:21 chunk end (window over, writers left)
