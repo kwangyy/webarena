@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Publish benchmark progress to the other-agents-runs branch (worktree /root/runs_branch).
+"""Publish benchmark progress to the other-agents-runs branch (worktree /home/femi/runs_branch).
 
 Writes under runs/shopping_admin/:
   RESULTS.md        score tables (report.py)
   results.jsonl     one compact line per finished run
   driver.log        the chunk driver's log
-  notes/            per-chunk notes (written by the chunk subagent into /root/sa_driver/notes/)
+  notes/            per-chunk notes (written by the chunk subagent into /home/femi/sa_driver/notes/)
   logs/<ts>.tgz     text logs of the runs finished since the last publish (no screenshots, no auth cookies)
   tools/            driver.py, report.py, publish.py, chunk.sh
 Refuses to commit if anything looks like an API key. Exit 0 = pushed (or nothing new), 1 = refused/failed.
@@ -21,14 +21,14 @@ import tarfile
 import time
 
 R = os.path.expanduser("~/webarena/results/other_agents")
-HOME = "/root/sa_driver"
-WT = "/root/runs_branch"
+HOME = "/home/femi/sa_driver"
+GCM = "/mnt/d/Git/mingw64/bin/git-credential-manager.exe"  # Windows Git Credential Manager (WSL has no helper)
+WT = "/home/femi/runs_branch"
 OUT = os.path.join(WT, "runs", "shopping_admin")
 PUBLISHED = os.path.join(HOME, "state", "published.txt")
 KEY = re.compile(rb"sk-or-v1-[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{32,}|Bearer\s+[A-Za-z0-9._-]{20,}")
 RUN_FILES = ("result.json", "trajectory.jsonl", "agent.log", "instruction_full.txt")
-ATTRIBUTION = ("\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
-               "Claude-Session: https://claude.ai/code/session_019UFHZTM9L7FQ9wQfidUND9")
+ATTRIBUTION = ("\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
 
 
 def run(cmd, cwd=WT):
@@ -113,12 +113,13 @@ def main() -> int:
         return 0
     n_runs = len(rows)
     msg = f"shopping_admin runs: {n_runs} finished runs ({len(new)} new)" + ATTRIBUTION
-    c = run(["git", "commit", "-q", "-m", msg])
+    c = run(["git", "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit", "-q", "-m", msg])  # same author as the earlier commits on this branch
     if c.returncode != 0:
         print("commit failed:", c.stderr.strip())
         return 1
     for attempt in range(4):
-        p = run(["git", "push", "-q", "-u", "origin", "other-agents-runs"])
+        p = subprocess.run(["git", "-c", "credential.helper=", "-c", "credential.helper=" + GCM, "push", "-q", "-u", "origin", "other-agents-runs"],
+                           cwd=WT, capture_output=True, text=True, timeout=120, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
         if p.returncode == 0:
             break
         time.sleep(2 ** (attempt + 1))

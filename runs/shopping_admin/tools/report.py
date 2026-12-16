@@ -7,10 +7,10 @@ import sys
 import time
 
 R = os.path.expanduser("~/webarena/results/other_agents")
-STATE = "/root/sa_driver/state"
-READERS = [int(x) for x in open(f"{R}/shopping_admin_readers.txt").read().split()]
-WRITERS = [int(x) for x in open(f"{R}/shopping_admin_writers.txt").read().split()]
-FUZZY = [int(x) for x in open(f"{R}/shopping_admin_fuzzy.txt").read().split()]
+STATE = "/home/femi/sa_driver/state"
+READERS = [int(x) for line in open(f"{R}/shopping_admin_readers.txt") if not line.startswith("#") for x in line.split()]
+WRITERS = [int(x) for line in open(f"{R}/shopping_admin_writers.txt") if not line.startswith("#") for x in line.split()]
+FUZZY = [int(x) for line in open(f"{R}/shopping_admin_fuzzy.txt") if not line.startswith("#") for x in line.split()]
 COMBOS = [("agent_s3", "noskills"), ("os_symphony", "noskills"), ("vlaa_gui", "noskills"),
           ("agent_s3", "skills"), ("os_symphony", "skills"), ("vlaa_gui", "skills")]
 

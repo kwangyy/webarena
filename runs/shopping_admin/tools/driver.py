@@ -2,7 +2,7 @@
 """Resumable chunk driver for the shopping_admin benchmark (same protocol as other_agents/run_site_passes.sh).
 
 Six combinations, two passes each; each pass = reset site, readers 3 at a time, then writers one at a time.
-All state is read from disk (result.json files plus marker files in /root/sa_driver/state), so a chunk can stop
+All state is read from disk (result.json files plus marker files in /home/femi/sa_driver/state), so a chunk can stop
 at any point between tasks and the next chunk carries on.
 
 One chunk: start tasks for LAUNCH_WINDOW seconds, then wait for those running to finish, then exit.
@@ -25,7 +25,7 @@ import time
 
 REPO = os.path.expanduser("~/webarena")
 R = os.path.join(REPO, "results", "other_agents")
-HOME = "/root/sa_driver"
+HOME = "/home/femi/sa_driver"
 STATE = os.path.join(HOME, "state")
 ASIDE = os.path.join(HOME, "set_aside")
 LOG = os.path.join(HOME, "driver.log")
@@ -34,8 +34,8 @@ RUN_TASK = os.path.join(REPO, "other_agents", "run_task.py")
 LAUNCH_WINDOW = int(os.environ.get("LAUNCH_WINDOW", 35 * 60))
 COMBOS = [("agent_s3", "noskills"), ("os_symphony", "noskills"), ("vlaa_gui", "noskills"),
           ("agent_s3", "skills"), ("os_symphony", "skills"), ("vlaa_gui", "skills")]
-READERS = [int(x) for x in open(os.path.join(R, "shopping_admin_readers.txt")).read().split()]
-WRITERS = [int(x) for x in open(os.path.join(R, "shopping_admin_writers.txt")).read().split()]
+READERS = [int(x) for line in open(os.path.join(R, "shopping_admin_readers.txt")) if not line.startswith("#") for x in line.split()]
+WRITERS = [int(x) for line in open(os.path.join(R, "shopping_admin_writers.txt")) if not line.startswith("#") for x in line.split()]
 MODEL_DOWN = "stopped early: no model call succeeded"
 
 
@@ -84,27 +84,13 @@ def sh(cmd: str, timeout: int = 1800) -> tuple[int, str]:
 
 
 def ensure_docker() -> None:
-    if sh("sudo docker info >/dev/null 2>&1")[0] == 0:
-        return
-    log("starting dockerd")
-    # After a machine restart the old pid file can name a PID now used by another process: dockerd then refuses to start.
-    try:
-        pid = open("/var/run/docker.pid").read().strip()
-        comm = open(f"/proc/{pid}/comm").read().strip() if pid and os.path.exists(f"/proc/{pid}") else ""
-        if comm != "dockerd":
-            sh("sudo rm -f /var/run/docker.pid")
-            log(f"removed stale docker.pid (pid {pid} is {comm or 'gone'})")
-    except FileNotFoundError:
-        pass
-    # Same for the containerd that dockerd manages, when no containerd is running.
-    if sh("pgrep -x containerd >/dev/null")[0] != 0:
-        sh("sudo rm -f /var/run/docker/containerd/containerd.pid /run/docker/containerd/containerd.pid")
-    subprocess.Popen("sudo nohup dockerd >> /root/sa_driver/dockerd.log 2>&1 &", shell=True)
+    # This machine runs Docker Desktop (WSL integration, no sudo): wait for it, never start dockerd here.
     for _ in range(60):
-        if sh("sudo docker info >/dev/null 2>&1")[0] == 0:
+        if sh("docker info >/dev/null 2>&1")[0] == 0:
             return
-        time.sleep(1)
-    raise SystemExit("dockerd did not start")
+        time.sleep(5)
+    log("docker not available (start Docker Desktop)")
+    sys.exit(4)
 
 
 def site_up(wait: int = 600) -> bool:
@@ -128,7 +114,7 @@ def reset_site(marker: str) -> None:
 
 
 def start_existing_site() -> None:
-    sh("sudo docker start shopping_admin >/dev/null 2>&1")
+    sh("docker start shopping_admin >/dev/null 2>&1")
     if not site_up():
         log("site did not come back after docker start")
         sys.exit(4)

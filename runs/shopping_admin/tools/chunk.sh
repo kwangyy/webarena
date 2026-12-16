@@ -1,7 +1,7 @@
 #!/bin/bash
 # chunk.sh start : start one chunk of the driver in the background (no-op if a driver is already running)
 # chunk.sh wait  : block up to 9 minutes; print RUNNING, or FINISHED exit=<code> with the chunk's log lines
-H=/root/sa_driver
+H=/home/femi/sa_driver
 case "$1" in
   start)
     if pgrep -f "$H/driver.py" >/dev/null; then echo "ALREADY RUNNING"; exit 0; fi
