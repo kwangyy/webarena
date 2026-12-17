@@ -949,3 +949,31 @@
 2026-12-17 18:47:20 done  os_symphony sa_noskills_a_r task 1: score=0.0 status=timeout
 2026-12-17 18:47:25 done  os_symphony sa_noskills_a_r task 2: score=0.0 status=timeout
 2026-12-17 18:47:25 chunk end (window over, readers left)
+2026-12-17 18:48:39 chunk start (launch window 2100s)
+2026-12-17 18:48:39 start os_symphony sa_noskills_a_r task 4
+2026-12-17 18:48:44 start os_symphony sa_noskills_a_r task 5
+2026-12-17 18:48:49 start os_symphony sa_noskills_a_r task 6
+2026-12-17 18:55:29 done  os_symphony sa_noskills_a_r task 6: score=0.0 status=completed
+2026-12-17 18:55:34 start os_symphony sa_noskills_a_r task 11
+2026-12-17 18:58:04 done  os_symphony sa_noskills_a_r task 11: score=1.0 status=completed
+2026-12-17 18:58:09 start os_symphony sa_noskills_a_r task 12
+2026-12-17 19:00:14 done  os_symphony sa_noskills_a_r task 12: score=1.0 status=completed
+2026-12-17 19:00:19 start os_symphony sa_noskills_a_r task 13
+2026-12-17 19:01:24 done  os_symphony sa_noskills_a_r task 5: score=0.0 status=completed
+2026-12-17 19:01:29 start os_symphony sa_noskills_a_r task 14
+2026-12-17 19:01:49 done  os_symphony sa_noskills_a_r task 13: score=1.0 status=completed
+2026-12-17 19:01:54 start os_symphony sa_noskills_a_r task 15
+2026-12-17 19:07:04 done  os_symphony sa_noskills_a_r task 15: score=1.0 status=completed
+2026-12-17 19:07:09 start os_symphony sa_noskills_a_r task 41
+2026-12-17 19:07:54 done  os_symphony sa_noskills_a_r task 4: score=1.0 status=completed
+2026-12-17 19:07:59 start os_symphony sa_noskills_a_r task 42
+2026-12-17 19:09:09 done  os_symphony sa_noskills_a_r task 42: score=1.0 status=completed
+2026-12-17 19:09:14 start os_symphony sa_noskills_a_r task 43
+2026-12-17 19:09:54 done  os_symphony sa_noskills_a_r task 43: score=1.0 status=completed
+2026-12-17 19:09:59 start os_symphony sa_noskills_a_r task 62
+2026-12-17 19:10:59 done  os_symphony sa_noskills_a_r task 41: score=1.0 status=completed
+2026-12-17 19:11:04 start os_symphony sa_noskills_a_r task 63
+2026-12-17 19:28:10 done  os_symphony sa_noskills_a_r task 14: score=1.0 status=completed
+2026-12-17 19:40:05 done  os_symphony sa_noskills_a_r task 62: score=0.0 status=timeout
+2026-12-17 19:41:10 done  os_symphony sa_noskills_a_r task 63: score=0.0 status=timeout
+2026-12-17 19:41:10 chunk end (window over, readers left)
