@@ -931,3 +931,21 @@
 2026-12-17 17:22:44 start agent_s3 sa_noskills_b_w task 781
 2026-12-17 17:24:28 done  agent_s3 sa_noskills_b_w task 781: score=1.0 status=completed
 2026-12-17 17:24:28 chunk end (window over, writers left)
+2026-12-17 17:48:45 starting dockerd
+2026-12-17 17:48:45 removed stale docker.pid (pid 497 is gone)
+2026-12-17 17:48:46 chunk start (launch window 2100s)
+2026-12-17 17:48:54 start agent_s3 sa_noskills_b_w task 782
+2026-12-17 18:16:39 done  agent_s3 sa_noskills_b_w task 782: score=0.0 status=completed
+2026-12-17 18:16:39 === agent_s3 noskills pass b: done
+2026-12-17 18:16:39 === os_symphony noskills pass a: start
+2026-12-17 18:16:39 resetting shopping_admin
+2026-12-17 18:17:04 reset ok
+2026-12-17 18:17:04 start os_symphony sa_noskills_a_r task 0
+2026-12-17 18:17:09 start os_symphony sa_noskills_a_r task 1
+2026-12-17 18:17:14 start os_symphony sa_noskills_a_r task 2
+2026-12-17 18:21:24 done  os_symphony sa_noskills_a_r task 0: score=1.0 status=completed
+2026-12-17 18:21:29 start os_symphony sa_noskills_a_r task 3
+2026-12-17 18:25:29 done  os_symphony sa_noskills_a_r task 3: score=1.0 status=completed
+2026-12-17 18:47:20 done  os_symphony sa_noskills_a_r task 1: score=0.0 status=timeout
+2026-12-17 18:47:25 done  os_symphony sa_noskills_a_r task 2: score=0.0 status=timeout
+2026-12-17 18:47:25 chunk end (window over, readers left)
