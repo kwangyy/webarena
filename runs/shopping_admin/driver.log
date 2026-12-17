@@ -901,3 +901,9 @@
 2026-12-17 15:19:36 start agent_s3 sa_noskills_b_w task 769
 2026-12-17 15:43:48 done  agent_s3 sa_noskills_b_w task 769: score=1.0 status=completed
 2026-12-17 15:43:48 chunk end (window over, writers left)
+2026-12-17 15:48:42 chunk start (launch window 2100s)
+2026-12-17 15:48:42 start agent_s3 sa_noskills_b_w task 770
+2026-12-17 15:55:45 done  agent_s3 sa_noskills_b_w task 770: score=1.0 status=completed
+2026-12-17 15:55:45 start agent_s3 sa_noskills_b_w task 771
+2026-12-17 16:25:59 done  agent_s3 sa_noskills_b_w task 771: score=0.0 status=timeout
+2026-12-17 16:25:59 chunk end (window over, writers left)
