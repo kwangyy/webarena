@@ -811,3 +811,9 @@
 2026-12-17 08:32:15 start agent_s3 sa_noskills_b_w task 543
 2026-12-17 09:02:23 done  agent_s3 sa_noskills_b_w task 543: score=0.0 status=timeout
 2026-12-17 09:02:23 chunk end (window over, writers left)
+2026-12-17 09:03:17 chunk start (launch window 2100s)
+2026-12-17 09:03:17 start agent_s3 sa_noskills_b_w task 544
+2026-12-17 09:33:24 done  agent_s3 sa_noskills_b_w task 544: score=0.0 status=timeout
+2026-12-17 09:33:24 start agent_s3 sa_noskills_b_w task 545
+2026-12-17 09:58:36 done  agent_s3 sa_noskills_b_w task 545: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-17 09:58:36 chunk end (window over, writers left)
