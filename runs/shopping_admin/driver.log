@@ -1245,3 +1245,9 @@
 2026-12-18 08:19:11 start os_symphony sa_noskills_a_w task 500
 2026-12-18 08:49:18 done  os_symphony sa_noskills_a_w task 500: score=0.0 status=timeout
 2026-12-18 08:49:18 chunk end (window over, writers left)
+2026-12-18 08:50:07 chunk start (launch window 2100s)
+2026-12-18 08:50:07 start os_symphony sa_noskills_a_w task 501
+2026-12-18 09:12:54 done  os_symphony sa_noskills_a_w task 501: score=1.0 status=completed
+2026-12-18 09:12:54 start os_symphony sa_noskills_a_w task 502
+2026-12-18 09:33:11 done  os_symphony sa_noskills_a_w task 502: score=1.0 status=completed
+2026-12-18 09:33:11 chunk end (window over, writers left)
