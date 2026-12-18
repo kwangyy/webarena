@@ -1279,3 +1279,13 @@
 2026-12-18 12:06:52 start os_symphony sa_noskills_a_w task 542
 2026-12-18 12:37:00 done  os_symphony sa_noskills_a_w task 542: score=0.0 status=timeout
 2026-12-18 12:37:00 chunk end (window over, writers left)
+2026-12-18 12:48:41 starting dockerd
+2026-12-18 12:48:41 removed stale docker.pid (pid 496 is gone)
+2026-12-18 12:48:43 chunk start (launch window 2100s)
+2026-12-18 12:48:49 start os_symphony sa_noskills_a_w task 543
+2026-12-18 12:48:53 retry os_symphony sa_noskills_a_w task 543 (chrome_crash, try 1)
+2026-12-18 12:48:53 start os_symphony sa_noskills_a_w task 543
+2026-12-18 13:19:03 done  os_symphony sa_noskills_a_w task 543: score=0.0 status=timeout
+2026-12-18 13:19:03 start os_symphony sa_noskills_a_w task 544
+2026-12-18 13:49:11 done  os_symphony sa_noskills_a_w task 544: score=0.0 status=timeout
+2026-12-18 13:49:11 chunk end (window over, writers left)
