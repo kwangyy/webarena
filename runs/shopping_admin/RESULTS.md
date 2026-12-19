@@ -1,4 +1,4 @@
-# shopping_admin benchmark report (2026-12-19 13:53:15 UTC)
+# shopping_admin benchmark report (2026-12-19 14:50:26 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 readers, 91 writers, 182 total.
 
@@ -8,8 +8,8 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 
 | agent_s3 | noskills | b | 60/91 = 65.9% | 58/91 = 63.7% | 118/182 = 64.8% | 28 | 0 | 0 | 142 |
 | agent_s3 | noskills | **avg** | 60.5/91 = 66.5% | 58.0/91 = 63.7% | 118.5/182 = 65.1% | | | | |
 | os_symphony | noskills | a | 64/91 = 70.3% | 54/91 = 59.3% | 118/182 = 64.8% | 35 | 1 | 0 | 351 |
-| os_symphony | noskills | b | 56/91 = 61.5% | 21/91 = 23.1% (25/91 run) | 77/182 = 42.3% (116/182 run) | 21 | 2 | 0 | 208 |
-| os_symphony | noskills | **avg** | 60.0/91 = 65.9% | 37.5/91 = 41.2% | 97.5/182 = 53.6% | | | | |
+| os_symphony | noskills | b | 56/91 = 61.5% | 22/91 = 24.2% (28/91 run) | 78/182 = 42.9% (119/182 run) | 22 | 2 | 0 | 211 |
+| os_symphony | noskills | **avg** | 60.0/91 = 65.9% | 38.0/91 = 41.8% | 98.0/182 = 53.8% | | | | |
 | vlaa_gui | noskills | a | not run | | | | | | |
 | vlaa_gui | noskills | b | not run | | | | | | |
 | agent_s3 | skills | a | not run | | | | | | |
