@@ -1407,3 +1407,14 @@
 2026-12-19 00:19:36 start os_symphony sa_noskills_a_w task 779
 2026-12-19 00:32:00 done  os_symphony sa_noskills_a_w task 779: score=1.0 status=completed
 2026-12-19 00:32:00 chunk end (window over, writers left)
+2026-12-19 00:48:40 starting dockerd
+2026-12-19 00:48:41 removed stale docker.pid (pid 497 is gone)
+2026-12-19 00:48:42 chunk start (launch window 2100s)
+2026-12-19 00:48:49 start os_symphony sa_noskills_a_w task 780
+2026-12-19 00:58:57 done  os_symphony sa_noskills_a_w task 780: score=0.0 status=completed
+2026-12-19 00:58:57 start os_symphony sa_noskills_a_w task 781
+2026-12-19 01:01:42 done  os_symphony sa_noskills_a_w task 781: score=1.0 status=completed
+2026-12-19 01:01:42 start os_symphony sa_noskills_a_w task 782
+2026-12-19 01:32:00 done  os_symphony sa_noskills_a_w task 782: score=0.0 status=timeout
+2026-12-19 01:32:00 === os_symphony noskills pass a: done
+2026-12-19 01:32:00 chunk end (window over)
