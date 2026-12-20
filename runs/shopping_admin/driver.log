@@ -1891,3 +1891,28 @@
 2026-12-20 05:23:58 start os_symphony sa_noskills_b_w task 454
 2026-12-20 05:33:06 done  os_symphony sa_noskills_b_w task 454: score=1.0 status=completed
 2026-12-20 05:33:06 chunk end (window over, writers left)
+2026-12-20 05:46:40 manual: split across two machines: this machine runs agent_s3/os_symphony/vlaa_gui noskills + agent_s3 skills (combos.txt); another session runs os_symphony skills + vlaa_gui skills, publishing to other-agents-runs-2
+2026-12-20 05:48:52 starting dockerd
+2026-12-20 05:48:52 removed stale docker.pid (pid 511 is gone)
+2026-12-20 05:48:53 chunk start (launch window 2100s)
+2026-12-20 05:49:00 start os_symphony sa_noskills_b_w task 455
+2026-12-20 05:51:34 done  os_symphony sa_noskills_b_w task 455: score=1.0 status=completed
+2026-12-20 05:51:34 start os_symphony sa_noskills_b_w task 456
+2026-12-20 05:58:54 done  os_symphony sa_noskills_b_w task 456: score=1.0 status=completed
+2026-12-20 05:58:54 start os_symphony sa_noskills_b_w task 457
+2026-12-20 06:01:19 done  os_symphony sa_noskills_b_w task 457: score=1.0 status=completed
+2026-12-20 06:01:19 start os_symphony sa_noskills_b_w task 458
+2026-12-20 06:02:26 done  os_symphony sa_noskills_b_w task 458: score=1.0 status=completed
+2026-12-20 06:02:26 start os_symphony sa_noskills_b_w task 459
+2026-12-20 06:03:38 done  os_symphony sa_noskills_b_w task 459: score=1.0 status=completed
+2026-12-20 06:03:38 start os_symphony sa_noskills_b_w task 460
+2026-12-20 06:04:31 done  os_symphony sa_noskills_b_w task 460: score=1.0 status=completed
+2026-12-20 06:04:31 start os_symphony sa_noskills_b_w task 461
+2026-12-20 06:05:18 done  os_symphony sa_noskills_b_w task 461: score=1.0 status=completed
+2026-12-20 06:05:18 start os_symphony sa_noskills_b_w task 462
+2026-12-20 06:06:39 done  os_symphony sa_noskills_b_w task 462: score=1.0 status=completed
+2026-12-20 06:06:39 start os_symphony sa_noskills_b_w task 463
+2026-12-20 06:07:41 done  os_symphony sa_noskills_b_w task 463: score=1.0 status=completed
+2026-12-20 06:07:41 start os_symphony sa_noskills_b_w task 464
+2026-12-20 06:37:49 done  os_symphony sa_noskills_b_w task 464: score=0.0 status=timeout
+2026-12-20 06:37:49 chunk end (window over, writers left)
