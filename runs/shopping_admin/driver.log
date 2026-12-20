@@ -1876,3 +1876,18 @@
 2026-12-20 04:31:06 start os_symphony sa_noskills_b_w task 776
 2026-12-20 04:34:01 done  os_symphony sa_noskills_b_w task 776: score=1.0 status=completed
 2026-12-20 04:34:01 start os_symphony sa_noskills_b_w task 777
+2026-12-20 04:50:34 manual: user chose to redo os_symphony sa_noskills pass b writers after 777 was cut off by a container restart at 04:34 (first-attempt writer results set aside as pass_redo)
+2026-12-20 04:50:46 starting dockerd
+2026-12-20 04:50:46 removed stale docker.pid (pid 495 is gone)
+2026-12-20 04:50:48 chunk start (launch window 2100s)
+2026-12-20 04:50:48 writer(s) [777] cut off in os_symphony noskills pass b: redo this pass's writers from a reset
+2026-12-20 04:50:48 === os_symphony noskills pass b: start
+2026-12-20 04:50:48 resetting shopping_admin
+2026-12-20 04:51:13 reset ok
+2026-12-20 04:51:13 start os_symphony sa_noskills_b_w task 423
+2026-12-20 05:21:46 done  os_symphony sa_noskills_b_w task 423: score=0.0 status=timeout
+2026-12-20 05:21:46 start os_symphony sa_noskills_b_w task 453
+2026-12-20 05:23:58 done  os_symphony sa_noskills_b_w task 453: score=1.0 status=completed
+2026-12-20 05:23:58 start os_symphony sa_noskills_b_w task 454
+2026-12-20 05:33:06 done  os_symphony sa_noskills_b_w task 454: score=1.0 status=completed
+2026-12-20 05:33:06 chunk end (window over, writers left)
