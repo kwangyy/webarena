@@ -1970,3 +1970,13 @@
 2026-12-20 11:14:47 start os_symphony sa_noskills_b_w task 499
 2026-12-20 11:26:36 done  os_symphony sa_noskills_b_w task 499: score=1.0 status=completed
 2026-12-20 11:26:36 chunk end (window over, writers left)
+2026-12-20 11:48:47 starting dockerd
+2026-12-20 11:48:47 removed stale docker.pid (pid 496 is gone)
+2026-12-20 11:48:48 chunk start (launch window 2100s)
+2026-12-20 11:48:54 start os_symphony sa_noskills_b_w task 500
+2026-12-20 11:57:04 done  os_symphony sa_noskills_b_w task 500: score=0.0 status=completed
+2026-12-20 11:57:04 start os_symphony sa_noskills_b_w task 501
+2026-12-20 12:11:50 done  os_symphony sa_noskills_b_w task 501: score=1.0 status=completed
+2026-12-20 12:11:50 start os_symphony sa_noskills_b_w task 502
+2026-12-20 12:41:58 done  os_symphony sa_noskills_b_w task 502: score=0.0 status=timeout
+2026-12-20 12:41:58 chunk end (window over, writers left)
