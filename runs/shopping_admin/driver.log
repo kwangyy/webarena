@@ -1845,3 +1845,18 @@
 2026-12-20 03:21:48 start os_symphony sa_noskills_b_w task 710
 2026-12-20 03:25:56 done  os_symphony sa_noskills_b_w task 710: score=1.0 status=completed
 2026-12-20 03:25:56 chunk end (window over, writers left)
+2026-12-20 03:26:44 manual: cleared gave-up marker for os_symphony sa_noskills_b_w task 701 (3 chrome startup crashes after dockerd restart); rerun out of order after 702-710
+2026-12-20 03:29:07 chunk start (launch window 2100s)
+2026-12-20 03:29:07 start os_symphony sa_noskills_b_w task 701
+2026-12-20 03:33:02 done  os_symphony sa_noskills_b_w task 701: score=0.0 status=completed
+2026-12-20 03:33:02 start os_symphony sa_noskills_b_w task 711
+2026-12-20 03:38:48 done  os_symphony sa_noskills_b_w task 711: score=1.0 status=completed
+2026-12-20 03:38:48 start os_symphony sa_noskills_b_w task 712
+2026-12-20 03:55:12 done  os_symphony sa_noskills_b_w task 712: score=1.0 status=completed
+2026-12-20 03:55:12 start os_symphony sa_noskills_b_w task 713
+2026-12-20 03:56:44 done  os_symphony sa_noskills_b_w task 713: score=1.0 status=completed
+2026-12-20 03:56:44 start os_symphony sa_noskills_b_w task 768
+2026-12-20 03:59:56 done  os_symphony sa_noskills_b_w task 768: score=1.0 status=completed
+2026-12-20 03:59:56 start os_symphony sa_noskills_b_w task 769
+2026-12-20 04:11:54 done  os_symphony sa_noskills_b_w task 769: score=0.0 status=completed
+2026-12-20 04:11:54 chunk end (window over, writers left)
