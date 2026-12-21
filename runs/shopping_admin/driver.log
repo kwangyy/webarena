@@ -2499,3 +2499,9 @@
 2026-12-21 20:18:55 start vlaa_gui sa_noskills_a_w task 547
 2026-12-21 20:49:02 done  vlaa_gui sa_noskills_a_w task 547: score=0.0 status=timeout
 2026-12-21 20:49:02 chunk end (window over, writers left)
+2026-12-21 20:49:52 chunk start (launch window 2100s)
+2026-12-21 20:49:52 start vlaa_gui sa_noskills_a_w task 548
+2026-12-21 21:04:34 done  vlaa_gui sa_noskills_a_w task 548: score=1.0 status=completed
+2026-12-21 21:04:34 start vlaa_gui sa_noskills_a_w task 549
+2026-12-21 21:28:56 done  vlaa_gui sa_noskills_a_w task 549: score=0.0 status=failed (exit 1)
+2026-12-21 21:28:56 chunk end (window over, writers left)
