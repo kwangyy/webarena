@@ -93,7 +93,7 @@ def ensure_docker() -> None:
     # leaves a stale pid file behind, which makes dockerd refuse to start.
     if sh("sudo docker info >/dev/null 2>&1")[0] == 0:
         return
-    sh("sudo rm -f /var/run/docker.pid")
+    sh("sudo rm -f /var/run/docker.pid /var/run/docker/containerd/containerd.pid")
     subprocess.Popen("sudo dockerd > /root/sa_driver/dockerd.log 2>&1", shell=True, start_new_session=True,
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     for _ in range(60):
