@@ -2937,3 +2937,9 @@
 2026-12-22 19:19:10 start vlaa_gui sa_noskills_b_w task 503
 2026-12-22 19:49:19 done  vlaa_gui sa_noskills_b_w task 503: score=0.0 status=timeout
 2026-12-22 19:49:19 chunk end (window over, writers left)
+2026-12-22 19:50:14 chunk start (launch window 2100s)
+2026-12-22 19:50:14 start vlaa_gui sa_noskills_b_w task 504
+2026-12-22 20:20:23 done  vlaa_gui sa_noskills_b_w task 504: score=0.0 status=timeout
+2026-12-22 20:20:23 start vlaa_gui sa_noskills_b_w task 505
+2026-12-22 20:27:02 done  vlaa_gui sa_noskills_b_w task 505: score=0.0 status=failed (exit 1)
+2026-12-22 20:27:02 chunk end (window over, writers left)
