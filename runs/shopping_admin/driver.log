@@ -1169,3 +1169,7 @@
 2026-12-23 02:49:16 start vlaa_gui sa_skills_a_w task 496
 2026-12-23 03:10:29 container restart at about 03:08 cut off writer vlaa_gui sa_skills_a_w task 496 (10 steps: only navigated to the orders grid; order 299 last updated 01:21, no shipment track added). Cleared its stale run claim. Scheduled task paused, waiting for the user's decision
 2026-12-23 03:11:00 manual: user chose (via main machine session) to rerun the 6 vlaa_gui skills pass a readers crashed by the completed_tasks bug: 62,107,183,197,204,348 set aside as vlaa_fix_rerun; listed in state/rerun_after_writers.txt and marked 'rerun after writers' in the report
+2026-12-23 03:23:40 manual: user approved rerunning only writer 496 (cut off by container restart, DB showed no change); set aside as cut_off_rerun
+2026-12-23 03:24:04 started dockerd
+2026-12-23 03:24:04 chunk start (launch window 2100s)
+2026-12-23 03:24:11 start vlaa_gui sa_skills_a_r task 62
