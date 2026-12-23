@@ -68,3 +68,6 @@
 2026-12-23 12:55:11 start os_symphony rd_noskills_a_w task 595
 2026-12-23 13:25:16 done  os_symphony rd_noskills_a_w task 595: score=0.0 status=timeout
 2026-12-23 13:25:16 chunk end (window over, writers left)
+2026-12-23 13:38:47 started dockerd
+2026-12-23 13:38:47 chunk start (launch window 2100s)
+2026-12-23 13:38:55 start os_symphony rd_noskills_a_w task 596
