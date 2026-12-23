@@ -1198,3 +1198,5 @@
 2026-12-23 04:26:39 start vlaa_gui sa_skills_a_w task 500
 2026-12-23 04:33:55 done  vlaa_gui sa_skills_a_w task 500: score=0.0 status=completed
 2026-12-23 04:33:55 start vlaa_gui sa_skills_a_w task 501
+2026-12-23 04:57:16 done  vlaa_gui sa_skills_a_w task 501: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-23 04:57:16 chunk end (window over, writers left)
