@@ -206,3 +206,5 @@
 2026-12-23 15:33:41 start vlaa_gui gl_noskills_a_w task 414
 2026-12-23 15:36:17 done  vlaa_gui gl_noskills_a_w task 414: score=0.0 status=completed
 2026-12-23 15:36:17 start vlaa_gui gl_noskills_a_w task 415
+2026-12-23 15:53:17 done  vlaa_gui gl_noskills_a_w task 415: score=1.0 status=failed (exit 1)
+2026-12-23 15:53:17 chunk end (window over, writers left)
