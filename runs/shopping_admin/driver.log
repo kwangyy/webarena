@@ -1214,3 +1214,4 @@
 2026-12-23 06:41:41 start vlaa_gui sa_skills_a_w task 505
 2026-12-23 07:02:06 done  vlaa_gui sa_skills_a_w task 505: score=1.0 status=stopped at the step limit without done() or fail()
 2026-12-23 07:02:06 chunk end (window over, writers left)
+2026-12-23 07:17:47 manual: user asked (via main machine session) to stop this machine's run after the current batch; no chunk was running; hourly scheduled task paused. Stopped at vlaa_gui skills pass a, writers phase
