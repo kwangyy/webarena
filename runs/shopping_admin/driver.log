@@ -1215,3 +1215,8 @@
 2026-12-23 07:02:06 done  vlaa_gui sa_skills_a_w task 505: score=1.0 status=stopped at the step limit without done() or fail()
 2026-12-23 07:02:06 chunk end (window over, writers left)
 2026-12-23 07:17:47 manual: user asked (via main machine session) to stop this machine's run after the current batch; no chunk was running; hourly scheduled task paused. Stopped at vlaa_gui skills pass a, writers phase
+2026-12-23 07:40:00 manual: RESUME POINT (user asked, via another session, to clear shopping_admin off this machine and switch it to GitLab). All 491 shopping_admin results are published on other-agents-runs-2.
+  - os_symphony skills: passes a and b complete.
+  - vlaa_gui skills: pass a readers 91/91 done; pass a writers 37/91 done (last 505), resume at writer 538 WITHOUT a site reset (the site must be in pass a's post-writer state, which is lost when the container is removed: resuming later means redoing pass a's writers from a reset, or accepting the change); pass b not started.
+  - shopping_admin image: shopping_admin_final_0719:latest, from the user's Google Drive copy, file id 1See0ZhJRw0WTTL9y8hFlgaduwPZ_nGfd, with a local IPv6 nginx fix (original tagged :orig).
+  - hourly scheduled task stays paused.
