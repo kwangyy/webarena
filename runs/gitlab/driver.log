@@ -268,3 +268,5 @@
 2026-12-23 23:13:48 start os_symphony gl_noskills_a_w task 485
 2026-12-23 23:15:07 done  os_symphony gl_noskills_a_w task 485: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:15:07 start os_symphony gl_noskills_a_w task 522
+2026-12-23 23:16:25 done  os_symphony gl_noskills_a_w task 522: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:16:25 STOP: 5 runs in a row could not reach the model
