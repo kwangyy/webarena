@@ -267,3 +267,7 @@
 2026-12-23 13:19:43 done  agent_s3 sh_noskills_a_r task 792: score=1.0 status=timeout
 2026-12-23 13:22:08 done  agent_s3 sh_noskills_a_r task 793: score=1.0 status=timeout
 2026-12-23 13:22:08 chunk end (window over, readers left)
+2026-12-23 13:33:59 started dockerd
+2026-12-23 13:33:59 chunk start (launch window 2100s)
+2026-12-23 13:34:23 start agent_s3 sh_noskills_a_r task 796
+2026-12-23 13:34:29 start agent_s3 sh_noskills_a_r task 797
