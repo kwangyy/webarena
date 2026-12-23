@@ -26,3 +26,7 @@
 2026-12-23 08:45:41 done  agent_s3 rd_noskills_a_r task 723: score=0.0 status=completed
 2026-12-23 08:48:31 done  agent_s3 rd_noskills_a_r task 726: score=1.0 status=completed
 2026-12-23 08:48:31 chunk end (window over, writers left)
+2026-12-23 08:51:08 manual: user approved one-line vlaa_gui fix applied locally: agent.py restart_after_failed_verification uses getattr(self, "completed_tasks", []); before any vlaa_gui run on this machine
+2026-12-23 09:03:50 started dockerd
+2026-12-23 09:03:50 chunk start (launch window 2100s)
+2026-12-23 09:04:17 start agent_s3 rd_noskills_a_w task 399
