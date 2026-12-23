@@ -92,3 +92,4 @@
 2026-12-23 11:38:35 start agent_s3 rd_noskills_a_w task 605
 2026-12-23 11:39:05 done  agent_s3 rd_noskills_a_w task 605: score=1.0 status=completed
 2026-12-23 11:39:05 chunk end (window over, writers left)
+2026-12-23 11:54:24 manual: user confirmed split; combos.txt now agent_s3 only (os_symphony and vlaa_gui run in other sessions)

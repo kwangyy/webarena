@@ -1,6 +1,2 @@
 agent_s3:noskills
-os_symphony:noskills
-vlaa_gui:noskills
 agent_s3:skills
-os_symphony:skills
-vlaa_gui:skills
