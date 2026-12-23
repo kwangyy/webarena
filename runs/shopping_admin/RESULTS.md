@@ -1,4 +1,4 @@
-# shopping_admin benchmark report (2026-12-23 06:37:44 UTC)
+# shopping_admin benchmark report (2026-12-23 06:38:27 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 readers, 91 writers, 182 total.
 
@@ -10,7 +10,7 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 
 | os_symphony | noskills | b | not run | | | | | | |
 | vlaa_gui | noskills | a | not run | | | | | | |
 | vlaa_gui | noskills | b | not run | | | | | | |
-| agent_s3 | skills | a | 40/91 = 44.0% (58/91 run) | 0/91 = 0.0% (0/91 run) | 40/182 = 22.0% (58/182 run) | 4 | 0 | 0 | 154 |
+| agent_s3 | skills | a | 41/91 = 45.1% (59/91 run) | 0/91 = 0.0% (0/91 run) | 41/182 = 22.5% (59/182 run) | 4 | 0 | 0 | 149 |
 | agent_s3 | skills | b | not run | | | | | | |
 | os_symphony | skills | a | not run | | | | | | |
 | os_symphony | skills | b | not run | | | | | | |
@@ -21,4 +21,4 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 
 
 | Agent | Skills | Pass | Score |
 |---|---|---|---|
-| agent_s3 | skills | a | 4/26 (13 run) |
+| agent_s3 | skills | a | 5/26 (14 run) |
