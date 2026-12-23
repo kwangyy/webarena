@@ -1,4 +1,4 @@
-# shopping_admin benchmark report (2026-12-23 08:55:31 UTC)
+# shopping_admin benchmark report (2026-12-23 09:20:23 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 readers, 91 writers, 182 total.
 
