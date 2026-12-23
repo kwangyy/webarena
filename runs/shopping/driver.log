@@ -174,3 +174,4 @@
 2026-12-23 14:00:00 start vlaa_gui sh_noskills_a_r task 299
 2026-12-23 14:00:20 done  vlaa_gui sh_noskills_a_r task 285: score=0.0 status=timeout
 2026-12-23 14:00:25 start vlaa_gui sh_noskills_a_r task 300
+2026-12-23 14:01:30 done  vlaa_gui sh_noskills_a_r task 300: score=1.0 status=completed
