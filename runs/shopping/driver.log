@@ -573,3 +573,4 @@
 2026-12-23 22:47:13 start agent_s3 sh_noskills_b_r task 281
 2026-12-23 23:04:43 done  agent_s3 sh_noskills_b_r task 281: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:04:48 start agent_s3 sh_noskills_b_r task 282
+2026-12-23 23:04:53 done  agent_s3 sh_noskills_b_r task 272: score=0.0 status=stopped early: no model call succeeded
