@@ -66,6 +66,18 @@ for agent, setting in COMBOS:
                      f"{a['w']:.1f}/91 = {100 * a['w'] / 91:.1f}% | {a['all']:.1f}/182 = {100 * a['all'] / 182:.1f}% | | | | |")
 lines += ["", f"## The {len(FUZZY)} LLM-graded tasks (fuzzy_match)", "", "| Agent | Skills | Pass | Score |", "|---|---|---|---|"]
 lines += fuzzy_rows
+RERUN = os.path.join(STATE, "rerun_after_writers.txt")
+if os.path.exists(RERUN):
+    rr = [l.split() for l in open(RERUN) if l.strip()]
+    lines += ["", "## Readers rerun after writers", "",
+              "These readers crashed in pass a with the vlaa_gui bug fixed on Dec 23 (AttributeError completed_tasks)."
+              " Their first results were set aside, and they were rerun after some pass-a writers had already changed the"
+              " site. Their pass-a scores above are from the rerun.", "",
+              "| Agent | Run | First score (crashed) | Rerun score |", "|---|---|---|---|"]
+    for agent, run, first in rr:
+        f = f"{R}/{agent}/{run}/result.json"
+        new = json.load(open(f)).get("score") if os.path.isfile(f) else "pending"
+        lines.append(f"| {agent} | {run} | {first.split('=')[1]} | {new} |")
 text = "\n".join(lines) + "\n"
 out = sys.argv[1] if len(sys.argv) > 1 else f"{R}/REPORT.md"
 open(out, "w").write(text)
