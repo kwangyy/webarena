@@ -1,4 +1,4 @@
-# shopping_admin benchmark report (2026-12-23 03:33:46 UTC)
+# shopping_admin benchmark report (2026-12-23 03:37:16 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 readers, 91 writers, 182 total.
 
@@ -15,7 +15,7 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 
 | os_symphony | skills | a | 65/91 = 71.4% | 70/91 = 76.9% | 135/182 = 74.2% | 20 | 0 | 0 | 312 |
 | os_symphony | skills | b | 65/91 = 71.4% | 68/91 = 74.7% (90/91 run) | 133/182 = 73.1% (181/182 run) | 23 | 0 | 1 | 300 |
 | os_symphony | skills | **avg** | 65.0/91 = 71.4% | 69.0/91 = 75.8% | 134.0/182 = 73.6% | | | | |
-| vlaa_gui | skills | a | 61/91 = 67.0% (86/91 run) | 22/91 = 24.2% (27/91 run) | 83/182 = 45.6% (113/182 run) | 9 | 0 | 0 | 154 |
+| vlaa_gui | skills | a | 62/91 = 68.1% (87/91 run) | 22/91 = 24.2% (27/91 run) | 84/182 = 46.2% (114/182 run) | 9 | 0 | 0 | 156 |
 | vlaa_gui | skills | b | not run | | | | | | |
 
 ## The 26 LLM-graded tasks (fuzzy_match)
@@ -24,7 +24,7 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 
 |---|---|---|---|
 | os_symphony | skills | a | 14/26 |
 | os_symphony | skills | b | 15/26 |
-| vlaa_gui | skills | a | 14/26 (23 run) |
+| vlaa_gui | skills | a | 15/26 (24 run) |
 
 ## Readers rerun after writers
 
@@ -33,7 +33,7 @@ These readers crashed in pass a with the vlaa_gui bug fixed on Dec 23 (Attribute
 | Agent | Run | First score (crashed) | Rerun score |
 |---|---|---|---|
 | vlaa_gui | 62_sa_skills_a_r | 0.0 | 1.0 |
-| vlaa_gui | 107_sa_skills_a_r | 0.0 | pending |
+| vlaa_gui | 107_sa_skills_a_r | 0.0 | 1.0 |
 | vlaa_gui | 183_sa_skills_a_r | 1.0 | pending |
 | vlaa_gui | 197_sa_skills_a_r | 0.0 | pending |
 | vlaa_gui | 204_sa_skills_a_r | 0.0 | pending |
