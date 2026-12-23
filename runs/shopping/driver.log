@@ -195,3 +195,5 @@
 2026-12-23 16:02:27 start os_symphony sh_noskills_a_r task 321
 2026-12-23 16:09:22 done  os_symphony sh_noskills_a_r task 313: score=1.0 status=completed
 2026-12-23 16:29:52 done  os_symphony sh_noskills_a_r task 319: score=0.0 status=timeout
+2026-12-23 16:32:32 done  os_symphony sh_noskills_a_r task 321: score=0.0 status=timeout
+2026-12-23 16:32:32 chunk end (window over, readers left)
