@@ -73,3 +73,5 @@
 2026-12-23 13:38:55 start os_symphony rd_noskills_a_w task 596
 2026-12-23 13:42:00 done  os_symphony rd_noskills_a_w task 596: score=1.0 status=completed
 2026-12-23 13:42:00 start os_symphony rd_noskills_a_w task 597
+2026-12-23 14:12:06 done  os_symphony rd_noskills_a_w task 597: score=0.0 status=timeout
+2026-12-23 14:12:06 start os_symphony rd_noskills_a_w task 598
