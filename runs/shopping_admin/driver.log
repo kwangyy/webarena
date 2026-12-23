@@ -3257,3 +3257,6 @@
 2026-12-23 21:00:47 start vlaa_gui sa_noskills_b_w task 781
 2026-12-23 21:03:16 done  vlaa_gui sa_noskills_b_w task 781: score=1.0 status=completed
 2026-12-23 21:03:16 start vlaa_gui sa_noskills_b_w task 782
+2026-12-23 21:33:34 done  vlaa_gui sa_noskills_b_w task 782: score=0.0 status=timeout
+2026-12-23 21:33:34 === vlaa_gui noskills pass b: done
+2026-12-23 21:33:34 chunk end (window over)
