@@ -362,3 +362,5 @@
 2026-12-23 17:48:52 start agent_s3 sh_noskills_a_w task 531
 2026-12-23 17:51:14 done  agent_s3 sh_noskills_a_w task 531: score=0.0 status=completed
 2026-12-23 17:51:14 start agent_s3 sh_noskills_a_w task 532
+2026-12-23 18:20:31 done  agent_s3 sh_noskills_a_w task 532: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-23 18:20:31 chunk end (window over, writers left)
