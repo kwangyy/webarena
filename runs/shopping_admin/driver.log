@@ -3175,3 +3175,5 @@
 2026-12-23 15:48:42 removed stale docker.pid (pid 21035 is gone)
 2026-12-23 15:48:43 chunk start (launch window 2100s)
 2026-12-23 15:48:50 start vlaa_gui sa_noskills_b_w task 697
+2026-12-23 16:18:58 done  vlaa_gui sa_noskills_b_w task 697: score=0.0 status=timeout
+2026-12-23 16:18:58 start vlaa_gui sa_noskills_b_w task 698
