@@ -255,3 +255,4 @@
 2026-12-23 15:50:19 start vlaa_gui sh_noskills_a_r task 384
 2026-12-23 16:00:59 done  vlaa_gui sh_noskills_a_r task 360: score=0.0 status=stopped at the step limit without done() or fail()
 2026-12-23 16:01:04 start vlaa_gui sh_noskills_a_r task 385
+2026-12-23 16:10:34 done  vlaa_gui sh_noskills_a_r task 368: score=1.0 status=timeout
