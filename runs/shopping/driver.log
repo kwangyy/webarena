@@ -326,3 +326,5 @@
 2026-12-23 20:28:43 started dockerd
 2026-12-23 20:28:43 chunk start (launch window 2100s)
 2026-12-23 20:28:54 start vlaa_gui sh_noskills_a_w task 507
+2026-12-23 20:58:42 done  vlaa_gui sh_noskills_a_w task 507: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-23 20:58:42 start vlaa_gui sh_noskills_a_w task 508
