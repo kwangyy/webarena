@@ -1,4 +1,4 @@
-# shopping_admin benchmark report (2026-12-23 06:41:44 UTC)
+# shopping_admin benchmark report (2026-12-23 07:02:06 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 readers, 91 writers, 182 total.
 
@@ -15,7 +15,7 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 
 | os_symphony | skills | a | 65/91 = 71.4% | 70/91 = 76.9% | 135/182 = 74.2% | 20 | 0 | 0 | 312 |
 | os_symphony | skills | b | 65/91 = 71.4% | 68/91 = 74.7% (90/91 run) | 133/182 = 73.1% (181/182 run) | 23 | 0 | 1 | 300 |
 | os_symphony | skills | **avg** | 65.0/91 = 71.4% | 69.0/91 = 75.8% | 134.0/182 = 73.6% | | | | |
-| vlaa_gui | skills | a | 64/91 = 70.3% | 28/91 = 30.8% (36/91 run) | 92/182 = 50.5% (127/182 run) | 10 | 0 | 0 | 172 |
+| vlaa_gui | skills | a | 64/91 = 70.3% | 29/91 = 31.9% (37/91 run) | 93/182 = 51.1% (128/182 run) | 10 | 0 | 0 | 172 |
 | vlaa_gui | skills | b | not run | | | | | | |
 
 ## The 26 LLM-graded tasks (fuzzy_match)
