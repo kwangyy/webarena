@@ -260,3 +260,5 @@
 2026-12-23 23:08:51 started dockerd
 2026-12-23 23:08:51 chunk start (launch window 2100s) site gitlab
 2026-12-23 23:09:38 start os_symphony gl_noskills_a_w task 482
+2026-12-23 23:11:07 done  os_symphony gl_noskills_a_w task 482: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:11:07 start os_symphony gl_noskills_a_w task 483
