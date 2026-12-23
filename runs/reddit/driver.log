@@ -13,3 +13,4 @@
 2026-12-23 10:25:37 start vlaa_gui rd_noskills_a_r task 66
 2026-12-23 10:26:42 done  vlaa_gui rd_noskills_a_r task 31: score=1.0 status=completed
 2026-12-23 10:26:47 start vlaa_gui rd_noskills_a_r task 67
+2026-12-23 10:45:52 done  vlaa_gui rd_noskills_a_r task 29: score=0.0 status=stopped at the step limit without done() or fail()
