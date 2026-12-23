@@ -350,3 +350,5 @@
 2026-12-23 23:13:53 started dockerd
 2026-12-23 23:13:53 chunk start (launch window 2100s) site gitlab
 2026-12-23 23:14:30 start vlaa_gui gl_noskills_a_w task 663
+2026-12-23 23:16:10 done  vlaa_gui gl_noskills_a_w task 663: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:16:10 start vlaa_gui gl_noskills_a_w task 664
