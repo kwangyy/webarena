@@ -1,3 +1,3 @@
-{"agent": "agent_s3", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 44, "score": null, "status": "running", "machine": "cloud-2", "started_at": "2026-12-23T08:13:07Z"}
+{"agent": "agent_s3", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 44, "score": 1.0, "status": "completed", "ended_by": "done", "answer": "Done", "steps": 4, "agent_seconds": 29, "eval_types": ["url_match"], "grade_error": null, "machine": "cloud-2"}
 {"agent": "agent_s3", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 45, "score": null, "status": "running", "machine": "cloud-2", "started_at": "2026-12-23T08:13:12Z"}
 {"agent": "agent_s3", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 46, "score": null, "status": "running", "machine": "cloud-2", "started_at": "2026-12-23T08:13:27Z"}
