@@ -1,10 +1,10 @@
-# gitlab benchmark report (2026-12-23 13:44:44 UTC)
+# gitlab benchmark report (2026-12-23 13:51:16 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 69 readers, 111 writers, 180 total.
 
 | Agent | Skills | Pass | Readers | Writers | Total | Timeouts | Stopped early | Gave up | Median s/task |
 |---|---|---|---|---|---|---|---|---|---|
-| agent_s3 | noskills | a | 45/69 = 65.2% | 12/111 = 10.8% (15/111 run) | 57/180 = 31.7% (84/180 run) | 8 | 0 | 0 | 147 |
+| agent_s3 | noskills | a | 45/69 = 65.2% | 13/111 = 11.7% (16/111 run) | 58/180 = 32.2% (85/180 run) | 8 | 0 | 0 | 150 |
 | agent_s3 | noskills | b | not run | | | | | | |
 | os_symphony | noskills | a | not run | | | | | | |
 | os_symphony | noskills | b | not run | | | | | | |
