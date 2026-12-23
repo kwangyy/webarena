@@ -226,3 +226,6 @@
 2026-12-23 21:07:21 start vlaa_gui rd_noskills_a_w task 724
 2026-12-23 21:38:01 done  vlaa_gui rd_noskills_a_w task 724: score=0.0 status=timeout
 2026-12-23 21:38:01 chunk end (window over, writers left)
+2026-12-23 21:44:05 started dockerd
+2026-12-23 21:44:05 chunk start (launch window 2100s)
+2026-12-23 21:44:13 start vlaa_gui rd_noskills_a_w task 725
