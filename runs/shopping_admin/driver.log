@@ -3090,3 +3090,4 @@
 2026-12-23 07:20:41 start vlaa_gui sa_noskills_b_w task 498
 2026-12-23 07:26:41 done  vlaa_gui sa_noskills_b_w task 498: score=1.0 status=completed
 2026-12-23 07:26:41 chunk end (window over, writers left)
+2026-12-23 07:28:15 manual: added run claims at the user's request (driver.py, publish.py; backups in /root/sa_driver/backups/*_20261223T072753Z): each run is published as a status=running row (machine cloud-1, started_at) at start and replaced by its result at the end; finished rows carry machine=cloud-1; stale claims are cleared at chunk start
