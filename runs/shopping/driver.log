@@ -315,3 +315,5 @@
 2026-12-23 20:49:38 start os_symphony sh_noskills_a_w task 440
 2026-12-23 21:00:13 done  os_symphony sh_noskills_a_w task 440: score=0.0 status=completed
 2026-12-23 21:00:13 chunk end (window over, writers left)
+2026-12-23 21:24:00 chunk start (launch window 2100s)
+2026-12-23 21:24:00 start os_symphony sh_noskills_a_w task 465
