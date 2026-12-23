@@ -1224,3 +1224,9 @@
 2026-12-23 08:09:58 chunk start (launch window 2100s) site gitlab
 2026-12-23 08:09:58 no agent combinations chosen for gitlab (write /root/sa_driver/combos_gitlab.txt): nothing to run
 2026-12-23 08:12:00 manual: GitLab set up (user request via another session). Image am1n3e/webarena-verified-gitlab:latest (WebArena-Verified slim, Docker Hub; 22.0 GB layer, sha256 verified) streamed into docker import + 7 small layers and config rebuilt locally (no compressed copy kept); dockerd switched to the overlay2 store (/etc/docker/daemon.json). Container "gitlab" on :8023 (env-ctrl on :8024); boots in ~40 s; content spot-check passed (tasks 317, 308/314, 132 answers; 10/10 task start pages); WebArena auto_login for gitlab works. Driver now per site (site.txt = gitlab; 69 readers, 111 writers, 8 fuzzy; tags gl_*; reset = fresh container; boot wait 900 s); no GitLab combinations chosen yet (combos_gitlab.txt absent -> exit 7). shopping_admin path unchanged (remove site.txt). Hourly task still paused.
+2026-12-23 08:12:09 manual: user chose the GitLab combinations: no-skills first (agent_s3, os_symphony, vlaa_gui; driver order). combos_gitlab.txt written; hourly runs resumed
+2026-12-23 08:12:28 chunk start (launch window 2100s) site gitlab
+2026-12-23 08:12:28 === agent_s3 noskills pass a: start
+2026-12-23 08:12:28 resetting gitlab
+2026-12-23 08:13:07 reset ok
+2026-12-23 08:13:07 start agent_s3 gl_noskills_a_r task 44
