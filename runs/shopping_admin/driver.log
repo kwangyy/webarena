@@ -1382,3 +1382,5 @@
 2026-12-23 11:46:25 start agent_s3 gl_noskills_a_r task 789
 2026-12-23 11:48:20 done  agent_s3 gl_noskills_a_r task 788: score=1.0 status=completed
 2026-12-23 12:07:00 done  agent_s3 gl_noskills_a_r task 783: score=1.0 status=timeout
+2026-12-23 12:16:35 done  agent_s3 gl_noskills_a_r task 789: score=1.0 status=timeout
+2026-12-23 12:16:35 chunk end (window over, writers left)
