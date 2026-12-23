@@ -1,4 +1,4 @@
-# shopping benchmark report (2026-12-23 18:40:31 UTC)
+# shopping benchmark report (2026-12-23 18:40:33 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: am1n3e/webarena-verified-shopping (slim image, not the original). Scores are out of 130 readers, 57 writers, 187 total.
 
