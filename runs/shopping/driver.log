@@ -277,3 +277,4 @@
 2026-12-23 17:33:29 start vlaa_gui sh_noskills_a_r task 795
 2026-12-23 17:33:34 start vlaa_gui sh_noskills_a_r task 796
 2026-12-23 17:33:39 start vlaa_gui sh_noskills_a_r task 797
+2026-12-23 17:54:04 done  vlaa_gui sh_noskills_a_r task 797: score=1.0 status=failed (exit 1)
