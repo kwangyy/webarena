@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Resumable chunk driver for the shopping_admin benchmark (same protocol as other_agents/run_site_passes.sh).
+"""Resumable chunk driver for one WebArena site (shopping_admin or gitlab, from site.txt) (same protocol as other_agents/run_site_passes.sh).
 
 Six combinations, two passes each; each pass = reset site, readers 3 at a time, then writers one at a time.
 All state is read from disk (result.json files plus marker files in /root/sa_driver/state), so a chunk can stop
@@ -12,6 +12,7 @@ One chunk: start tasks for LAUNCH_WINDOW seconds, then wait for those running to
     the site is reset, and the pass's writers run again from the first (readers are kept: they ran on a fresh site)
   - 5 runs in a row that stop with "no model call succeeded": write state/STOP and exit 3
 Exit 0: chunk done (more to do). Exit 10: everything done. Exit 3: stopped, model down. Exit 4: reset failed.
+Exit 7: no agent combinations chosen for this site (combos_<site>.txt missing).
 Exit 6: a writer was cut off; waiting for approval (state/redo_ok_<agent>_<setting>_<pass>) before redoing the pass.
 """
 from __future__ import annotations
@@ -35,12 +36,26 @@ RUN_TASK = os.path.join(REPO, "other_agents", "run_task.py")
 LAUNCH_WINDOW = int(os.environ.get("LAUNCH_WINDOW", 35 * 60))
 COMBOS = [("agent_s3", "noskills"), ("os_symphony", "noskills"), ("vlaa_gui", "noskills"),
           ("agent_s3", "skills"), ("os_symphony", "skills"), ("vlaa_gui", "skills")]
-_CF = os.path.join(HOME, "combos.txt")
+# Which site this machine runs: /root/sa_driver/site.txt (shopping_admin if absent).
+SITE = open(os.path.join(HOME, "site.txt")).read().strip() if os.path.exists(os.path.join(HOME, "site.txt")) else "shopping_admin"
+SITES = {
+    # prefix: run tags are <prefix>_<setting>_<pass>_<r|w>; state: prefix for this site's state marker names
+    "shopping_admin": {"prefix": "sa", "state": "", "port": 7780, "path": "/", "boot": 600,
+                       "combos": "combos.txt", "container": "shopping_admin"},
+    # WebArena-Verified slim GitLab image (am1n3e/webarena-verified-gitlab), external URL baked as localhost:8023.
+    "gitlab": {"prefix": "gl", "state": "gitlab_", "port": 8023, "path": "/explore", "boot": 900,
+               "combos": "combos_gitlab.txt", "container": "gitlab",
+               "image": "am1n3e/webarena-verified-gitlab:latest"},
+}
+S = SITES[SITE]
+_CF = os.path.join(HOME, S["combos"])
 if os.path.exists(_CF):
     _keep = {tuple(l.strip().split(":")) for l in open(_CF) if l.strip() and not l.startswith("#")}
     COMBOS = [c for c in COMBOS if c in _keep]
-READERS = [int(x) for line in open(os.path.join(R, "shopping_admin_readers.txt")) if not line.startswith("#") for x in line.split()]
-WRITERS = [int(x) for line in open(os.path.join(R, "shopping_admin_writers.txt")) if not line.startswith("#") for x in line.split()]
+elif SITE != "shopping_admin":
+    COMBOS = []  # no combinations chosen for this site yet: run nothing
+READERS = [int(x) for line in open(os.path.join(R, f"{SITE}_readers.txt")) if not line.startswith("#") for x in line.split()]
+WRITERS = [int(x) for line in open(os.path.join(R, f"{SITE}_writers.txt")) if not line.startswith("#") for x in line.split()]
 MODEL_DOWN = "stopped early: no model call succeeded"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-2"
@@ -89,7 +104,7 @@ def log(msg: str) -> None:
 
 
 def tag(setting: str, p: str, kind: str) -> str:
-    return f"sa_{setting}_{p}_{kind}"
+    return f"{S['prefix']}_{setting}_{p}_{kind}"
 
 
 def tdir(agent: str, task: int, t: str) -> str:
@@ -142,9 +157,9 @@ def ensure_docker() -> None:
     sys.exit(4)
 
 
-def site_up(wait: int = 600) -> bool:
-    for _ in range(wait // 5):
-        code, out = sh("curl -s -o /dev/null -w '%{http_code}' http://localhost:7780/", 30)
+def site_up(wait: int = 0) -> bool:
+    for _ in range((wait or S["boot"]) // 5):
+        code, out = sh(f"curl -s -o /dev/null -w '%{{http_code}}' http://localhost:{S['port']}{S['path']}", 30)
         if out.strip() == "200":
             return True
         time.sleep(5)
@@ -152,7 +167,17 @@ def site_up(wait: int = 600) -> bool:
 
 
 def reset_site(marker: str) -> None:
-    log("resetting shopping_admin")
+    log(f"resetting {SITE}")
+    if SITE == "gitlab":
+        # A fresh container from the image is the pristine site (reset_sites.sh expects the original image name).
+        c = S["container"]
+        code, out = sh(f"docker rm -f {c} >/dev/null 2>&1; docker run -d --name {c} -p 8023:8023 -p 8024:8877 {S['image']}", 300)
+        if code != 0 or not site_up():
+            log(f"RESET FAILED: {out.strip()[-200:]}")
+            sys.exit(4)
+        open(marker, "w").write(time.strftime("%F %T", time.gmtime()) + "\n")
+        log("reset ok")
+        return
     code, out = sh("cd ~/webarena && WEBARENA_SSH=local bash other_agents/reset_sites.sh shopping_admin")
     last = out.strip().splitlines()[-1] if out.strip() else ""
     if code != 0 or last != "shopping_admin from here: http 200":
@@ -163,7 +188,7 @@ def reset_site(marker: str) -> None:
 
 
 def start_existing_site() -> None:
-    sh("docker start shopping_admin >/dev/null 2>&1")
+    sh(f"docker start {S['container']} >/dev/null 2>&1")
     if not site_up():
         log("site did not come back after docker start")
         sys.exit(4)
@@ -227,7 +252,7 @@ def main() -> None:
         _save_claims({})
         publish_async()
     ensure_docker()
-    log(f"chunk start (launch window {LAUNCH_WINDOW}s)")
+    log(f"chunk start (launch window {LAUNCH_WINDOW}s)" + ("" if SITE == "shopping_admin" else f" site {SITE}"))
     site_ready = False
 
     for agent, setting in COMBOS:
@@ -239,12 +264,12 @@ def main() -> None:
             if time.time() >= deadline:
                 log("chunk end (window over)")
                 return
-            marker = os.path.join(STATE, f"reset_{agent}_{setting}_{p}")
+            marker = os.path.join(STATE, f"{S['state']}reset_{agent}_{setting}_{p}")
             # A writer cut off without a result (not a startup crash) means the site is half-changed.
             dirty = [t for t in WRITERS if os.path.isdir(tdir(agent, t, wt)) and not has_result(agent, t, wt)
                      and not chrome_crash(agent, t, wt)]
             if dirty:
-                ok = os.path.join(STATE, f"redo_ok_{agent}_{setting}_{p}")
+                ok = os.path.join(STATE, f"{S['state']}redo_ok_{agent}_{setting}_{p}")
                 if not os.path.exists(ok):  # the user wants to be asked before a pass is redone
                     log(f"writer(s) {dirty} cut off in {agent} {setting} pass {p}: waiting for approval "
                         f"(touch {ok} to redo this pass's writers from a reset)")
@@ -315,7 +340,10 @@ def main() -> None:
                 log("chunk end (window over, writers left)")
                 return
             log(f"=== {agent} {setting} pass {p}: done")
-    open(os.path.join(STATE, "ALL_DONE"), "w").write(time.strftime("%F %T", time.gmtime()) + "\n")
+    if not COMBOS:
+        log(f"no agent combinations chosen for {SITE} (write {_CF}): nothing to run")
+        sys.exit(7)
+    open(os.path.join(STATE, f"{S['state']}ALL_DONE"), "w").write(time.strftime("%F %T", time.gmtime()) + "\n")
     log("ALL DONE")
     sys.exit(10)
 

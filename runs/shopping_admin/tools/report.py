@@ -8,9 +8,14 @@ import time
 
 R = os.path.expanduser("~/webarena/results/other_agents")
 STATE = "/root/sa_driver/state"
-READERS = [int(x) for line in open(f"{R}/shopping_admin_readers.txt") if not line.startswith("#") for x in line.split()]
-WRITERS = [int(x) for line in open(f"{R}/shopping_admin_writers.txt") if not line.startswith("#") for x in line.split()]
-FUZZY = [int(x) for line in open(f"{R}/shopping_admin_fuzzy.txt") if not line.startswith("#") for x in line.split()]
+# usage: report.py [out.md] [site]; site defaults to /root/sa_driver/site.txt (shopping_admin if absent)
+_SF = "/root/sa_driver/site.txt"
+SITE = sys.argv[2] if len(sys.argv) > 2 else (open(_SF).read().strip() if os.path.exists(_SF) else "shopping_admin")
+PFX = {"shopping_admin": "sa", "gitlab": "gl"}[SITE]
+READERS = [int(x) for line in open(f"{R}/{SITE}_readers.txt") if not line.startswith("#") for x in line.split()]
+WRITERS = [int(x) for line in open(f"{R}/{SITE}_writers.txt") if not line.startswith("#") for x in line.split()]
+FUZZY = [int(x) for line in open(f"{R}/{SITE}_fuzzy.txt") if not line.startswith("#") for x in line.split()]
+NR, NW = len(READERS), len(WRITERS)
 COMBOS = [("agent_s3", "noskills"), ("os_symphony", "noskills"), ("vlaa_gui", "noskills"),
           ("agent_s3", "skills"), ("os_symphony", "skills"), ("vlaa_gui", "skills")]
 
@@ -18,7 +23,7 @@ COMBOS = [("agent_s3", "noskills"), ("os_symphony", "noskills"), ("vlaa_gui", "n
 def load(agent, setting, p, kind, ids):
     out = {}
     for t in ids:
-        f = f"{R}/{agent}/{t}_sa_{setting}_{p}_{kind}/result.json"
+        f = f"{R}/{agent}/{t}_{PFX}_{setting}_{p}_{kind}/result.json"
         if os.path.isfile(f):
             out[t] = json.load(open(f))
     return out
@@ -30,8 +35,8 @@ def fmt(res, n):
     return f"{s:g}/{n} = {100 * s / n:.1f}%{note}"
 
 
-lines = [f"# shopping_admin benchmark report ({time.strftime('%F %T', time.gmtime())} UTC)", "",
-         "Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 91 readers, 91 writers, 182 total.",
+lines = [f"# {SITE} benchmark report ({time.strftime('%F %T', time.gmtime())} UTC)", "",
+         f"Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of {NR} readers, {NW} writers, {NR + NW} total.",
          ""]
 lines += ["| Agent | Skills | Pass | Readers | Writers | Total | Timeouts | Stopped early | Gave up | Median s/task |",
           "|---|---|---|---|---|---|---|---|---|---|"]
@@ -47,12 +52,12 @@ for agent, setting in COMBOS:
             continue
         to = sum("timeout" in (d.get("agent_status") or "") for d in allr)
         se = sum("stopped early" in (d.get("agent_status") or "") for d in allr)
-        gu = sum(1 for f in os.listdir(STATE) if f.startswith(f"gaveup_{agent}_") and f"_sa_{setting}_{p}_" in f) \
+        gu = sum(1 for f in os.listdir(STATE) if f.startswith(f"gaveup_{agent}_") and f"_{PFX}_{setting}_{p}_" in f) \
             if os.path.isdir(STATE) else 0
         secs = [d["agent_seconds"] for d in allr if isinstance(d.get("agent_seconds"), (int, float))]
         med = f"{statistics.median(secs):.0f}" if secs else "-"
         all_res = {**{("r", k): v for k, v in r.items()}, **{("w", k): v for k, v in w.items()}}
-        lines.append(f"| {agent} | {setting} | {p} | {fmt(r, 91)} | {fmt(w, 91)} | {fmt(all_res, 182)} | {to} | {se} | {gu} | {med} |")
+        lines.append(f"| {agent} | {setting} | {p} | {fmt(r, NR)} | {fmt(w, NW)} | {fmt(all_res, NR + NW)} | {to} | {se} | {gu} | {med} |")
         tot["r"].append(sum((d.get("score") or 0) for d in r.values()))
         tot["w"].append(sum((d.get("score") or 0) for d in w.values()))
         tot["all"].append(tot["r"][-1] + tot["w"][-1])
@@ -62,12 +67,12 @@ for agent, setting in COMBOS:
                           f"{'' if len(fz) == len(FUZZY) else f' ({len(fz)} run)'} |")
     if len(tot["all"]) == 2:
         a = {k: sum(v) / 2 for k, v in tot.items()}
-        lines.append(f"| {agent} | {setting} | **avg** | {a['r']:.1f}/91 = {100 * a['r'] / 91:.1f}% | "
-                     f"{a['w']:.1f}/91 = {100 * a['w'] / 91:.1f}% | {a['all']:.1f}/182 = {100 * a['all'] / 182:.1f}% | | | | |")
+        lines.append(f"| {agent} | {setting} | **avg** | {a['r']:.1f}/{NR} = {100 * a['r'] / NR:.1f}% | "
+                     f"{a['w']:.1f}/{NW} = {100 * a['w'] / NW:.1f}% | {a['all']:.1f}/{NR + NW} = {100 * a['all'] / (NR + NW):.1f}% | | | | |")
 lines += ["", f"## The {len(FUZZY)} LLM-graded tasks (fuzzy_match)", "", "| Agent | Skills | Pass | Score |", "|---|---|---|---|"]
 lines += fuzzy_rows
 RERUN = os.path.join(STATE, "rerun_after_writers.txt")
-if os.path.exists(RERUN):
+if os.path.exists(RERUN) and SITE == "shopping_admin":
     rr = [l.split() for l in open(RERUN) if l.strip()]
     lines += ["", "## Readers rerun after writers", "",
               "These readers crashed in pass a with the vlaa_gui bug fixed on Dec 23 (AttributeError completed_tasks)."

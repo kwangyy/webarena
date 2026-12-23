@@ -1220,3 +1220,6 @@
   - vlaa_gui skills: pass a readers 91/91 done; pass a writers 37/91 done (last 505), resume at writer 538 WITHOUT a site reset (the site must be in pass a's post-writer state, which is lost when the container is removed: resuming later means redoing pass a's writers from a reset, or accepting the change); pass b not started.
   - shopping_admin image: shopping_admin_final_0719:latest, from the user's Google Drive copy, file id 1See0ZhJRw0WTTL9y8hFlgaduwPZ_nGfd, with a local IPv6 nginx fix (original tagged :orig).
   - hourly scheduled task stays paused.
+2026-12-23 07:38:34 manual: removed container shopping_admin and images shopping_admin_final_0719:latest and :orig (user request, switching this machine to GitLab)
+2026-12-23 08:09:58 chunk start (launch window 2100s) site gitlab
+2026-12-23 08:09:58 no agent combinations chosen for gitlab (write /root/sa_driver/combos_gitlab.txt): nothing to run
