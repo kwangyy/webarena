@@ -454,3 +454,5 @@
 2026-12-23 23:03:54 started dockerd
 2026-12-23 23:03:54 chunk start (launch window 2100s)
 2026-12-23 23:04:03 start agent_s3 rd_noskills_b_w task 722
+2026-12-23 23:05:24 done  agent_s3 rd_noskills_b_w task 722: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:05:24 start agent_s3 rd_noskills_b_w task 724
