@@ -280,3 +280,4 @@
 2026-12-23 17:54:04 done  vlaa_gui sh_noskills_a_r task 797: score=1.0 status=failed (exit 1)
 2026-12-23 17:54:09 start vlaa_gui sh_noskills_a_r task 798
 2026-12-23 18:02:34 done  vlaa_gui sh_noskills_a_r task 798: score=1.0 status=failed (exit 1)
+2026-12-23 18:03:34 done  vlaa_gui sh_noskills_a_r task 795: score=1.0 status=timeout
