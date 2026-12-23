@@ -1,3 +1,3 @@
-{"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 27, "score": null, "status": "running", "machine": "cloud-9", "started_at": "2026-12-23T10:39:09Z"}
+{"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 27, "score": 1.0, "status": "completed", "ended_by": "done", "answer": "0", "steps": 8, "agent_seconds": 254, "eval_types": ["string_match"], "grade_error": null, "machine": "cloud-9"}
 {"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 28, "score": null, "status": "running", "machine": "cloud-9", "started_at": "2026-12-23T10:39:14Z"}
 {"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 29, "score": null, "status": "running", "machine": "cloud-9", "started_at": "2026-12-23T10:39:19Z"}
