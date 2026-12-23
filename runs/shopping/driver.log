@@ -107,3 +107,5 @@
 2026-12-23 09:39:49 done  agent_s3 sh_noskills_a_r task 230: score=1.0 status=completed
 2026-12-23 09:41:29 done  agent_s3 sh_noskills_a_r task 225: score=1.0 status=timeout
 2026-12-23 09:41:29 chunk end (window over, readers left)
+2026-12-23 09:42:36 chunk start (launch window 2100s)
+2026-12-23 09:42:36 start agent_s3 sh_noskills_a_r task 235
