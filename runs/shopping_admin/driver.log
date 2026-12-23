@@ -1161,3 +1161,5 @@
 2026-12-23 02:14:02 manual: user-approved (via main machine session) run claims: driver now publishes a 'running' row (machine cloud-2, started_at) to results.jsonl on other-agents-runs-2 at each run start and replaces it at run end (background publish.py, serialized by a lock); claims left by a crash are cleared at the next chunk start; finished rows now carry machine=cloud-2. Backups: state/driver.py.bak_claims, state/publish.py.bak_claims
 2026-12-23 02:18:42 chunk start (launch window 2100s)
 2026-12-23 02:18:43 start vlaa_gui sa_skills_a_w task 493
+2026-12-23 02:35:56 done  vlaa_gui sa_skills_a_w task 493: score=0.0 status=completed
+2026-12-23 02:35:56 start vlaa_gui sa_skills_a_w task 494
