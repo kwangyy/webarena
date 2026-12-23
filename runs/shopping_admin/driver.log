@@ -451,3 +451,5 @@
 2026-12-23 04:32:16 done  agent_s3 sa_skills_a_r task 183: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 04:32:21 start agent_s3 sa_skills_a_r task 197
 2026-12-23 04:33:31 done  agent_s3 sa_skills_a_r task 195: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 04:37:39 STOP: 5 runs in a row could not reach the model
+2026-12-23 04:39:15 manual: OpenRouter 402 (out of credits) from ~04:30; 7 readers stopped early (183 184 193-197) moved to set_aside/*model_402* to rerun; claims cleared. Waiting for credits; STOP left in place.
