@@ -172,3 +172,5 @@
 2026-12-23 13:21:05 start vlaa_gui gl_noskills_a_r task 789
 2026-12-23 13:51:15 done  vlaa_gui gl_noskills_a_r task 789: score=1.0 status=timeout
 2026-12-23 13:51:15 start vlaa_gui gl_noskills_a_w task 389
+2026-12-23 13:52:56 done  vlaa_gui gl_noskills_a_w task 389: score=1.0 status=completed
+2026-12-23 13:52:56 start vlaa_gui gl_noskills_a_w task 390
