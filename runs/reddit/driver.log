@@ -25,3 +25,5 @@
 2026-12-23 11:06:25 start vlaa_gui rd_noskills_a_r task 723
 2026-12-23 11:06:30 start vlaa_gui rd_noskills_a_r task 726
 2026-12-23 11:23:35 done  vlaa_gui rd_noskills_a_r task 726: score=1.0 status=completed
+2026-12-23 11:36:35 done  vlaa_gui rd_noskills_a_r task 723: score=1.0 status=timeout
+2026-12-23 11:36:35 start vlaa_gui rd_noskills_a_w task 399
