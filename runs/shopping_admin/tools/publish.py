@@ -27,6 +27,7 @@ OUT = os.path.join(WT, "runs", "shopping_admin")
 PUBLISHED = os.path.join(HOME, "state", "published.txt")
 KEY = re.compile(rb"sk-or-v1-[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{32,}|Bearer\s+[A-Za-z0-9._-]{20,}")
 RUN_FILES = ("result.json", "trajectory.jsonl", "agent.log", "instruction_full.txt")
+MACHINE = "cloud-2"
 ATTRIBUTION = ("\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
                "Claude-Session: https://claude.ai/code/session_019UFHZUh7eAYdeKAA3wZdBb\n")
 
@@ -40,6 +41,9 @@ def has_key(data: bytes) -> bool:
 
 
 def main() -> int:
+    import fcntl
+    lock = open(os.path.join(HOME, "state", "publish.lock"), "w")
+    fcntl.flock(lock, fcntl.LOCK_EX)  # the driver publishes in the background at each run start and end
     stamp = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
     os.makedirs(os.path.join(OUT, "logs"), exist_ok=True)
     os.makedirs(os.path.join(OUT, "notes"), exist_ok=True)
@@ -56,7 +60,19 @@ def main() -> int:
                      "task_id": int(task), "score": d.get("score"), "status": d.get("agent_status"),
                      "ended_by": d.get("ended_by"), "answer": d.get("answer"), "steps": d.get("steps"),
                      "agent_seconds": d.get("agent_seconds"), "eval_types": d.get("eval_types"),
-                     "grade_error": d.get("grade_error")})
+                     "grade_error": d.get("grade_error"), "machine": MACHINE})
+    # Runs in flight on this machine (claims), so other machines can avoid them.
+    try:
+        claims = json.load(open(os.path.join(HOME, "state", "running.json")))
+    except (OSError, ValueError):
+        claims = {}
+    for key, c in sorted(claims.items()):
+        agent, name = key.split("/")
+        task, tag = name.split("_", 1)
+        _, setting, p, kind = tag.split("_")
+        rows.append({"agent": agent, "setting": setting, "pass": p, "kind": {"r": "reader", "w": "writer"}[kind],
+                     "task_id": int(task), "score": None, "status": "running",
+                     "machine": c.get("machine", MACHINE), "started_at": c.get("started_at")})
     with open(os.path.join(OUT, "results.jsonl"), "w") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
@@ -111,8 +127,9 @@ def main() -> int:
     if not staged:
         print("nothing new to publish")
         return 0
-    n_runs = len(rows)
-    msg = f"shopping_admin runs: {n_runs} finished runs ({len(new)} new)" + ATTRIBUTION
+    n_running = sum(1 for r in rows if r["status"] == "running")
+    n_runs = len(rows) - n_running
+    msg = f"shopping_admin runs: {n_runs} finished runs ({len(new)} new), {n_running} running" + ATTRIBUTION
     c = run(["git", "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit", "-q", "-m", msg])  # same author as the earlier commits on this branch
     if c.returncode != 0:
         print("commit failed:", c.stderr.strip())
@@ -129,7 +146,7 @@ def main() -> int:
     with open(PUBLISHED, "a") as f:
         for d in new:
             f.write(os.path.relpath(d, R) + "\n")
-    print(f"pushed: {n_runs} runs, {len(new)} new, {len(staged)} files changed")
+    print(f"pushed: {n_runs} runs, {len(new)} new, {n_running} running, {len(staged)} files changed")
     return 0
 
 

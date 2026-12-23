@@ -42,6 +42,43 @@ if os.path.exists(_CF):
 READERS = [int(x) for line in open(os.path.join(R, "shopping_admin_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, "shopping_admin_writers.txt")) if not line.startswith("#") for x in line.split()]
 MODEL_DOWN = "stopped early: no model call succeeded"
+# Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
+MACHINE = "cloud-2"
+RUNNING = os.path.join(HOME, "state", "running.json")
+
+
+def _claims() -> dict:
+    try:
+        return json.load(open(RUNNING))
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_claims(c: dict) -> None:
+    tmp = RUNNING + ".tmp"
+    json.dump(c, open(tmp, "w"), indent=0)
+    os.replace(tmp, RUNNING)
+
+
+def publish_async() -> None:
+    # publish.py takes a lock, so overlapping calls run one after another.
+    subprocess.Popen([sys.executable, os.path.join(HOME, "publish.py")], start_new_session=True,
+                     stdin=subprocess.DEVNULL, stdout=open(os.path.join(HOME, "publish_async.log"), "a"),
+                     stderr=subprocess.STDOUT)
+
+
+def claim(agent: str, task: int, t: str) -> None:
+    c = _claims()
+    c[f"{agent}/{task}_{t}"] = {"machine": MACHINE, "started_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    _save_claims(c)
+    publish_async()
+
+
+def unclaim(agent: str, task: int, t: str) -> None:
+    c = _claims()
+    c.pop(f"{agent}/{task}_{t}", None)
+    _save_claims(c)
+    publish_async()
 
 
 def log(msg: str) -> None:
@@ -146,12 +183,14 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     os.makedirs(log_dir, exist_ok=True)
     f = open(os.path.join(log_dir, f"{task}.log"), "w")
     log(f"start {agent} {t} task {task}")
+    claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
                             cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    unclaim(agent, task, t)
     if has_result(agent, task, t):
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
         sc = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("score")
@@ -182,6 +221,11 @@ def main() -> None:
         print("STOP file present: model was down; remove state/STOP to continue", flush=True)
         sys.exit(3)
     deadline = time.time() + LAUNCH_WINDOW
+    stale = _claims()
+    if stale:  # only one driver runs here, so a claim left at chunk start is from a crash or container restart
+        log(f"cleared stale run claims: {', '.join(sorted(stale))}")
+        _save_claims({})
+        publish_async()
     ensure_docker()
     log(f"chunk start (launch window {LAUNCH_WINDOW}s)")
     site_ready = False
