@@ -112,5 +112,4 @@
 {"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 51, "score": 0.0, "status": "completed", "ended_by": "done", "answer": "9, 1774.62", "steps": 6, "agent_seconds": 102, "eval_types": ["string_match"], "grade_error": null, "machine": "cloud-7"}
 {"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 96, "score": 1.0, "status": "completed", "ended_by": "done", "answer": "Canceled, N/A", "steps": 6, "agent_seconds": 229, "eval_types": ["string_match"], "grade_error": null, "machine": "cloud-7"}
 {"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 352, "score": null, "status": "running", "machine": "cloud-7", "started_at": "2026-12-23T17:23:48Z"}
-{"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 359, "score": null, "status": "running", "machine": "cloud-7", "started_at": "2026-12-23T17:29:18Z"}
 {"agent": "os_symphony", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 361, "score": null, "status": "running", "machine": "cloud-7", "started_at": "2026-12-23T17:31:13Z"}
