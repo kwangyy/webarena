@@ -189,3 +189,4 @@
 2026-12-23 15:59:47 start os_symphony sh_noskills_a_r task 319
 2026-12-23 15:59:52 done  os_symphony sh_noskills_a_r task 286: score=0.0 status=timeout
 2026-12-23 15:59:57 start os_symphony sh_noskills_a_r task 320
+2026-12-23 16:00:02 retry os_symphony sh_noskills_a_r task 320 (chrome_crash, try 1)
