@@ -1,4 +1,4 @@
-# reddit benchmark report (2026-12-23 22:17:56 UTC)
+# reddit benchmark report (2026-12-23 22:17:58 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: WebArena-Verified's slim image (am1n3e/webarena-verified-reddit), not the original WebArena image. Scores are out of 11 readers, 95 writers, 106 total.
 
