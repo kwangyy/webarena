@@ -3225,3 +3225,5 @@
 2026-12-23 18:48:57 start vlaa_gui sa_noskills_b_w task 770
 2026-12-23 18:54:40 done  vlaa_gui sa_noskills_b_w task 770: score=0.0 status=completed
 2026-12-23 18:54:40 start vlaa_gui sa_noskills_b_w task 771
+2026-12-23 19:24:55 done  vlaa_gui sa_noskills_b_w task 771: score=0.0 status=timeout
+2026-12-23 19:24:55 chunk end (window over, writers left)
