@@ -296,3 +296,5 @@
 2026-12-23 18:37:34 start agent_s3 rd_noskills_b_w task 409
 2026-12-23 19:07:44 done  agent_s3 rd_noskills_b_w task 409: score=0.0 status=timeout
 2026-12-23 19:07:44 chunk end (window over, writers left)
+2026-12-23 19:08:35 chunk start (launch window 2100s)
+2026-12-23 19:08:36 start agent_s3 rd_noskills_b_w task 410
