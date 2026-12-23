@@ -1,12 +1,12 @@
-# reddit benchmark report (2026-12-23 22:21:31 UTC)
+# reddit benchmark report (2026-12-23 22:21:54 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: WebArena-Verified's slim image (am1n3e/webarena-verified-reddit), not the original WebArena image. Scores are out of 11 readers, 95 writers, 106 total.
 
 | Agent | Skills | Pass | Readers | Writers | Total | Timeouts | Stopped early | Gave up | Median s/task |
 |---|---|---|---|---|---|---|---|---|---|
 | agent_s3 | noskills | a | 7/11 = 63.6% | 73/95 = 76.8% | 80/106 = 75.5% | 2 | 0 | 0 | 96 |
-| agent_s3 | noskills | b | 8/11 = 72.7% | 62/95 = 65.3% (74/95 run) | 70/106 = 66.0% (85/106 run) | 1 | 0 | 0 | 83 |
-| agent_s3 | noskills | **avg** | 7.5/11 = 68.2% | 67.5/95 = 71.1% | 75.0/106 = 70.8% | | | | |
+| agent_s3 | noskills | b | 8/11 = 72.7% | 63/95 = 66.3% (75/95 run) | 71/106 = 67.0% (86/106 run) | 1 | 0 | 0 | 82 |
+| agent_s3 | noskills | **avg** | 7.5/11 = 68.2% | 68.0/95 = 71.6% | 75.5/106 = 71.2% | | | | |
 | os_symphony | noskills | a | not run | | | | | | |
 | os_symphony | noskills | b | not run | | | | | | |
 | vlaa_gui | noskills | a | not run | | | | | | |
