@@ -7,3 +7,4 @@
 {"agent": "vlaa_gui", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 49, "score": 0.0, "status": "completed", "ended_by": "done", "answer": "3, 845.49", "steps": 7, "agent_seconds": 90, "eval_types": ["string_match"], "grade_error": null, "machine": "cloud-8"}
 {"agent": "vlaa_gui", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 22, "score": null, "status": "running", "machine": "cloud-8", "started_at": "2026-12-23T10:28:52Z"}
 {"agent": "vlaa_gui", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 47, "score": null, "status": "running", "machine": "cloud-8", "started_at": "2026-12-23T10:33:32Z"}
+{"agent": "vlaa_gui", "setting": "noskills", "pass": "a", "kind": "reader", "task_id": 50, "score": null, "status": "running", "machine": "cloud-8", "started_at": "2026-12-23T10:41:57Z"}
