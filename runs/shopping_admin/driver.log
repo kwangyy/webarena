@@ -1167,3 +1167,4 @@
 2026-12-23 02:44:21 start vlaa_gui sa_skills_a_w task 495
 2026-12-23 02:49:16 done  vlaa_gui sa_skills_a_w task 495: score=1.0 status=completed
 2026-12-23 02:49:16 start vlaa_gui sa_skills_a_w task 496
+2026-12-23 03:10:29 container restart at about 03:08 cut off writer vlaa_gui sa_skills_a_w task 496 (10 steps: only navigated to the orders grid; order 299 last updated 01:21, no shipment track added). Cleared its stale run claim. Scheduled task paused, waiting for the user's decision
