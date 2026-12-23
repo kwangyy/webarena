@@ -384,3 +384,5 @@
 2026-12-23 23:34:15 start vlaa_gui sh_noskills_a_w task 575
 2026-12-23 23:35:59 done  vlaa_gui sh_noskills_a_w task 575: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:35:59 start vlaa_gui sh_noskills_a_w task 585
+2026-12-23 23:37:37 done  vlaa_gui sh_noskills_a_w task 585: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:37:37 STOP: 5 runs in a row could not reach the model
