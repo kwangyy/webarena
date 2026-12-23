@@ -1356,3 +1356,4 @@
 2026-12-23 11:29:35 start agent_s3 gl_noskills_a_r task 341
 2026-12-23 11:29:40 done  agent_s3 gl_noskills_a_r task 339: score=1.0 status=completed
 2026-12-23 11:29:45 start agent_s3 gl_noskills_a_r task 342
+2026-12-23 11:29:50 retry agent_s3 gl_noskills_a_r task 342 (chrome_crash, try 1)
