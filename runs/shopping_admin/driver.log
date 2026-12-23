@@ -3003,3 +3003,18 @@
 2026-12-23 01:48:47 start vlaa_gui sa_noskills_b_w task 695
 2026-12-23 02:06:41 done  vlaa_gui sa_noskills_b_w task 695: score=0.0 status=completed
 2026-12-23 02:06:41 start vlaa_gui sa_noskills_b_w task 696
+2026-12-23 02:52:04 manual: user chose to redo vlaa_gui sa_noskills pass b writers after 696 was cut off by a container restart at ~02:16 (first-attempt writer results set aside as pass_redo by the driver)
+2026-12-23 02:52:25 starting dockerd
+2026-12-23 02:52:25 removed stale docker.pid (pid 20959 is gone)
+2026-12-23 02:52:26 chunk start (launch window 2100s)
+2026-12-23 02:52:26 writer(s) [696] cut off in vlaa_gui noskills pass b: redo this pass's writers from a reset
+2026-12-23 02:52:26 === vlaa_gui noskills pass b: start
+2026-12-23 02:52:26 resetting shopping_admin
+2026-12-23 02:52:56 reset ok
+2026-12-23 02:52:56 start vlaa_gui sa_noskills_b_w task 423
+2026-12-23 03:23:27 done  vlaa_gui sa_noskills_b_w task 423: score=0.0 status=timeout
+2026-12-23 03:23:27 start vlaa_gui sa_noskills_b_w task 453
+2026-12-23 03:25:36 done  vlaa_gui sa_noskills_b_w task 453: score=1.0 status=completed
+2026-12-23 03:25:36 start vlaa_gui sa_noskills_b_w task 454
+2026-12-23 03:27:43 done  vlaa_gui sa_noskills_b_w task 454: score=1.0 status=completed
+2026-12-23 03:27:43 chunk end (window over, writers left)
