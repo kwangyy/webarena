@@ -62,3 +62,6 @@
 2026-12-23 11:16:14 start vlaa_gui gl_noskills_a_r task 180
 2026-12-23 11:16:19 start vlaa_gui gl_noskills_a_r task 181
 2026-12-23 11:16:24 start vlaa_gui gl_noskills_a_r task 182
+2026-12-23 11:16:34 retry vlaa_gui gl_noskills_a_r task 180 (no_result, try 1)
+2026-12-23 11:16:34 retry vlaa_gui gl_noskills_a_r task 181 (no_result, try 1)
+2026-12-23 11:16:34 retry vlaa_gui gl_noskills_a_r task 182 (no_result, try 1)
