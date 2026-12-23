@@ -3109,3 +3109,5 @@
 2026-12-23 09:12:59 start vlaa_gui sa_noskills_b_w task 504
 2026-12-23 09:43:08 done  vlaa_gui sa_noskills_b_w task 504: score=1.0 status=timeout
 2026-12-23 09:43:08 start vlaa_gui sa_noskills_b_w task 505
+2026-12-23 10:12:32 done  vlaa_gui sa_noskills_b_w task 505: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-23 10:12:32 chunk end (window over, writers left)
