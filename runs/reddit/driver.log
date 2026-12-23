@@ -240,3 +240,5 @@
 2026-12-23 22:44:18 start vlaa_gui rd_noskills_a_w task 729
 2026-12-23 22:53:46 done  vlaa_gui rd_noskills_a_w task 729: score=1.0 status=completed
 2026-12-23 22:53:46 start vlaa_gui rd_noskills_a_w task 730
+2026-12-23 22:58:16 done  vlaa_gui rd_noskills_a_w task 730: score=0.0 status=failed (exit 1)
+2026-12-23 22:58:16 start vlaa_gui rd_noskills_a_w task 731
