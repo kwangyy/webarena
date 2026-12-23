@@ -462,3 +462,5 @@
 2026-12-23 23:08:23 start agent_s3 rd_noskills_b_w task 727
 2026-12-23 23:09:36 done  agent_s3 rd_noskills_b_w task 727: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:09:36 start agent_s3 rd_noskills_b_w task 728
+2026-12-23 23:10:50 done  agent_s3 rd_noskills_b_w task 728: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:10:50 STOP: 5 runs in a row could not reach the model
