@@ -3123,3 +3123,5 @@
 2026-12-23 10:32:39 start vlaa_gui sa_noskills_b_w task 542
 2026-12-23 10:36:37 done  vlaa_gui sa_noskills_b_w task 542: score=1.0 status=completed
 2026-12-23 10:36:37 start vlaa_gui sa_noskills_b_w task 543
+2026-12-23 11:03:46 done  vlaa_gui sa_noskills_b_w task 543: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-23 11:03:46 chunk end (window over, writers left)
