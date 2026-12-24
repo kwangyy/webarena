@@ -1712,3 +1712,11 @@
 2026-12-24 09:05:58 done  agent_s3 gl_noskills_b_r task 175: score=1.0 status=completed
 2026-12-24 09:06:33 done  agent_s3 gl_noskills_b_r task 170: score=0.0 status=timeout
 2026-12-24 09:06:33 chunk end (window over, readers left)
+2026-12-24 09:07:18 manual: PAUSED after chunk 18 on user's request (relayed: pause after current batch, then test low effort + 4096 reasoning limit); hourly task disabled
+2026-12-24 09:12:56 manual: test low effort + max_tokens 4096 (deepseek only) reader 175 tag usagetest_gitlab_low4096: score 1.0, 20 steps, 272 s, 77 calls, cost $0.0763; 1 of 40 deepseek calls hit 4096. Test setting removed from hook (finish_reason logging kept). Still PAUSED.
+2026-12-24 09:36:11 manual: RULE added (user, relayed 09:35): 3 failed tries in a row end the run as failed, score 0 (agent-s/gui_agents/s3/agents/worker.py marker + driver.py apply_failed_tries_rule). Backups in state/. Default reasoning, no 4096 test setting, usage logging on. Hourly task re-enabled.
+2026-12-24 09:43:23 manual: RULE changed (user, relayed 09:41): 3 failed model calls in a row (agent's own model: empty, cut off by token limit, no valid action, API error) end the run as failed, score 0. Per-step version removed (worker.py restored). Changes: agent-s s3 utils/common_utils.py + core/engine.py (finish_reason), driver.py apply_failed_tries_rule (marker three_failed_calls.json). Backups in state/.
+2026-12-24 09:59:03 manual: RULE REMOVED (user, relayed 09:58: agents run as published). agent-s restored (git status clean), driver.py restored to pre-rule (usage logging kept). Runs touched by the rule: 0. Hourly task stays enabled, next 10:18.
+2026-12-24 10:18:57 started dockerd
+2026-12-24 10:18:57 chunk start (launch window 2100s) site gitlab
+2026-12-24 10:19:39 start agent_s3 gl_noskills_b_r task 176
