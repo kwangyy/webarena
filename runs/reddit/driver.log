@@ -350,3 +350,7 @@
 2026-12-24 09:19:43 start vlaa_gui rd_noskills_b_w task 599
 2026-12-24 09:29:05 done  vlaa_gui rd_noskills_b_w task 599: score=1.0 status=completed
 2026-12-24 09:29:05 chunk end (window over, writers left)
+2026-12-24 09:46:44 NOTE: rule added from here on: a run ends after 3 failed tries in a row (score 0); pass a noskills and the first 33 runs of pass b noskills ran without it
+2026-12-24 09:54:48 started dockerd
+2026-12-24 09:54:48 chunk start (launch window 2100s)
+2026-12-24 09:55:00 start vlaa_gui rd_noskills_b_w task 600
