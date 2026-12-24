@@ -264,3 +264,5 @@
 2026-12-23 23:06:53 start os_symphony rd_noskills_b_r task 66
 2026-12-23 23:07:53 done  os_symphony rd_noskills_b_r task 30: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:08:09 STOP: 5 runs in a row could not reach the model
+2026-12-24 06:27:35 cleared stale run claims: os_symphony/31_rd_noskills_b_r, os_symphony/66_rd_noskills_b_r
+2026-12-24 06:27:35 chunk start (launch window 2100s)
