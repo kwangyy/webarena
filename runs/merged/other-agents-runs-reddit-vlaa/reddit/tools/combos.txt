@@ -1,2 +1,1 @@
 vlaa_gui:noskills
-vlaa_gui:skills

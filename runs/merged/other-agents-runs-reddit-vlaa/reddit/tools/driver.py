@@ -178,18 +178,58 @@ def model_down_count(delta_status: str | None = None) -> int:
     return n
 
 
+def usage_log(agent: str, task: int, t: str) -> str:
+    return os.path.join(R, agent, f"_parallel_logs_{t}", f"{task}.usage.jsonl")
+
+
+def add_usage(agent: str, task: int, t: str) -> None:
+    """Add the run's token usage (usage_hook/sitecustomize.py wrote one line per model call) to its result.json."""
+    res = os.path.join(tdir(agent, task, t), "result.json")
+    if not os.path.isfile(res):
+        return
+    try:
+        rows = []
+        if os.path.isfile(usage_log(agent, task, t)):
+            rows = [json.loads(line) for line in open(usage_log(agent, task, t)) if line.strip()]
+        keys = ("prompt_tokens", "completion_tokens", "cached_tokens", "reasoning_tokens")
+
+        def total(rs: list) -> dict:
+            out = {"calls": len(rs), "failed_calls": sum(not r["ok"] for r in rs),
+                   "calls_without_usage": sum(r["ok"] and not r.get("has_usage") for r in rs)}
+            out.update({k: sum(r.get(k) or 0 for r in rs) for k in keys})
+            out["cost"] = round(sum(r.get("cost") or 0 for r in rs), 8)
+            return out
+
+        usage = total(rows)
+        usage["by_model"] = {name: total([r for r in rows if f"{r['role']}:{r['model']}" == name])
+                             for name in sorted({f"{r['role']}:{r['model']}" for r in rows})}
+        d = json.load(open(res))
+        d["usage"] = usage
+        with open(res + ".tmp", "w") as f:
+            json.dump(d, f, indent=2, ensure_ascii=False)
+        os.replace(res + ".tmp", res)
+    except Exception as exc:  # accounting must never stop the benchmark
+        log(f"usage not recorded for {agent} {t} task {task}: {type(exc).__name__}: {exc}")
+
+
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log_dir = os.path.join(R, agent, f"_parallel_logs_{t}")
     os.makedirs(log_dir, exist_ok=True)
     f = open(os.path.join(log_dir, f"{task}.log"), "w")
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
+    if os.path.exists(usage_log(agent, task, t)):  # left by an earlier try of this run
+        os.remove(usage_log(agent, task, t))
+    hook = os.path.join(HOME, "usage_hook")
+    old = os.environ.get("PYTHONPATH")
+    env = {**os.environ, "SA_USAGE_LOG": usage_log(agent, task, t), "PYTHONPATH": f"{hook}:{old}" if old else hook}
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=env)
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    add_usage(agent, task, t)  # before unclaim(), which publishes
     unclaim(agent, task, t)
     if has_result(agent, task, t):
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")

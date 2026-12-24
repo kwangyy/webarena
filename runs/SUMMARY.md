@@ -2,7 +2,9 @@
 
 Built 2026-12-24 13:54 UTC from other-agents-runs and the 10 branches under runs/merged/. One row per run in ALL_RESULTS.jsonl (site and source_branch added; credit_error_402 marks 0-score runs from the OpenRouter 402 stop around 23:05-23:40 UTC 2026-12-23 (ended_by model_unavailable), which are not real results). Each site has 91 or fewer tasks per kind; shopping_admin is 91 readers + 91 writers per pass.
 
-Finished categories (no-skills passes done, merged at their final state): shopping_admin (cloud-1, all 3 agents, passes a and b) and reddit agent_s3 (cloud-4).
+Updated 2026-12-24 20:10 UTC: only the other-agents-runs-reddit-vlaa rows (final state, 212 runs) were replaced. Rows from the other branches are still as of the build time above.
+
+Finished categories (no-skills passes done, merged at their final state): shopping_admin (cloud-1, all 3 agents, passes a and b), reddit agent_s3 (cloud-4) and reddit vlaa_gui (cloud-10).
 
 | Site | Agent | Skills | Pass | Machine(s) | Finished | Passed | 402 zeros | Still marked running |
 |---|---|---|---|---|---|---|---|---|
@@ -14,8 +16,8 @@ Finished categories (no-skills passes done, merged at their final state): shoppi
 | reddit | agent_s3 | skills | a | cloud-4 | 80 | 63 | 0 | 0 |
 | reddit | os_symphony | noskills | a | cloud-9 | 106 | 78 | 1 | 0 |
 | reddit | os_symphony | noskills | b | cloud-9 | 6 | 0 | 6 | 2 |
-| reddit | vlaa_gui | noskills | a | cloud-10 | 106 | 77 | 4 | 0 |
-| reddit | vlaa_gui | noskills | b | cloud-10 | 3 | 0 | 3 | 1 |
+| reddit | vlaa_gui | noskills | a | cloud-10 | 106 | 81 | 0 | 0 |
+| reddit | vlaa_gui | noskills | b | cloud-10 | 106 | 82 | 0 | 0 |
 | shopping | agent_s3 | noskills | a | cloud-3 | 187 | 102 | 0 | 0 |
 | shopping | agent_s3 | noskills | b | cloud-3 | 79 | 35 | 7 | 2 |
 | shopping | os_symphony | noskills | a | cloud-7 | 151 | 80 | 1 | 0 |
@@ -30,8 +32,9 @@ Finished categories (no-skills passes done, merged at their final state): shoppi
 | shopping_admin | vlaa_gui | noskills | a | cloud-1 | 182 | 113 | 0 | 0 |
 | shopping_admin | vlaa_gui | noskills | b | cloud-1 | 182 | 120 | 0 | 0 |
 | shopping_admin | vlaa_gui | skills | a | cloud-2 | 128 | 93 | 0 | 0 |
-| **total** | | | | | **3294** | **2181** | **38** | **5** |
+| **total** | | | | | **3397** | **2267** | **31** | **4** |
 
 Note: shopping_admin agent_s3 skills pass a: 79 readers ran on wsl-pc (other-agents-runs-3); 45 of them were also run on cloud-1. The user chose to use the wsl-pc results for that pass; cloud-1 imported the 41 it lacked (shown in runs/shopping_admin with machine wsl-pc). Here each wsl-pc run is counted once, from other-agents-runs-3; the 38 cloud-1 duplicates are kept as rows with machine cloud-1.
 Note: the skills passes were stopped on 2026-12-24 when the user said only the no-skills passes are to be run; skills results already finished are kept.
 Note: shopping_admin runs from 2026-12-24 06:25 UTC carry a usage block (tokens and cost per model).
+Note: reddit vlaa_gui (cloud-10, WebArena-Verified slim image) no-skills: pass a 81/106, pass b 82/106. The 7 runs hit by the 402 stop were rerun; writers 732-735 of pass a were rerun on a freshly reset site. Reader 723 of pass a timed out with an empty answer but the grader scored it 1. 5 runs scored 0 because the grader crashed (595 and 618 in both passes, 619 in pass a); the agent had answered N/A. The usage block is present for 110 of the 212 runs (all of pass b, 4 of pass a). Writers 600-623 of pass b ran with a rule that ends a run after 3 failed steps in a row; it never triggered.
