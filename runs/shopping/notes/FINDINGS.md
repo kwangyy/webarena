@@ -23,3 +23,4 @@
 - 793 pass b: timeout, credited 1 by the grader (N/A task).
 - RULE REMOVED Dec 24 10:36 UTC (user dropped it at 09:57: agents run as published). It was on for 9 pass b readers: 387 388 792-798. It ended one, 794 (step 10); its grader score (1, for an empty answer on an N/A task) was put back, result marked ended_by_failed_tries_rule. Not a normal run: it was cut short.
 - Dec 24 13:29 UTC: user said only no-skills passes are to be run; agent_s3:skills taken off the queue (never started here).
+- Pass b, same wording failure confirmed from the typed text: 528, 529, 531 ("only three days"), 653-657 ("just three days"); 530 typed "The item broke after three days of use" (grader needs "it broke ..."). 656 misread the SKU again (B00411MSF25 for B0041MSF2S).
