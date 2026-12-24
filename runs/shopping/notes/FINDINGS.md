@@ -14,3 +14,4 @@
 - Dec 23 23:04 UTC: OpenRouter credits ran out; 7 readers of pass b (272 279 281 282 283 284 285) set aside and rerun on Dec 24 at the user's request.
 - Usage logging starts Dec 24; earlier runs have no cost data.
   (agent_s3's engine sends no output limit: engine.py:67 is commented out. So the 4,096 ceiling is applied by OpenRouter or the providers; which one is not confirmed.)
+- 285 pass b (rerun): score 1 although it hit the 100-step limit: url_match only checks the final page, and the browser was on the right product page. The agent never called done().
