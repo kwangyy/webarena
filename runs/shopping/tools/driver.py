@@ -24,6 +24,8 @@ import subprocess
 import sys
 import time
 
+import usage_log
+
 REPO = os.path.expanduser("~/webarena")
 R = os.path.join(REPO, "results", "other_agents")
 HOME = "/root/sh_os_driver"
@@ -178,6 +180,10 @@ def model_down_count(delta_status: str | None = None) -> int:
     return n
 
 
+def usage_path(agent: str, task: int, t: str) -> str:
+    return os.path.join(R, agent, f"_parallel_logs_{t}", f"{task}.usage.jsonl")
+
+
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log_dir = os.path.join(R, agent, f"_parallel_logs_{t}")
     os.makedirs(log_dir, exist_ok=True)
@@ -185,13 +191,15 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT,
+                            env=usage_log.run_env(usage_path(agent, task, t)))
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
     unclaim(agent, task, t)
     if has_result(agent, task, t):
+        usage_log.add_to_result(os.path.join(tdir(agent, task, t), "result.json"), usage_path(agent, task, t))
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
         sc = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("score")
         log(f"done  {agent} {t} task {task}: score={sc} status={st}")
