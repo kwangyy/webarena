@@ -363,3 +363,5 @@
 2026-12-24 13:08:35 chunk end (window over, writers left)
 2026-12-24 13:10:01 chunk start (launch window 2100s) site gitlab
 2026-12-24 13:10:02 start os_symphony gl_noskills_a_w task 666
+2026-12-24 13:40:07 done  os_symphony gl_noskills_a_w task 666: score=0.0 status=timeout
+2026-12-24 13:40:07 start os_symphony gl_noskills_a_w task 667
