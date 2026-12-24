@@ -593,3 +593,5 @@
 2026-12-24 13:38:04 start vlaa_gui gl_noskills_b_r task 789
 2026-12-24 13:38:54 done  vlaa_gui gl_noskills_b_r task 788: score=1.0 status=completed
 2026-12-24 13:57:14 done  vlaa_gui gl_noskills_b_r task 783: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-24 14:08:09 done  vlaa_gui gl_noskills_b_r task 789: score=1.0 status=timeout
+2026-12-24 14:08:09 chunk end (window over, writers left)
