@@ -294,3 +294,5 @@
 2026-12-24 07:42:12 start vlaa_gui rd_noskills_b_r task 68
 2026-12-24 08:06:42 done  vlaa_gui rd_noskills_b_r task 67: score=0.0 status=failed (exit 1)
 2026-12-24 08:11:02 done  vlaa_gui rd_noskills_b_r task 68: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-24 08:11:22 done  vlaa_gui rd_noskills_b_r task 66: score=0.0 status=timeout
+2026-12-24 08:11:22 chunk end (window over, readers left)
