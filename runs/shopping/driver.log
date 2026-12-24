@@ -741,3 +741,6 @@
 2026-12-24 18:36:47 start vlaa_gui sh_noskills_b_w task 436
 2026-12-24 19:06:57 done  vlaa_gui sh_noskills_b_w task 436: score=1.0 status=timeout
 2026-12-24 19:06:57 chunk end (window over, writers left)
+2026-12-24 19:28:43 started dockerd
+2026-12-24 19:28:43 chunk start (launch window 2100s)
+2026-12-24 19:28:52 start vlaa_gui sh_noskills_b_w task 437
