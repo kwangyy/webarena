@@ -10,3 +10,7 @@
 - 528-531 (pass a): agent typed "broke after only three days of use"; 653 and 656 typed "It broke after just three days of use". The grader needs "it broke after three days of use", so the extra word alone fails them. 656 also misread the SKU (B0041MSF25 for B0041MSF2S).
 - Pass a final: readers 68/130, writers 34/57, total 102/187, 13 timeouts, fuzzy 23/34.
 - 654, 655, 657 confirmed too: all typed "broke after just three days of use" (copied from the task text). All five of 653-657 fail on that wording.
+- Empty deepseek replies (agent_s3), from usage logs of pass b tasks 272/279/281 on Dec 24: calls end at exactly 4,096 completion tokens, all reasoning, so no answer text; the agent then retries. Seen across several providers. 49 such calls out of 270 deepseek calls at 06:49 UTC, about 30% of deepseek cost in those runs.
+- Dec 23 23:04 UTC: OpenRouter credits ran out; 7 readers of pass b (272 279 281 282 283 284 285) set aside and rerun on Dec 24 at the user's request.
+- Usage logging starts Dec 24; earlier runs have no cost data.
+  (agent_s3's engine sends no output limit: engine.py:67 is commented out. So the 4,096 ceiling is applied by OpenRouter or the providers; which one is not confirmed.)
