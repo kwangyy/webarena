@@ -58,6 +58,10 @@ elif SITE != "shopping_admin":
     COMBOS = []  # no combinations chosen for this site yet: run nothing
 READERS = [int(x) for line in open(os.path.join(R, f"{SITE}_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, f"{SITE}_writers.txt")) if not line.startswith("#") for x in line.split()]
+# The user's rule: this many failed tries in a row (steps without a usable action) end the run, score 0
+# (usage_hook/failed_tries.py ends it; mark_failed_tries sets the score).
+FAILED_TRIES_LIMIT = 3
+FAILED_TRIES = f"failed: {FAILED_TRIES_LIMIT} failed tries in a row"
 MODEL_DOWN = "stopped early: no model call succeeded"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-6"
@@ -212,7 +216,21 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=usage.env(agent, task, t))
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env={**usage.env(agent, task, t), "SA_FAILED_TRIES_LIMIT": str(FAILED_TRIES_LIMIT)})
+
+
+def mark_failed_tries(d: str) -> None:
+    try:
+        err = json.load(open(os.path.join(d, "agent_summary.json"))).get("error") or ""
+    except (OSError, ValueError):
+        return
+    if "FailedTriesInARow" not in err:
+        return
+    p = os.path.join(d, "result.json")
+    r = json.load(open(p))
+    r.update({"score_before_rule": r.get("score"), "score": 0.0, "agent_status": FAILED_TRIES})
+    json.dump(r, open(p + ".tmp", "w"), indent=2, ensure_ascii=False)
+    os.replace(p + ".tmp", p)
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
@@ -223,6 +241,7 @@ def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -
             usage.add_to_result(os.path.join(tdir(agent, task, t), "result.json"), agent, task, t)
         except Exception as e:  # never let the usage log affect a run
             log(f"usage summary failed for {agent} {t} task {task}: {e!r}")
+        mark_failed_tries(tdir(agent, task, t))
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
         sc = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("score")
         log(f"done  {agent} {t} task {task}: score={sc} status={st}")
