@@ -1636,3 +1636,9 @@
 2026-12-24 03:50:54 start agent_s3 gl_noskills_a_w task 806
 2026-12-24 03:54:11 done  agent_s3 gl_noskills_a_w task 806: score=1.0 status=completed
 2026-12-24 03:54:11 chunk end (window over, writers left)
+2026-12-24 04:14:36 manual: PAUSED on user's request (relayed 04:14 UTC: 'pause all runs until I resume'); hourly task disabled; no run in flight; next: agent_s3 gl_noskills_a writers 807+ (5 left), 804 decision pending
+2026-12-24 05:19:42 manual: usage logging added (hook /root/sa_usage/sitecustomize.py, summary /root/sa_driver/usage_summary.py; driver backup in state/driver.py.bak_usage_*). Test run agent_s3 reader 132 tag usagetest_gitlab_noskills (not in pass results): score 1.0, 13 calls, 0 failed, cost $0.0058. Still PAUSED.
+2026-12-24 05:39:37 manual: fuzzy test run agent_s3 reader 175 tag usagetest_gitlab_noskills (not in pass results): score 1.0, 23 steps, 1015 s, 117 calls, 0 failed, cost $0.1890 (grader gpt-4.1 1 call $0.00091). Still PAUSED.
+2026-12-24 05:44:32 manual: low-reasoning test (deepseek effort=low, test only) agent_s3 reader 175 tag usagetest_gitlab_lowreason: score 1.0, 7 steps, 92 s, 27 calls, cost $0.0213 (vs default $0.189, 23 steps, 1015 s). Setting removed from the hook afterwards. Still PAUSED.
+2026-12-24 06:26:38 manual: rerun agent_s3 gl_noskills_a_w task 804 (credit-error 0.0 from 2026-12-23, user asked to rerun credit-error runs)
+2026-12-24 06:26:38 start agent_s3 gl_noskills_a_w task 804
