@@ -18,3 +18,4 @@
 - 368 pass b: credited empty answer again (timeout, N/A task).
 - Rule added Dec 24 ~09:40 UTC at the user's request: 3 failed tries in a row (no usable action after the agent's own retries) end the run, score 0. Runs with it carry failed_tries_rule=3 in result.json. Pass a and 121 readers of pass b (agent_s3 noskills) ran WITHOUT it. Checked against those 308 runs, it would have ended 3: 230 (pass a, scored 1), 321 (pass a, 0), 332 (pass b, 0).
 - User asked: after 3 passes with the rule, send the average cost per pass.
+- 794 pass b: first real run ended by the 3-failed-tries rule (step 10, score 0). The grader would have credited its empty answer (graded_score 1).
