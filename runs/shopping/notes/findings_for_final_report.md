@@ -10,3 +10,4 @@
 - noskills b: 225 timed out with no answer and scored 1 (empty-answer credit). Check for more at the end.
 - noskills b: 313 also timed out with no answer and scored 1.
 - noskills b: 368 again timed out with no answer and scored 1 (as in pass a).
+- noskills b empty-answer credits so far: 225, 313, 368, 792, 793, 795 (all timeouts with no answer, scored 1).
