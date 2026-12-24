@@ -621,3 +621,4 @@
 2026-12-24 07:49:14 start agent_s3 sh_noskills_b_r task 320
 2026-12-24 07:52:44 done  agent_s3 sh_noskills_b_r task 320: score=1.0 status=completed
 2026-12-24 07:52:49 start agent_s3 sh_noskills_b_r task 321
+2026-12-24 07:58:15 done  agent_s3 sh_noskills_b_r task 285: score=1.0 status=stopped at the step limit without done() or fail()
