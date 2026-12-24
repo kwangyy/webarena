@@ -606,3 +606,5 @@
 2026-12-24 17:24:49 done  os_symphony sh_noskills_b_r task 285: score=0.0 status=timeout
 2026-12-24 17:24:54 done  os_symphony sh_noskills_b_r task 286: score=0.0 status=timeout
 2026-12-24 17:24:54 chunk end (window over, readers left)
+2026-12-24 17:26:12 chunk start (launch window 2100s)
+2026-12-24 17:26:12 start os_symphony sh_noskills_b_r task 298
