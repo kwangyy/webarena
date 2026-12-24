@@ -650,3 +650,5 @@
 2026-12-24 16:24:34 start vlaa_gui gl_noskills_b_w task 441
 2026-12-24 16:25:24 done  vlaa_gui gl_noskills_b_w task 441: score=0.0 status=completed
 2026-12-24 16:25:24 start vlaa_gui gl_noskills_b_w task 442
+2026-12-24 16:55:31 done  vlaa_gui gl_noskills_b_w task 442: score=0.0 status=timeout
+2026-12-24 16:55:31 chunk end (window over, writers left)
