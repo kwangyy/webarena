@@ -44,6 +44,8 @@ if os.path.exists(_CF):
 READERS = [int(x) for line in open(os.path.join(R, "shopping_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, "shopping_writers.txt")) if not line.startswith("#") for x in line.split()]
 MODEL_DOWN = "stopped early: no model call succeeded"
+FAIL_LIMIT = 3  # user's rule (2026-12-24): this many failed tries in a row end the run as failed
+FAILED_TRIES = f"failed: {FAIL_LIMIT} failed tries in a row"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-3"
 RUNNING = os.path.join(HOME, "state", "running.json")
@@ -184,6 +186,10 @@ def usage_log(agent: str, task: int, t: str) -> str:
     return os.path.join(R, agent, f"_parallel_logs_{t}", f"{task}.usage.jsonl")
 
 
+def fail_mark(agent: str, task: int, t: str) -> str:
+    return os.path.join(R, agent, f"_parallel_logs_{t}", f"{task}.failed_tries.json")
+
+
 def usage_env(agent: str, task: int, t: str) -> dict:
     """Environment that makes usage_hook/sitecustomize.py log each model call of the run (tokens, cost)."""
     p = usage_log(agent, task, t)
@@ -192,7 +198,24 @@ def usage_env(agent: str, task: int, t: str) -> dict:
     path = os.path.join(HOME, "usage_hook")
     if os.environ.get("PYTHONPATH"):
         path += os.pathsep + os.environ["PYTHONPATH"]
-    return {**os.environ, "SA_USAGE_LOG": p, "PYTHONPATH": path}
+    mark = fail_mark(agent, task, t)
+    if os.path.exists(mark):
+        os.remove(mark)
+    return {**os.environ, "SA_USAGE_LOG": p, "PYTHONPATH": path, "SA_FAIL_LIMIT": str(FAIL_LIMIT), "SA_FAIL_MARK": mark}
+
+
+def apply_fail_rule(agent: str, task: int, t: str) -> None:
+    """A run ended by the rule is failed: score 0 whatever the grader said (its score is kept in graded_score)."""
+    res = os.path.join(tdir(agent, task, t), "result.json")
+    if not os.path.isfile(res):
+        return
+    d = json.load(open(res, encoding="utf-8"))
+    d["failed_tries_rule"] = FAIL_LIMIT  # the rule was on for this run
+    if os.path.exists(fail_mark(agent, task, t)):
+        d.update(graded_score=d.get("score"), score=0.0, agent_status=FAILED_TRIES, ended_by="failed_tries")
+    with open(res + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(d, f, indent=2, ensure_ascii=False)
+    os.replace(res + ".tmp", res)
 
 
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
@@ -207,6 +230,7 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    apply_fail_rule(agent, task, t)
     try:
         add_to_result(usage_log(agent, task, t), os.path.join(tdir(agent, task, t), "result.json"))
     except Exception as e:  # accounting must never stop the benchmark

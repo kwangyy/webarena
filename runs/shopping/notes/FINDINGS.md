@@ -13,5 +13,8 @@
 - Empty deepseek replies (agent_s3), from usage logs of pass b tasks 272/279/281 on Dec 24: calls end at exactly 4,096 completion tokens, all reasoning, so no answer text; the agent then retries. Seen across several providers. 49 such calls out of 270 deepseek calls at 06:49 UTC, about 30% of deepseek cost in those runs.
 - Dec 23 23:04 UTC: OpenRouter credits ran out; 7 readers of pass b (272 279 281 282 283 284 285) set aside and rerun on Dec 24 at the user's request.
 - Usage logging starts Dec 24; earlier runs have no cost data.
-  (agent_s3's engine sends no output limit: engine.py:67 is commented out. So the 4,096 ceiling is applied by OpenRouter or the providers; which one is not confirmed.)
+  (Source of the 4,096 limit, confirmed Dec 24 by logging the request: agent_s3 itself sends max_tokens=4096 on every deepseek call.)
 - 285 pass b (rerun): score 1 although it hit the 100-step limit: url_match only checks the final page, and the browser was on the right product page. The agent never called done().
+- 368 pass b: credited empty answer again (timeout, N/A task).
+- Rule added Dec 24 ~09:40 UTC at the user's request: 3 failed tries in a row (no usable action after the agent's own retries) end the run, score 0. Runs with it carry failed_tries_rule=3 in result.json. Pass a and 121 readers of pass b (agent_s3 noskills) ran WITHOUT it. Checked against those 308 runs, it would have ended 3: 230 (pass a, scored 1), 321 (pass a, 0), 332 (pass b, 0).
+- User asked: after 3 passes with the rule, send the average cost per pass.
