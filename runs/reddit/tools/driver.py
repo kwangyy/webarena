@@ -42,7 +42,6 @@ if os.path.exists(_CF):
 READERS = [int(x) for line in open(os.path.join(R, "reddit_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, "reddit_writers.txt")) if not line.startswith("#") for x in line.split()]
 MODEL_DOWN = "stopped early: no model call succeeded"
-FAILED_TRIES = 3  # end a run after this many failed tries in a row (usage_hook/failed_tries.py)
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-10"
 RUNNING = os.path.join(HOME, "state", "running.json")
@@ -213,20 +212,6 @@ def add_usage(agent: str, task: int, t: str) -> None:
         log(f"usage not recorded for {agent} {t} task {task}: {type(exc).__name__}: {exc}")
 
 
-def apply_failed_tries(agent: str, task: int, t: str) -> None:
-    """A run ended by the failed-tries rule (usage_hook/failed_tries.py left its marker): score 0, own status."""
-    d = tdir(agent, task, t)
-    res = os.path.join(d, "result.json")
-    if not (os.path.isfile(res) and os.path.isfile(os.path.join(d, "failed_tries.json"))):
-        return
-    r = json.load(open(res))
-    r.update({"graded_score": r.get("score"), "score": 0.0, "ended_by": "failed_tries",
-              "agent_status": f"failed: ended on {FAILED_TRIES} failed tries in a row"})
-    with open(res + ".tmp", "w") as f:
-        json.dump(r, f, indent=2, ensure_ascii=False)
-    os.replace(res + ".tmp", res)
-
-
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log_dir = os.path.join(R, agent, f"_parallel_logs_{t}")
     os.makedirs(log_dir, exist_ok=True)
@@ -237,15 +222,13 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
         os.remove(usage_log(agent, task, t))
     hook = os.path.join(HOME, "usage_hook")
     old = os.environ.get("PYTHONPATH")
-    env = {**os.environ, "SA_USAGE_LOG": usage_log(agent, task, t), "PYTHONPATH": f"{hook}:{old}" if old else hook,
-           "FAILED_TRIES_LIMIT": str(FAILED_TRIES)}
+    env = {**os.environ, "SA_USAGE_LOG": usage_log(agent, task, t), "PYTHONPATH": f"{hook}:{old}" if old else hook}
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
                             cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=env)
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
-    apply_failed_tries(agent, task, t)
     add_usage(agent, task, t)  # before unclaim(), which publishes
     unclaim(agent, task, t)
     if has_result(agent, task, t):

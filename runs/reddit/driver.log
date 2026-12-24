@@ -404,3 +404,8 @@
 2026-12-24 11:25:18 start vlaa_gui rd_noskills_b_w task 623
 2026-12-24 11:38:10 done  vlaa_gui rd_noskills_b_w task 623: score=1.0 status=completed
 2026-12-24 11:38:10 chunk end (window over, writers left)
+2026-12-24 11:42:07 NOTE: rule changed from here on: a run ends on 3 failed calls to the agent model in a row (score 0, grader's score kept as graded_score); replaces the 3-failed-tries rule, which never triggered. The 163 runs before this ran without it
+2026-12-24 12:44:10 NOTE: failed-tries/failed-calls rule removed at the user's request, agents run as published; the rule ended no run and changed no score
+2026-12-24 12:44:28 started dockerd
+2026-12-24 12:44:28 chunk start (launch window 2100s)
+2026-12-24 12:44:36 start vlaa_gui rd_noskills_b_w task 624

@@ -81,10 +81,8 @@ def main() -> int:
     shutil.copy(os.path.join(HOME, "driver.log"), os.path.join(OUT, "driver.log"))
     for n in glob.glob(os.path.join(HOME, "notes", "*.md")):
         shutil.copy(n, os.path.join(OUT, "notes", os.path.basename(n)))
-    for t in ("driver.py", "report.py", "publish.py", "chunk.sh", "reset_site.sh", "combos.txt", "SUBAGENT_PROMPT.md",
-              "usage_hook/sitecustomize.py", "usage_hook/failed_tries.py"):
+    for t in ("driver.py", "report.py", "publish.py", "chunk.sh", "reset_site.sh", "combos.txt", "SUBAGENT_PROMPT.md"):
         if os.path.exists(os.path.join(HOME, t)):
-            os.makedirs(os.path.dirname(os.path.join(OUT, "tools", t)), exist_ok=True)
             shutil.copy(os.path.join(HOME, t), os.path.join(OUT, "tools", t))
 
     # Logs of the runs finished since the last publish.
