@@ -1,4 +1,4 @@
-# shopping benchmark report (2026-12-24 15:24:16 UTC)
+# shopping benchmark report (2026-12-24 15:28:36 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: am1n3e/webarena-verified-shopping (slim image, not the original). Scores are out of 130 readers, 57 writers, 187 total.
 
@@ -7,7 +7,7 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: am1n3e/webarena
 | agent_s3 | noskills | a | not run | | | | | | |
 | agent_s3 | noskills | b | not run | | | | | | |
 | os_symphony | noskills | a | 66/130 = 50.8% | 31/57 = 54.4% | 97/187 = 51.9% | 31 | 0 | 0 | 229 |
-| os_symphony | noskills | b | 27/130 = 20.8% (54/130 run) | 0/57 = 0.0% (0/57 run) | 27/187 = 14.4% (54/187 run) | 7 | 0 | 0 | 204 |
+| os_symphony | noskills | b | 27/130 = 20.8% (55/130 run) | 0/57 = 0.0% (0/57 run) | 27/187 = 14.4% (55/187 run) | 7 | 0 | 0 | 204 |
 | os_symphony | noskills | **avg** | 46.5/130 = 35.8% | 15.5/57 = 27.2% | 62.0/187 = 33.2% | | | | |
 | vlaa_gui | noskills | a | not run | | | | | | |
 | vlaa_gui | noskills | b | not run | | | | | | |
