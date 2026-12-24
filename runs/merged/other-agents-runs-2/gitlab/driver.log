@@ -1,0 +1,1626 @@
+2026-12-20 05:58:33 chunk start (launch window 2100s)
+2026-12-20 05:58:33 === os_symphony skills pass a: start
+2026-12-20 05:58:33 resetting shopping_admin
+2026-12-20 05:58:54 reset ok
+2026-12-20 05:58:54 start os_symphony sa_skills_a_r task 0
+2026-12-20 05:58:59 start os_symphony sa_skills_a_r task 1
+2026-12-20 05:59:04 start os_symphony sa_skills_a_r task 2
+2026-12-20 05:59:09 retry os_symphony sa_skills_a_r task 1 (chrome_crash, try 1)
+2026-12-20 05:59:14 start os_symphony sa_skills_a_r task 1
+2026-12-20 06:01:49 done  os_symphony sa_skills_a_r task 0: score=1.0 status=completed
+2026-12-20 06:01:54 start os_symphony sa_skills_a_r task 3
+2026-12-20 06:02:24 done  os_symphony sa_skills_a_r task 1: score=1.0 status=completed
+2026-12-20 06:02:29 start os_symphony sa_skills_a_r task 4
+2026-12-20 06:04:39 done  os_symphony sa_skills_a_r task 3: score=1.0 status=completed
+2026-12-20 06:04:44 start os_symphony sa_skills_a_r task 5
+2026-12-20 06:06:09 done  os_symphony sa_skills_a_r task 4: score=1.0 status=completed
+2026-12-20 06:06:14 start os_symphony sa_skills_a_r task 6
+2026-12-20 06:07:19 done  os_symphony sa_skills_a_r task 5: score=0.0 status=completed
+2026-12-20 06:07:24 start os_symphony sa_skills_a_r task 11
+2026-12-20 06:08:09 done  os_symphony sa_skills_a_r task 6: score=0.0 status=completed
+2026-12-20 06:08:14 start os_symphony sa_skills_a_r task 12
+2026-12-20 06:09:29 done  os_symphony sa_skills_a_r task 12: score=1.0 status=completed
+2026-12-20 06:09:34 start os_symphony sa_skills_a_r task 13
+2026-12-20 06:09:39 done  os_symphony sa_skills_a_r task 11: score=1.0 status=completed
+2026-12-20 06:09:44 start os_symphony sa_skills_a_r task 14
+2026-12-20 06:12:04 done  os_symphony sa_skills_a_r task 13: score=1.0 status=completed
+2026-12-20 06:12:09 start os_symphony sa_skills_a_r task 15
+2026-12-20 06:15:24 done  os_symphony sa_skills_a_r task 15: score=1.0 status=completed
+2026-12-20 06:15:29 start os_symphony sa_skills_a_r task 41
+2026-12-20 06:16:54 done  os_symphony sa_skills_a_r task 41: score=1.0 status=completed
+2026-12-20 06:16:59 start os_symphony sa_skills_a_r task 42
+2026-12-20 06:17:49 done  os_symphony sa_skills_a_r task 14: score=1.0 status=completed
+2026-12-20 06:17:54 start os_symphony sa_skills_a_r task 43
+2026-12-20 06:18:19 done  os_symphony sa_skills_a_r task 42: score=1.0 status=completed
+2026-12-20 06:18:24 start os_symphony sa_skills_a_r task 62
+2026-12-20 06:19:29 done  os_symphony sa_skills_a_r task 43: score=0.0 status=completed
+2026-12-20 06:19:34 start os_symphony sa_skills_a_r task 63
+2026-12-20 06:29:09 done  os_symphony sa_skills_a_r task 2: score=0.0 status=timeout
+2026-12-20 06:29:14 start os_symphony sa_skills_a_r task 64
+2026-12-20 06:47:19 done  os_symphony sa_skills_a_r task 62: score=1.0 status=completed
+2026-12-20 06:49:39 done  os_symphony sa_skills_a_r task 63: score=0.0 status=timeout
+2026-12-20 06:59:19 done  os_symphony sa_skills_a_r task 64: score=0.0 status=timeout
+2026-12-20 06:59:19 chunk end (window over, readers left)
+2026-12-20 07:00:14 chunk start (launch window 2100s)
+2026-12-20 07:00:15 start os_symphony sa_skills_a_r task 65
+2026-12-20 07:00:20 start os_symphony sa_skills_a_r task 77
+2026-12-20 07:00:25 start os_symphony sa_skills_a_r task 78
+2026-12-20 07:01:55 done  os_symphony sa_skills_a_r task 77: score=1.0 status=completed
+2026-12-20 07:02:00 start os_symphony sa_skills_a_r task 79
+2026-12-20 07:05:05 done  os_symphony sa_skills_a_r task 79: score=1.0 status=completed
+2026-12-20 07:05:10 start os_symphony sa_skills_a_r task 94
+2026-12-20 07:06:30 done  os_symphony sa_skills_a_r task 94: score=1.0 status=completed
+2026-12-20 07:06:35 start os_symphony sa_skills_a_r task 95
+2026-12-20 07:08:20 done  os_symphony sa_skills_a_r task 95: score=1.0 status=completed
+2026-12-20 07:08:25 start os_symphony sa_skills_a_r task 107
+2026-12-20 07:14:40 done  os_symphony sa_skills_a_r task 107: score=0.0 status=completed
+2026-12-20 07:14:45 start os_symphony sa_skills_a_r task 108
+2026-12-20 07:17:05 done  os_symphony sa_skills_a_r task 78: score=1.0 status=completed
+2026-12-20 07:17:10 start os_symphony sa_skills_a_r task 109
+2026-12-20 07:19:30 done  os_symphony sa_skills_a_r task 108: score=0.0 status=completed
+2026-12-20 07:19:35 start os_symphony sa_skills_a_r task 110
+2026-12-20 07:22:30 done  os_symphony sa_skills_a_r task 109: score=0.0 status=completed
+2026-12-20 07:22:35 start os_symphony sa_skills_a_r task 111
+2026-12-20 07:25:20 done  os_symphony sa_skills_a_r task 110: score=0.0 status=completed
+2026-12-20 07:25:25 start os_symphony sa_skills_a_r task 112
+2026-12-20 07:27:55 done  os_symphony sa_skills_a_r task 112: score=0.0 status=completed
+2026-12-20 07:28:00 start os_symphony sa_skills_a_r task 113
+2026-12-20 07:30:20 done  os_symphony sa_skills_a_r task 65: score=0.0 status=timeout
+2026-12-20 07:30:25 start os_symphony sa_skills_a_r task 114
+2026-12-20 07:31:25 done  os_symphony sa_skills_a_r task 113: score=1.0 status=completed
+2026-12-20 07:31:30 start os_symphony sa_skills_a_r task 115
+2026-12-20 07:32:30 done  os_symphony sa_skills_a_r task 111: score=0.0 status=completed
+2026-12-20 07:32:35 start os_symphony sa_skills_a_r task 116
+2026-12-20 07:33:15 done  os_symphony sa_skills_a_r task 114: score=1.0 status=completed
+2026-12-20 07:33:20 start os_symphony sa_skills_a_r task 119
+2026-12-20 07:34:00 done  os_symphony sa_skills_a_r task 115: score=0.0 status=completed
+2026-12-20 07:34:05 start os_symphony sa_skills_a_r task 120
+2026-12-20 07:36:10 done  os_symphony sa_skills_a_r task 119: score=1.0 status=completed
+2026-12-20 07:36:55 done  os_symphony sa_skills_a_r task 120: score=1.0 status=completed
+2026-12-20 07:50:05 done  os_symphony sa_skills_a_r task 116: score=0.0 status=completed
+2026-12-20 07:50:05 chunk end (window over, readers left)
+2026-12-20 07:50:55 chunk start (launch window 2100s)
+2026-12-20 07:50:55 start os_symphony sa_skills_a_r task 121
+2026-12-20 07:51:00 start os_symphony sa_skills_a_r task 122
+2026-12-20 07:51:05 start os_symphony sa_skills_a_r task 123
+2026-12-20 07:52:45 done  os_symphony sa_skills_a_r task 121: score=1.0 status=completed
+2026-12-20 07:52:50 start os_symphony sa_skills_a_r task 127
+2026-12-20 07:53:35 done  os_symphony sa_skills_a_r task 127: score=1.0 status=completed
+2026-12-20 07:53:40 start os_symphony sa_skills_a_r task 128
+2026-12-20 07:54:30 done  os_symphony sa_skills_a_r task 123: score=1.0 status=completed
+2026-12-20 07:54:35 start os_symphony sa_skills_a_r task 129
+2026-12-20 07:55:10 done  os_symphony sa_skills_a_r task 122: score=1.0 status=completed
+2026-12-20 07:55:15 start os_symphony sa_skills_a_r task 130
+2026-12-20 07:57:40 done  os_symphony sa_skills_a_r task 128: score=1.0 status=completed
+2026-12-20 07:57:45 start os_symphony sa_skills_a_r task 131
+2026-12-20 07:59:55 done  os_symphony sa_skills_a_r task 129: score=1.0 status=completed
+2026-12-20 08:00:00 start os_symphony sa_skills_a_r task 157
+2026-12-20 08:01:00 done  os_symphony sa_skills_a_r task 157: score=1.0 status=completed
+2026-12-20 08:01:05 start os_symphony sa_skills_a_r task 183
+2026-12-20 08:01:20 done  os_symphony sa_skills_a_r task 130: score=1.0 status=completed
+2026-12-20 08:01:25 start os_symphony sa_skills_a_r task 184
+2026-12-20 08:10:35 done  os_symphony sa_skills_a_r task 131: score=1.0 status=completed
+2026-12-20 08:10:40 start os_symphony sa_skills_a_r task 185
+2026-12-20 08:21:45 done  os_symphony sa_skills_a_r task 184: score=0.0 status=completed
+2026-12-20 08:21:50 start os_symphony sa_skills_a_r task 186
+2026-12-20 08:27:15 done  os_symphony sa_skills_a_r task 186: score=0.0 status=completed
+2026-12-20 08:31:10 done  os_symphony sa_skills_a_r task 183: score=1.0 status=timeout
+2026-12-20 08:40:45 done  os_symphony sa_skills_a_r task 185: score=0.0 status=timeout
+2026-12-20 08:40:45 chunk end (window over, readers left)
+2026-12-20 08:41:34 chunk start (launch window 2100s)
+2026-12-20 08:41:34 start os_symphony sa_skills_a_r task 187
+2026-12-20 08:41:39 start os_symphony sa_skills_a_r task 193
+2026-12-20 08:41:44 start os_symphony sa_skills_a_r task 194
+2026-12-20 08:43:19 done  os_symphony sa_skills_a_r task 187: score=1.0 status=completed
+2026-12-20 08:43:24 start os_symphony sa_skills_a_r task 195
+2026-12-20 08:48:54 done  os_symphony sa_skills_a_r task 194: score=1.0 status=completed
+2026-12-20 08:48:59 start os_symphony sa_skills_a_r task 196
+2026-12-20 08:50:49 done  os_symphony sa_skills_a_r task 193: score=1.0 status=completed
+2026-12-20 08:50:54 start os_symphony sa_skills_a_r task 197
+2026-12-20 08:50:59 done  os_symphony sa_skills_a_r task 195: score=1.0 status=completed
+2026-12-20 08:51:04 start os_symphony sa_skills_a_r task 198
+2026-12-20 08:52:09 done  os_symphony sa_skills_a_r task 198: score=1.0 status=completed
+2026-12-20 08:52:14 start os_symphony sa_skills_a_r task 199
+2026-12-20 08:52:39 done  os_symphony sa_skills_a_r task 196: score=1.0 status=completed
+2026-12-20 08:52:44 start os_symphony sa_skills_a_r task 200
+2026-12-20 08:53:09 done  os_symphony sa_skills_a_r task 199: score=1.0 status=completed
+2026-12-20 08:53:14 start os_symphony sa_skills_a_r task 201
+2026-12-20 08:54:49 done  os_symphony sa_skills_a_r task 200: score=1.0 status=completed
+2026-12-20 08:54:54 start os_symphony sa_skills_a_r task 202
+2026-12-20 08:56:49 done  os_symphony sa_skills_a_r task 202: score=1.0 status=completed
+2026-12-20 08:56:54 start os_symphony sa_skills_a_r task 203
+2026-12-20 08:58:09 done  os_symphony sa_skills_a_r task 201: score=1.0 status=completed
+2026-12-20 08:58:14 start os_symphony sa_skills_a_r task 204
+2026-12-20 08:58:19 done  os_symphony sa_skills_a_r task 203: score=1.0 status=completed
+2026-12-20 08:58:24 start os_symphony sa_skills_a_r task 208
+2026-12-20 08:59:39 done  os_symphony sa_skills_a_r task 208: score=1.0 status=completed
+2026-12-20 08:59:44 start os_symphony sa_skills_a_r task 209
+2026-12-20 09:00:29 done  os_symphony sa_skills_a_r task 204: score=0.0 status=completed
+2026-12-20 09:00:34 start os_symphony sa_skills_a_r task 210
+2026-12-20 09:01:59 done  os_symphony sa_skills_a_r task 210: score=1.0 status=completed
+2026-12-20 09:02:04 start os_symphony sa_skills_a_r task 211
+2026-12-20 09:02:29 done  os_symphony sa_skills_a_r task 197: score=1.0 status=completed
+2026-12-20 09:02:34 start os_symphony sa_skills_a_r task 212
+2026-12-20 09:02:54 done  os_symphony sa_skills_a_r task 211: score=1.0 status=completed
+2026-12-20 09:02:59 start os_symphony sa_skills_a_r task 213
+2026-12-20 09:04:24 done  os_symphony sa_skills_a_r task 209: score=1.0 status=completed
+2026-12-20 09:04:29 start os_symphony sa_skills_a_r task 214
+2026-12-20 09:05:19 done  os_symphony sa_skills_a_r task 213: score=1.0 status=completed
+2026-12-20 09:05:24 start os_symphony sa_skills_a_r task 215
+2026-12-20 09:06:14 done  os_symphony sa_skills_a_r task 214: score=0.0 status=completed
+2026-12-20 09:06:19 start os_symphony sa_skills_a_r task 216
+2026-12-20 09:07:44 done  os_symphony sa_skills_a_r task 215: score=1.0 status=completed
+2026-12-20 09:07:49 start os_symphony sa_skills_a_r task 217
+2026-12-20 09:08:49 done  os_symphony sa_skills_a_r task 216: score=1.0 status=completed
+2026-12-20 09:08:54 start os_symphony sa_skills_a_r task 243
+2026-12-20 09:12:29 done  os_symphony sa_skills_a_r task 243: score=1.0 status=completed
+2026-12-20 09:12:34 start os_symphony sa_skills_a_r task 244
+2026-12-20 09:13:59 done  os_symphony sa_skills_a_r task 217: score=1.0 status=completed
+2026-12-20 09:14:04 start os_symphony sa_skills_a_r task 245
+2026-12-20 09:14:09 retry os_symphony sa_skills_a_r task 245 (chrome_crash, try 1)
+2026-12-20 09:14:14 start os_symphony sa_skills_a_r task 245
+2026-12-20 09:15:09 done  os_symphony sa_skills_a_r task 244: score=1.0 status=completed
+2026-12-20 09:15:14 start os_symphony sa_skills_a_r task 246
+2026-12-20 09:17:34 done  os_symphony sa_skills_a_r task 245: score=1.0 status=completed
+2026-12-20 09:18:04 done  os_symphony sa_skills_a_r task 212: score=1.0 status=completed
+2026-12-20 09:21:19 done  os_symphony sa_skills_a_r task 246: score=0.0 status=completed
+2026-12-20 09:21:19 chunk end (window over, readers left)
+2026-12-20 09:22:05 chunk start (launch window 2100s)
+2026-12-20 09:22:05 start os_symphony sa_skills_a_r task 247
+2026-12-20 09:22:10 start os_symphony sa_skills_a_r task 288
+2026-12-20 09:22:15 start os_symphony sa_skills_a_r task 289
+2026-12-20 09:39:40 done  os_symphony sa_skills_a_r task 288: score=1.0 status=completed
+2026-12-20 09:39:45 start os_symphony sa_skills_a_r task 290
+2026-12-20 09:48:40 done  os_symphony sa_skills_a_r task 289: score=0.0 status=completed
+2026-12-20 09:48:45 start os_symphony sa_skills_a_r task 291
+2026-12-20 09:52:10 done  os_symphony sa_skills_a_r task 247: score=1.0 status=timeout
+2026-12-20 09:52:15 start os_symphony sa_skills_a_r task 292
+2026-12-20 10:04:50 done  os_symphony sa_skills_a_r task 290: score=1.0 status=completed
+2026-12-20 10:11:55 done  os_symphony sa_skills_a_r task 291: score=1.0 status=completed
+2026-12-20 10:22:20 done  os_symphony sa_skills_a_r task 292: score=0.0 status=timeout
+2026-12-20 10:22:20 chunk end (window over, readers left)
+2026-12-20 10:23:10 chunk start (launch window 2100s)
+2026-12-20 10:23:10 start os_symphony sa_skills_a_r task 344
+2026-12-20 10:23:15 start os_symphony sa_skills_a_r task 345
+2026-12-20 10:23:20 start os_symphony sa_skills_a_r task 346
+2026-12-20 10:24:10 done  os_symphony sa_skills_a_r task 344: score=1.0 status=completed
+2026-12-20 10:24:15 start os_symphony sa_skills_a_r task 347
+2026-12-20 10:24:55 done  os_symphony sa_skills_a_r task 347: score=1.0 status=completed
+2026-12-20 10:25:00 start os_symphony sa_skills_a_r task 348
+2026-12-20 10:30:00 done  os_symphony sa_skills_a_r task 348: score=1.0 status=completed
+2026-12-20 10:30:05 start os_symphony sa_skills_a_r task 374
+2026-12-20 10:31:25 done  os_symphony sa_skills_a_r task 374: score=1.0 status=completed
+2026-12-20 10:31:30 start os_symphony sa_skills_a_r task 375
+2026-12-20 10:32:10 done  os_symphony sa_skills_a_r task 375: score=1.0 status=completed
+2026-12-20 10:32:15 start os_symphony sa_skills_a_r task 491
+2026-12-20 10:34:45 done  os_symphony sa_skills_a_r task 346: score=1.0 status=completed
+2026-12-20 10:34:50 start os_symphony sa_skills_a_r task 790
+2026-12-20 10:38:25 done  os_symphony sa_skills_a_r task 790: score=0.0 status=completed
+2026-12-20 10:53:20 done  os_symphony sa_skills_a_r task 345: score=0.0 status=timeout
+2026-12-20 11:02:20 done  os_symphony sa_skills_a_r task 491: score=0.0 status=timeout
+2026-12-20 11:02:20 chunk end (window over, writers left)
+2026-12-20 11:18:41 started dockerd
+2026-12-20 11:18:41 chunk start (launch window 2100s)
+2026-12-20 11:19:06 start os_symphony sa_skills_a_w task 423
+2026-12-20 11:49:34 done  os_symphony sa_skills_a_w task 423: score=0.0 status=timeout
+2026-12-20 11:49:34 start os_symphony sa_skills_a_w task 453
+2026-12-20 11:55:06 done  os_symphony sa_skills_a_w task 453: score=1.0 status=completed
+2026-12-20 11:55:06 chunk end (window over, writers left)
+2026-12-20 12:18:39 started dockerd
+2026-12-20 12:18:39 chunk start (launch window 2100s)
+2026-12-20 12:18:47 start os_symphony sa_skills_a_w task 454
+2026-12-20 12:24:22 done  os_symphony sa_skills_a_w task 454: score=1.0 status=completed
+2026-12-20 12:24:22 start os_symphony sa_skills_a_w task 455
+2026-12-20 12:40:28 done  os_symphony sa_skills_a_w task 455: score=1.0 status=completed
+2026-12-20 12:40:28 start os_symphony sa_skills_a_w task 456
+2026-12-20 13:10:36 done  os_symphony sa_skills_a_w task 456: score=1.0 status=timeout
+2026-12-20 13:10:36 chunk end (window over, writers left)
+2026-12-20 13:18:44 started dockerd
+2026-12-20 13:18:44 chunk start (launch window 2100s)
+2026-12-20 13:18:52 start os_symphony sa_skills_a_w task 457
+2026-12-20 13:18:56 retry os_symphony sa_skills_a_w task 457 (chrome_crash, try 1)
+2026-12-20 13:18:56 start os_symphony sa_skills_a_w task 457
+2026-12-20 13:18:58 retry os_symphony sa_skills_a_w task 457 (chrome_crash, try 2)
+2026-12-20 13:18:58 start os_symphony sa_skills_a_w task 457
+2026-12-20 13:40:12 done  os_symphony sa_skills_a_w task 457: score=1.0 status=completed
+2026-12-20 13:40:12 start os_symphony sa_skills_a_w task 458
+2026-12-20 13:41:27 done  os_symphony sa_skills_a_w task 458: score=1.0 status=completed
+2026-12-20 13:41:27 start os_symphony sa_skills_a_w task 459
+2026-12-20 13:42:28 done  os_symphony sa_skills_a_w task 459: score=1.0 status=completed
+2026-12-20 13:42:28 start os_symphony sa_skills_a_w task 460
+2026-12-20 13:43:32 done  os_symphony sa_skills_a_w task 460: score=1.0 status=completed
+2026-12-20 13:43:32 start os_symphony sa_skills_a_w task 461
+2026-12-20 13:44:50 done  os_symphony sa_skills_a_w task 461: score=1.0 status=completed
+2026-12-20 13:44:50 start os_symphony sa_skills_a_w task 462
+2026-12-20 13:45:52 done  os_symphony sa_skills_a_w task 462: score=1.0 status=completed
+2026-12-20 13:45:52 start os_symphony sa_skills_a_w task 463
+2026-12-20 13:46:48 done  os_symphony sa_skills_a_w task 463: score=1.0 status=completed
+2026-12-20 13:46:48 start os_symphony sa_skills_a_w task 464
+2026-12-20 13:58:47 done  os_symphony sa_skills_a_w task 464: score=1.0 status=completed
+2026-12-20 13:58:47 chunk end (window over, writers left)
+2026-12-20 14:18:43 started dockerd
+2026-12-20 14:18:43 chunk start (launch window 2100s)
+2026-12-20 14:18:51 start os_symphony sa_skills_a_w task 470
+2026-12-20 14:27:23 done  os_symphony sa_skills_a_w task 470: score=1.0 status=completed
+2026-12-20 14:27:23 start os_symphony sa_skills_a_w task 471
+2026-12-20 14:30:37 done  os_symphony sa_skills_a_w task 471: score=1.0 status=completed
+2026-12-20 14:30:37 start os_symphony sa_skills_a_w task 472
+2026-12-20 14:34:05 done  os_symphony sa_skills_a_w task 472: score=1.0 status=completed
+2026-12-20 14:34:05 start os_symphony sa_skills_a_w task 473
+2026-12-20 14:35:55 done  os_symphony sa_skills_a_w task 473: score=1.0 status=completed
+2026-12-20 14:35:55 start os_symphony sa_skills_a_w task 474
+2026-12-20 14:41:10 done  os_symphony sa_skills_a_w task 474: score=1.0 status=completed
+2026-12-20 14:41:10 start os_symphony sa_skills_a_w task 486
+2026-12-20 14:42:33 done  os_symphony sa_skills_a_w task 486: score=1.0 status=completed
+2026-12-20 14:42:33 start os_symphony sa_skills_a_w task 487
+2026-12-20 14:44:24 done  os_symphony sa_skills_a_w task 487: score=1.0 status=completed
+2026-12-20 14:44:24 start os_symphony sa_skills_a_w task 488
+2026-12-20 14:46:01 done  os_symphony sa_skills_a_w task 488: score=1.0 status=completed
+2026-12-20 14:46:01 start os_symphony sa_skills_a_w task 489
+2026-12-20 14:47:34 done  os_symphony sa_skills_a_w task 489: score=1.0 status=completed
+2026-12-20 14:47:34 start os_symphony sa_skills_a_w task 490
+2026-12-20 14:49:09 done  os_symphony sa_skills_a_w task 490: score=1.0 status=completed
+2026-12-20 14:49:09 start os_symphony sa_skills_a_w task 492
+2026-12-20 15:19:17 done  os_symphony sa_skills_a_w task 492: score=0.0 status=timeout
+2026-12-20 15:19:17 chunk end (window over, writers left)
+2026-12-20 15:20:01 chunk start (launch window 2100s)
+2026-12-20 15:20:02 start os_symphony sa_skills_a_w task 493
+2026-12-20 15:41:26 done  os_symphony sa_skills_a_w task 493: score=0.0 status=completed
+2026-12-20 15:41:26 start os_symphony sa_skills_a_w task 494
+2026-12-20 16:00:27 done  os_symphony sa_skills_a_w task 494: score=1.0 status=completed
+2026-12-20 16:00:27 chunk end (window over, writers left)
+2026-12-20 16:23:52 docker not available (dockerd did not start)
+2026-12-21 01:01:43 started dockerd
+2026-12-21 01:01:43 chunk start (launch window 2100s)
+2026-12-21 01:02:13 start os_symphony sa_skills_a_w task 495
+2026-12-21 01:07:58 done  os_symphony sa_skills_a_w task 495: score=1.0 status=completed
+2026-12-21 01:07:58 start os_symphony sa_skills_a_w task 496
+2026-12-21 01:13:15 done  os_symphony sa_skills_a_w task 496: score=0.0 status=completed
+2026-12-21 01:13:15 start os_symphony sa_skills_a_w task 497
+2026-12-21 01:18:58 done  os_symphony sa_skills_a_w task 497: score=0.0 status=completed
+2026-12-21 01:18:58 start os_symphony sa_skills_a_w task 498
+2026-12-21 01:23:52 done  os_symphony sa_skills_a_w task 498: score=1.0 status=completed
+2026-12-21 01:23:52 start os_symphony sa_skills_a_w task 499
+2026-12-21 01:28:36 done  os_symphony sa_skills_a_w task 499: score=1.0 status=completed
+2026-12-21 01:28:36 start os_symphony sa_skills_a_w task 500
+2026-12-21 01:42:37 done  os_symphony sa_skills_a_w task 500: score=0.0 status=completed
+2026-12-21 01:42:37 chunk end (window over, writers left)
+2026-12-21 01:43:21 chunk start (launch window 2100s)
+2026-12-21 01:43:22 start os_symphony sa_skills_a_w task 501
+2026-12-21 02:13:30 done  os_symphony sa_skills_a_w task 501: score=1.0 status=timeout
+2026-12-21 02:13:30 start os_symphony sa_skills_a_w task 502
+2026-12-21 02:43:38 done  os_symphony sa_skills_a_w task 502: score=1.0 status=timeout
+2026-12-21 02:43:38 chunk end (window over, writers left)
+2026-12-21 02:44:18 chunk start (launch window 2100s)
+2026-12-21 02:44:19 start os_symphony sa_skills_a_w task 503
+2026-12-21 03:01:07 done  os_symphony sa_skills_a_w task 503: score=1.0 status=completed
+2026-12-21 03:01:07 start os_symphony sa_skills_a_w task 504
+2026-12-21 03:31:15 done  os_symphony sa_skills_a_w task 504: score=1.0 status=timeout
+2026-12-21 03:31:15 chunk end (window over, writers left)
+2026-12-21 03:32:00 chunk start (launch window 2100s)
+2026-12-21 03:32:00 start os_symphony sa_skills_a_w task 505
+2026-12-21 03:53:38 done  os_symphony sa_skills_a_w task 505: score=1.0 status=completed
+2026-12-21 03:53:38 start os_symphony sa_skills_a_w task 538
+2026-12-21 04:02:54 done  os_symphony sa_skills_a_w task 538: score=1.0 status=completed
+2026-12-21 04:02:54 start os_symphony sa_skills_a_w task 539
+2026-12-21 04:11:20 done  os_symphony sa_skills_a_w task 539: score=1.0 status=completed
+2026-12-21 04:11:20 chunk end (window over, writers left)
+2026-12-21 04:18:41 chunk start (launch window 2100s)
+2026-12-21 04:18:41 start os_symphony sa_skills_a_w task 540
+2026-12-21 04:27:11 done  os_symphony sa_skills_a_w task 540: score=1.0 status=completed
+2026-12-21 04:27:11 start os_symphony sa_skills_a_w task 541
+2026-12-21 04:38:25 done  os_symphony sa_skills_a_w task 541: score=1.0 status=completed
+2026-12-21 04:38:25 start os_symphony sa_skills_a_w task 542
+2026-12-21 04:46:44 done  os_symphony sa_skills_a_w task 542: score=1.0 status=completed
+2026-12-21 04:46:44 start os_symphony sa_skills_a_w task 543
+2026-12-21 04:55:23 done  os_symphony sa_skills_a_w task 543: score=1.0 status=completed
+2026-12-21 04:55:23 chunk end (window over, writers left)
+2026-12-21 05:18:37 started dockerd
+2026-12-21 05:18:37 chunk start (launch window 2100s)
+2026-12-21 05:18:45 start os_symphony sa_skills_a_w task 544
+2026-12-21 05:48:56 done  os_symphony sa_skills_a_w task 544: score=0.0 status=timeout
+2026-12-21 05:48:56 start os_symphony sa_skills_a_w task 545
+2026-12-21 06:02:22 done  os_symphony sa_skills_a_w task 545: score=0.0 status=completed
+2026-12-21 06:02:22 chunk end (window over, writers left)
+2026-12-21 06:18:50 started dockerd
+2026-12-21 06:18:50 chunk start (launch window 2100s)
+2026-12-21 06:18:57 start os_symphony sa_skills_a_w task 546
+2026-12-21 06:19:01 retry os_symphony sa_skills_a_w task 546 (chrome_crash, try 1)
+2026-12-21 06:19:01 start os_symphony sa_skills_a_w task 546
+2026-12-21 06:19:04 retry os_symphony sa_skills_a_w task 546 (chrome_crash, try 2)
+2026-12-21 06:19:04 start os_symphony sa_skills_a_w task 546
+2026-12-21 06:31:11 done  os_symphony sa_skills_a_w task 546: score=0.0 status=completed
+2026-12-21 06:31:11 start os_symphony sa_skills_a_w task 547
+2026-12-21 06:45:44 done  os_symphony sa_skills_a_w task 547: score=1.0 status=completed
+2026-12-21 06:45:44 start os_symphony sa_skills_a_w task 548
+2026-12-21 07:15:52 done  os_symphony sa_skills_a_w task 548: score=0.0 status=timeout
+2026-12-21 07:15:52 chunk end (window over, writers left)
+2026-12-21 07:18:34 chunk start (launch window 2100s)
+2026-12-21 07:18:34 start os_symphony sa_skills_a_w task 549
+2026-12-21 07:48:43 done  os_symphony sa_skills_a_w task 549: score=0.0 status=timeout
+2026-12-21 07:48:43 start os_symphony sa_skills_a_w task 550
+2026-12-21 08:04:08 done  os_symphony sa_skills_a_w task 550: score=0.0 status=completed
+2026-12-21 08:04:08 chunk end (window over, writers left)
+2026-12-21 08:18:50 started dockerd
+2026-12-21 08:18:50 chunk start (launch window 2100s)
+2026-12-21 08:18:57 start os_symphony sa_skills_a_w task 551
+2026-12-21 08:30:13 done  os_symphony sa_skills_a_w task 551: score=1.0 status=completed
+2026-12-21 08:30:13 start os_symphony sa_skills_a_w task 676
+2026-12-21 08:38:18 done  os_symphony sa_skills_a_w task 676: score=1.0 status=completed
+2026-12-21 08:38:18 start os_symphony sa_skills_a_w task 677
+2026-12-21 08:40:15 done  os_symphony sa_skills_a_w task 677: score=1.0 status=completed
+2026-12-21 08:40:15 start os_symphony sa_skills_a_w task 678
+2026-12-21 08:42:19 done  os_symphony sa_skills_a_w task 678: score=1.0 status=completed
+2026-12-21 08:42:19 start os_symphony sa_skills_a_w task 679
+2026-12-21 08:44:29 done  os_symphony sa_skills_a_w task 679: score=0.0 status=completed
+2026-12-21 08:44:29 start os_symphony sa_skills_a_w task 680
+2026-12-21 08:47:07 done  os_symphony sa_skills_a_w task 680: score=1.0 status=completed
+2026-12-21 08:47:07 start os_symphony sa_skills_a_w task 694
+2026-12-21 08:57:40 done  os_symphony sa_skills_a_w task 694: score=1.0 status=completed
+2026-12-21 08:57:40 chunk end (window over, writers left)
+2026-12-21 09:18:49 started dockerd
+2026-12-21 09:18:49 chunk start (launch window 2100s)
+2026-12-21 09:18:56 start os_symphony sa_skills_a_w task 695
+2026-12-21 09:19:00 retry os_symphony sa_skills_a_w task 695 (chrome_crash, try 1)
+2026-12-21 09:19:00 start os_symphony sa_skills_a_w task 695
+2026-12-21 09:30:10 done  os_symphony sa_skills_a_w task 695: score=1.0 status=completed
+2026-12-21 09:30:10 start os_symphony sa_skills_a_w task 696
+2026-12-21 09:38:26 done  os_symphony sa_skills_a_w task 696: score=1.0 status=completed
+2026-12-21 09:38:26 start os_symphony sa_skills_a_w task 697
+2026-12-21 09:49:21 done  os_symphony sa_skills_a_w task 697: score=1.0 status=completed
+2026-12-21 09:49:21 start os_symphony sa_skills_a_w task 698
+2026-12-21 10:02:57 done  os_symphony sa_skills_a_w task 698: score=1.0 status=completed
+2026-12-21 10:02:57 chunk end (window over, writers left)
+2026-12-21 10:18:45 started dockerd
+2026-12-21 10:18:45 chunk start (launch window 2100s)
+2026-12-21 10:18:53 start os_symphony sa_skills_a_w task 699
+2026-12-21 10:18:57 retry os_symphony sa_skills_a_w task 699 (chrome_crash, try 1)
+2026-12-21 10:18:57 start os_symphony sa_skills_a_w task 699
+2026-12-21 10:22:21 done  os_symphony sa_skills_a_w task 699: score=1.0 status=completed
+2026-12-21 10:22:21 start os_symphony sa_skills_a_w task 700
+2026-12-21 10:28:54 done  os_symphony sa_skills_a_w task 700: score=1.0 status=completed
+2026-12-21 10:28:54 start os_symphony sa_skills_a_w task 701
+2026-12-21 10:33:07 done  os_symphony sa_skills_a_w task 701: score=1.0 status=completed
+2026-12-21 10:33:07 start os_symphony sa_skills_a_w task 702
+2026-12-21 10:36:34 done  os_symphony sa_skills_a_w task 702: score=1.0 status=completed
+2026-12-21 10:36:34 start os_symphony sa_skills_a_w task 703
+2026-12-21 10:43:27 done  os_symphony sa_skills_a_w task 703: score=0.0 status=completed
+2026-12-21 10:43:27 start os_symphony sa_skills_a_w task 704
+2026-12-21 10:48:45 done  os_symphony sa_skills_a_w task 704: score=1.0 status=completed
+2026-12-21 10:48:45 start os_symphony sa_skills_a_w task 705
+2026-12-21 10:55:41 done  os_symphony sa_skills_a_w task 705: score=1.0 status=completed
+2026-12-21 10:55:41 chunk end (window over, writers left)
+2026-12-21 11:18:42 started dockerd
+2026-12-21 11:18:42 chunk start (launch window 2100s)
+2026-12-21 11:18:48 start os_symphony sa_skills_a_w task 706
+2026-12-21 11:20:53 done  os_symphony sa_skills_a_w task 706: score=1.0 status=completed
+2026-12-21 11:20:53 start os_symphony sa_skills_a_w task 707
+2026-12-21 11:23:50 done  os_symphony sa_skills_a_w task 707: score=0.0 status=completed
+2026-12-21 11:23:50 start os_symphony sa_skills_a_w task 708
+2026-12-21 11:30:23 done  os_symphony sa_skills_a_w task 708: score=0.0 status=completed
+2026-12-21 11:30:23 start os_symphony sa_skills_a_w task 709
+2026-12-21 11:36:03 done  os_symphony sa_skills_a_w task 709: score=0.0 status=completed
+2026-12-21 11:36:03 start os_symphony sa_skills_a_w task 710
+2026-12-21 11:39:28 done  os_symphony sa_skills_a_w task 710: score=1.0 status=completed
+2026-12-21 11:39:28 start os_symphony sa_skills_a_w task 711
+2026-12-21 11:43:17 done  os_symphony sa_skills_a_w task 711: score=1.0 status=completed
+2026-12-21 11:43:17 start os_symphony sa_skills_a_w task 712
+2026-12-21 11:54:10 done  os_symphony sa_skills_a_w task 712: score=1.0 status=completed
+2026-12-21 11:54:10 chunk end (window over, writers left)
+2026-12-21 12:18:45 started dockerd
+2026-12-21 12:18:45 chunk start (launch window 2100s)
+2026-12-21 12:18:51 start os_symphony sa_skills_a_w task 713
+2026-12-21 12:28:16 done  os_symphony sa_skills_a_w task 713: score=1.0 status=completed
+2026-12-21 12:28:16 start os_symphony sa_skills_a_w task 768
+2026-12-21 12:32:41 done  os_symphony sa_skills_a_w task 768: score=1.0 status=completed
+2026-12-21 12:32:41 start os_symphony sa_skills_a_w task 769
+2026-12-21 12:56:03 done  os_symphony sa_skills_a_w task 769: score=1.0 status=completed
+2026-12-21 12:56:03 chunk end (window over, writers left)
+2026-12-21 13:18:44 started dockerd
+2026-12-21 13:18:44 chunk start (launch window 2100s)
+2026-12-21 13:18:51 start os_symphony sa_skills_a_w task 770
+2026-12-21 13:24:48 done  os_symphony sa_skills_a_w task 770: score=1.0 status=completed
+2026-12-21 13:24:48 start os_symphony sa_skills_a_w task 771
+2026-12-21 13:33:13 done  os_symphony sa_skills_a_w task 771: score=1.0 status=completed
+2026-12-21 13:33:13 start os_symphony sa_skills_a_w task 772
+2026-12-21 14:03:21 done  os_symphony sa_skills_a_w task 772: score=1.0 status=timeout
+2026-12-21 14:03:21 chunk end (window over, writers left)
+2026-12-21 14:18:39 started dockerd
+2026-12-21 14:18:39 chunk start (launch window 2100s)
+2026-12-21 14:18:46 start os_symphony sa_skills_a_w task 773
+2026-12-21 14:34:47 done  os_symphony sa_skills_a_w task 773: score=0.0 status=completed
+2026-12-21 14:34:47 start os_symphony sa_skills_a_w task 774
+2026-12-21 14:47:06 done  os_symphony sa_skills_a_w task 774: score=0.0 status=completed
+2026-12-21 14:47:06 start os_symphony sa_skills_a_w task 775
+2026-12-21 14:50:17 done  os_symphony sa_skills_a_w task 775: score=1.0 status=completed
+2026-12-21 14:50:17 start os_symphony sa_skills_a_w task 776
+2026-12-21 14:53:27 done  os_symphony sa_skills_a_w task 776: score=1.0 status=completed
+2026-12-21 14:53:27 start os_symphony sa_skills_a_w task 777
+2026-12-21 15:07:31 done  os_symphony sa_skills_a_w task 777: score=1.0 status=completed
+2026-12-21 15:07:31 chunk end (window over, writers left)
+2026-12-21 15:18:48 started dockerd
+2026-12-21 15:18:48 chunk start (launch window 2100s)
+2026-12-21 15:18:55 start os_symphony sa_skills_a_w task 778
+2026-12-21 15:33:16 done  os_symphony sa_skills_a_w task 778: score=1.0 status=completed
+2026-12-21 15:33:16 start os_symphony sa_skills_a_w task 779
+2026-12-21 15:43:17 done  os_symphony sa_skills_a_w task 779: score=1.0 status=completed
+2026-12-21 15:43:17 start os_symphony sa_skills_a_w task 780
+2026-12-21 15:50:32 done  os_symphony sa_skills_a_w task 780: score=0.0 status=completed
+2026-12-21 15:50:32 start os_symphony sa_skills_a_w task 781
+2026-12-21 15:53:36 done  os_symphony sa_skills_a_w task 781: score=1.0 status=completed
+2026-12-21 15:53:36 start os_symphony sa_skills_a_w task 782
+2026-12-21 16:19:44 done  os_symphony sa_skills_a_w task 782: score=0.0 status=completed
+2026-12-21 16:19:44 === os_symphony skills pass a: done
+2026-12-21 16:19:44 chunk end (window over)
+2026-12-21 16:20:32 chunk start (launch window 2100s)
+2026-12-21 16:20:32 === os_symphony skills pass b: start
+2026-12-21 16:20:32 resetting shopping_admin
+2026-12-21 16:21:00 reset ok
+2026-12-21 16:21:00 start os_symphony sa_skills_b_r task 0
+2026-12-21 16:21:05 start os_symphony sa_skills_b_r task 1
+2026-12-21 16:21:10 start os_symphony sa_skills_b_r task 2
+2026-12-21 16:23:20 done  os_symphony sa_skills_b_r task 0: score=1.0 status=completed
+2026-12-21 16:23:25 start os_symphony sa_skills_b_r task 3
+2026-12-21 16:24:00 done  os_symphony sa_skills_b_r task 1: score=1.0 status=completed
+2026-12-21 16:24:05 start os_symphony sa_skills_b_r task 4
+2026-12-21 16:25:20 done  os_symphony sa_skills_b_r task 3: score=1.0 status=completed
+2026-12-21 16:25:25 start os_symphony sa_skills_b_r task 5
+2026-12-21 16:26:30 done  os_symphony sa_skills_b_r task 4: score=1.0 status=completed
+2026-12-21 16:26:35 start os_symphony sa_skills_b_r task 6
+2026-12-21 16:28:25 done  os_symphony sa_skills_b_r task 5: score=1.0 status=completed
+2026-12-21 16:28:30 start os_symphony sa_skills_b_r task 11
+2026-12-21 16:29:30 done  os_symphony sa_skills_b_r task 6: score=0.0 status=completed
+2026-12-21 16:29:35 start os_symphony sa_skills_b_r task 12
+2026-12-21 16:31:00 done  os_symphony sa_skills_b_r task 11: score=1.0 status=completed
+2026-12-21 16:31:05 start os_symphony sa_skills_b_r task 13
+2026-12-21 16:34:00 done  os_symphony sa_skills_b_r task 12: score=1.0 status=completed
+2026-12-21 16:34:05 start os_symphony sa_skills_b_r task 14
+2026-12-21 16:34:20 done  os_symphony sa_skills_b_r task 13: score=1.0 status=completed
+2026-12-21 16:34:25 start os_symphony sa_skills_b_r task 15
+2026-12-21 16:40:40 done  os_symphony sa_skills_b_r task 15: score=1.0 status=completed
+2026-12-21 16:40:45 start os_symphony sa_skills_b_r task 41
+2026-12-21 16:41:55 done  os_symphony sa_skills_b_r task 41: score=1.0 status=completed
+2026-12-21 16:42:00 start os_symphony sa_skills_b_r task 42
+2026-12-21 16:43:10 done  os_symphony sa_skills_b_r task 42: score=1.0 status=completed
+2026-12-21 16:43:15 start os_symphony sa_skills_b_r task 43
+2026-12-21 16:43:55 done  os_symphony sa_skills_b_r task 43: score=0.0 status=completed
+2026-12-21 16:44:00 start os_symphony sa_skills_b_r task 62
+2026-12-21 16:49:05 done  os_symphony sa_skills_b_r task 62: score=1.0 status=completed
+2026-12-21 16:49:10 start os_symphony sa_skills_b_r task 63
+2026-12-21 16:50:30 done  os_symphony sa_skills_b_r task 14: score=1.0 status=completed
+2026-12-21 16:50:35 start os_symphony sa_skills_b_r task 64
+2026-12-21 16:51:15 done  os_symphony sa_skills_b_r task 2: score=0.0 status=timeout
+2026-12-21 16:51:20 start os_symphony sa_skills_b_r task 65
+2026-12-21 17:19:15 done  os_symphony sa_skills_b_r task 63: score=0.0 status=timeout
+2026-12-21 17:20:40 done  os_symphony sa_skills_b_r task 64: score=0.0 status=timeout
+2026-12-21 17:21:25 done  os_symphony sa_skills_b_r task 65: score=0.0 status=timeout
+2026-12-21 17:21:25 chunk end (window over, readers left)
+2026-12-21 17:22:15 chunk start (launch window 2100s)
+2026-12-21 17:22:15 start os_symphony sa_skills_b_r task 77
+2026-12-21 17:22:20 start os_symphony sa_skills_b_r task 78
+2026-12-21 17:22:25 start os_symphony sa_skills_b_r task 79
+2026-12-21 17:23:40 done  os_symphony sa_skills_b_r task 78: score=1.0 status=completed
+2026-12-21 17:23:45 start os_symphony sa_skills_b_r task 94
+2026-12-21 17:23:55 done  os_symphony sa_skills_b_r task 79: score=1.0 status=completed
+2026-12-21 17:24:00 start os_symphony sa_skills_b_r task 95
+2026-12-21 17:24:05 done  os_symphony sa_skills_b_r task 77: score=1.0 status=completed
+2026-12-21 17:24:10 start os_symphony sa_skills_b_r task 107
+2026-12-21 17:24:25 done  os_symphony sa_skills_b_r task 94: score=1.0 status=completed
+2026-12-21 17:24:30 start os_symphony sa_skills_b_r task 108
+2026-12-21 17:25:15 done  os_symphony sa_skills_b_r task 95: score=1.0 status=completed
+2026-12-21 17:25:20 start os_symphony sa_skills_b_r task 109
+2026-12-21 17:30:20 done  os_symphony sa_skills_b_r task 107: score=0.0 status=completed
+2026-12-21 17:30:25 start os_symphony sa_skills_b_r task 110
+2026-12-21 17:30:40 done  os_symphony sa_skills_b_r task 108: score=0.0 status=completed
+2026-12-21 17:30:45 start os_symphony sa_skills_b_r task 111
+2026-12-21 17:30:50 done  os_symphony sa_skills_b_r task 109: score=0.0 status=completed
+2026-12-21 17:30:55 start os_symphony sa_skills_b_r task 112
+2026-12-21 17:33:35 done  os_symphony sa_skills_b_r task 112: score=0.0 status=completed
+2026-12-21 17:33:40 start os_symphony sa_skills_b_r task 113
+2026-12-21 17:37:35 done  os_symphony sa_skills_b_r task 110: score=0.0 status=completed
+2026-12-21 17:37:35 done  os_symphony sa_skills_b_r task 111: score=0.0 status=completed
+2026-12-21 17:37:40 start os_symphony sa_skills_b_r task 114
+2026-12-21 17:37:45 start os_symphony sa_skills_b_r task 115
+2026-12-21 17:40:55 done  os_symphony sa_skills_b_r task 114: score=1.0 status=completed
+2026-12-21 17:41:00 start os_symphony sa_skills_b_r task 116
+2026-12-21 17:41:55 done  os_symphony sa_skills_b_r task 113: score=1.0 status=completed
+2026-12-21 17:42:00 start os_symphony sa_skills_b_r task 119
+2026-12-21 17:42:35 done  os_symphony sa_skills_b_r task 115: score=0.0 status=completed
+2026-12-21 17:42:40 start os_symphony sa_skills_b_r task 120
+2026-12-21 17:45:00 done  os_symphony sa_skills_b_r task 119: score=1.0 status=completed
+2026-12-21 17:45:05 start os_symphony sa_skills_b_r task 121
+2026-12-21 17:45:35 done  os_symphony sa_skills_b_r task 120: score=1.0 status=completed
+2026-12-21 17:45:40 start os_symphony sa_skills_b_r task 122
+2026-12-21 17:47:45 done  os_symphony sa_skills_b_r task 121: score=1.0 status=completed
+2026-12-21 17:47:50 start os_symphony sa_skills_b_r task 123
+2026-12-21 17:50:35 done  os_symphony sa_skills_b_r task 122: score=1.0 status=completed
+2026-12-21 17:50:40 start os_symphony sa_skills_b_r task 127
+2026-12-21 17:51:25 done  os_symphony sa_skills_b_r task 123: score=1.0 status=completed
+2026-12-21 17:51:30 start os_symphony sa_skills_b_r task 128
+2026-12-21 17:51:35 done  os_symphony sa_skills_b_r task 127: score=1.0 status=completed
+2026-12-21 17:51:40 start os_symphony sa_skills_b_r task 129
+2026-12-21 17:55:35 done  os_symphony sa_skills_b_r task 128: score=1.0 status=completed
+2026-12-21 17:55:40 start os_symphony sa_skills_b_r task 130
+2026-12-21 17:59:50 done  os_symphony sa_skills_b_r task 129: score=1.0 status=completed
+2026-12-21 18:05:15 done  os_symphony sa_skills_b_r task 130: score=1.0 status=completed
+2026-12-21 18:06:25 done  os_symphony sa_skills_b_r task 116: score=0.0 status=completed
+2026-12-21 18:06:25 chunk end (window over, readers left)
+2026-12-21 18:19:37 started dockerd
+2026-12-21 18:19:37 chunk start (launch window 2100s)
+2026-12-21 18:19:44 start os_symphony sa_skills_b_r task 131
+2026-12-21 18:19:49 start os_symphony sa_skills_b_r task 157
+2026-12-21 18:19:54 start os_symphony sa_skills_b_r task 183
+2026-12-21 18:19:59 retry os_symphony sa_skills_b_r task 183 (chrome_crash, try 1)
+2026-12-21 18:20:04 start os_symphony sa_skills_b_r task 183
+2026-12-21 18:30:04 done  os_symphony sa_skills_b_r task 131: score=1.0 status=completed
+2026-12-21 18:30:09 start os_symphony sa_skills_b_r task 184
+2026-12-21 18:49:59 done  os_symphony sa_skills_b_r task 157: score=1.0 status=timeout
+2026-12-21 18:50:04 start os_symphony sa_skills_b_r task 185
+2026-12-21 18:50:14 done  os_symphony sa_skills_b_r task 183: score=1.0 status=timeout
+2026-12-21 18:50:19 start os_symphony sa_skills_b_r task 186
+2026-12-21 18:59:44 done  os_symphony sa_skills_b_r task 186: score=0.0 status=completed
+2026-12-21 19:00:14 done  os_symphony sa_skills_b_r task 184: score=0.0 status=timeout
+2026-12-21 19:02:49 done  os_symphony sa_skills_b_r task 185: score=1.0 status=completed
+2026-12-21 19:02:49 chunk end (window over, readers left)
+2026-12-21 19:18:43 started dockerd
+2026-12-21 19:18:43 chunk start (launch window 2100s)
+2026-12-21 19:18:49 start os_symphony sa_skills_b_r task 187
+2026-12-21 19:18:54 start os_symphony sa_skills_b_r task 193
+2026-12-21 19:18:59 start os_symphony sa_skills_b_r task 194
+2026-12-21 19:19:04 retry os_symphony sa_skills_b_r task 193 (chrome_crash, try 1)
+2026-12-21 19:19:09 start os_symphony sa_skills_b_r task 193
+2026-12-21 19:22:54 done  os_symphony sa_skills_b_r task 187: score=0.0 status=completed
+2026-12-21 19:22:59 start os_symphony sa_skills_b_r task 195
+2026-12-21 19:23:49 done  os_symphony sa_skills_b_r task 194: score=1.0 status=completed
+2026-12-21 19:23:54 start os_symphony sa_skills_b_r task 196
+2026-12-21 19:25:19 done  os_symphony sa_skills_b_r task 193: score=1.0 status=completed
+2026-12-21 19:25:24 start os_symphony sa_skills_b_r task 197
+2026-12-21 19:25:29 done  os_symphony sa_skills_b_r task 195: score=1.0 status=completed
+2026-12-21 19:25:34 start os_symphony sa_skills_b_r task 198
+2026-12-21 19:26:54 done  os_symphony sa_skills_b_r task 198: score=1.0 status=completed
+2026-12-21 19:26:59 start os_symphony sa_skills_b_r task 199
+2026-12-21 19:27:59 done  os_symphony sa_skills_b_r task 196: score=1.0 status=completed
+2026-12-21 19:28:04 start os_symphony sa_skills_b_r task 200
+2026-12-21 19:29:04 done  os_symphony sa_skills_b_r task 199: score=1.0 status=completed
+2026-12-21 19:29:09 start os_symphony sa_skills_b_r task 201
+2026-12-21 19:30:19 done  os_symphony sa_skills_b_r task 200: score=1.0 status=completed
+2026-12-21 19:30:24 start os_symphony sa_skills_b_r task 202
+2026-12-21 19:32:19 done  os_symphony sa_skills_b_r task 202: score=1.0 status=completed
+2026-12-21 19:32:24 start os_symphony sa_skills_b_r task 203
+2026-12-21 19:33:39 done  os_symphony sa_skills_b_r task 203: score=1.0 status=completed
+2026-12-21 19:33:44 start os_symphony sa_skills_b_r task 204
+2026-12-21 19:36:14 done  os_symphony sa_skills_b_r task 201: score=1.0 status=completed
+2026-12-21 19:36:19 start os_symphony sa_skills_b_r task 208
+2026-12-21 19:37:44 done  os_symphony sa_skills_b_r task 208: score=1.0 status=completed
+2026-12-21 19:37:49 start os_symphony sa_skills_b_r task 209
+2026-12-21 19:37:54 done  os_symphony sa_skills_b_r task 204: score=0.0 status=completed
+2026-12-21 19:37:59 start os_symphony sa_skills_b_r task 210
+2026-12-21 19:39:29 done  os_symphony sa_skills_b_r task 210: score=1.0 status=completed
+2026-12-21 19:39:34 start os_symphony sa_skills_b_r task 211
+2026-12-21 19:39:39 done  os_symphony sa_skills_b_r task 209: score=1.0 status=completed
+2026-12-21 19:39:44 start os_symphony sa_skills_b_r task 212
+2026-12-21 19:41:29 done  os_symphony sa_skills_b_r task 211: score=1.0 status=completed
+2026-12-21 19:41:34 start os_symphony sa_skills_b_r task 213
+2026-12-21 19:44:19 done  os_symphony sa_skills_b_r task 213: score=1.0 status=completed
+2026-12-21 19:44:24 start os_symphony sa_skills_b_r task 214
+2026-12-21 19:46:09 done  os_symphony sa_skills_b_r task 212: score=1.0 status=completed
+2026-12-21 19:46:14 start os_symphony sa_skills_b_r task 215
+2026-12-21 19:46:19 done  os_symphony sa_skills_b_r task 214: score=0.0 status=completed
+2026-12-21 19:46:24 start os_symphony sa_skills_b_r task 216
+2026-12-21 19:48:19 done  os_symphony sa_skills_b_r task 215: score=1.0 status=completed
+2026-12-21 19:48:24 start os_symphony sa_skills_b_r task 217
+2026-12-21 19:48:59 done  os_symphony sa_skills_b_r task 216: score=1.0 status=completed
+2026-12-21 19:49:04 start os_symphony sa_skills_b_r task 243
+2026-12-21 19:49:29 done  os_symphony sa_skills_b_r task 197: score=1.0 status=completed
+2026-12-21 19:49:34 start os_symphony sa_skills_b_r task 244
+2026-12-21 19:51:39 done  os_symphony sa_skills_b_r task 243: score=0.0 status=completed
+2026-12-21 19:51:44 start os_symphony sa_skills_b_r task 245
+2026-12-21 19:54:39 done  os_symphony sa_skills_b_r task 244: score=1.0 status=completed
+2026-12-21 19:54:54 done  os_symphony sa_skills_b_r task 245: score=0.0 status=completed
+2026-12-21 19:56:34 done  os_symphony sa_skills_b_r task 217: score=0.0 status=completed
+2026-12-21 19:56:34 chunk end (window over, readers left)
+2026-12-21 20:18:49 started dockerd
+2026-12-21 20:18:49 chunk start (launch window 2100s)
+2026-12-21 20:18:55 start os_symphony sa_skills_b_r task 246
+2026-12-21 20:19:00 start os_symphony sa_skills_b_r task 247
+2026-12-21 20:19:05 start os_symphony sa_skills_b_r task 288
+2026-12-21 20:22:05 done  os_symphony sa_skills_b_r task 246: score=0.0 status=completed
+2026-12-21 20:22:10 start os_symphony sa_skills_b_r task 289
+2026-12-21 20:49:10 done  os_symphony sa_skills_b_r task 247: score=1.0 status=timeout
+2026-12-21 20:49:15 start os_symphony sa_skills_b_r task 290
+2026-12-21 20:49:20 done  os_symphony sa_skills_b_r task 288: score=0.0 status=timeout
+2026-12-21 20:49:25 start os_symphony sa_skills_b_r task 291
+2026-12-21 20:52:25 done  os_symphony sa_skills_b_r task 289: score=0.0 status=timeout
+2026-12-21 20:52:30 start os_symphony sa_skills_b_r task 292
+2026-12-21 21:08:55 done  os_symphony sa_skills_b_r task 291: score=1.0 status=completed
+2026-12-21 21:16:11 done  os_symphony sa_skills_b_r task 290: score=0.0 status=completed
+2026-12-21 21:17:36 done  os_symphony sa_skills_b_r task 292: score=1.0 status=completed
+2026-12-21 21:17:36 chunk end (window over, readers left)
+2026-12-21 21:18:32 chunk start (launch window 2100s)
+2026-12-21 21:18:32 start os_symphony sa_skills_b_r task 344
+2026-12-21 21:18:37 start os_symphony sa_skills_b_r task 345
+2026-12-21 21:18:42 start os_symphony sa_skills_b_r task 346
+2026-12-21 21:19:17 done  os_symphony sa_skills_b_r task 344: score=1.0 status=completed
+2026-12-21 21:19:22 start os_symphony sa_skills_b_r task 347
+2026-12-21 21:20:07 done  os_symphony sa_skills_b_r task 347: score=1.0 status=completed
+2026-12-21 21:20:12 start os_symphony sa_skills_b_r task 348
+2026-12-21 21:27:07 done  os_symphony sa_skills_b_r task 348: score=1.0 status=completed
+2026-12-21 21:27:12 start os_symphony sa_skills_b_r task 374
+2026-12-21 21:27:22 done  os_symphony sa_skills_b_r task 346: score=1.0 status=completed
+2026-12-21 21:27:27 start os_symphony sa_skills_b_r task 375
+2026-12-21 21:29:02 done  os_symphony sa_skills_b_r task 375: score=1.0 status=completed
+2026-12-21 21:29:07 start os_symphony sa_skills_b_r task 491
+2026-12-21 21:29:27 done  os_symphony sa_skills_b_r task 374: score=1.0 status=completed
+2026-12-21 21:29:32 start os_symphony sa_skills_b_r task 790
+2026-12-21 21:33:42 done  os_symphony sa_skills_b_r task 790: score=1.0 status=completed
+2026-12-21 21:44:42 done  os_symphony sa_skills_b_r task 491: score=1.0 status=completed
+2026-12-21 21:48:42 done  os_symphony sa_skills_b_r task 345: score=1.0 status=completed
+2026-12-21 21:48:42 start os_symphony sa_skills_b_w task 423
+2026-12-21 22:18:51 done  os_symphony sa_skills_b_w task 423: score=1.0 status=timeout
+2026-12-21 22:18:51 chunk end (window over, writers left)
+2026-12-21 22:19:50 chunk start (launch window 2100s)
+2026-12-21 22:19:50 start os_symphony sa_skills_b_w task 453
+2026-12-21 22:49:59 done  os_symphony sa_skills_b_w task 453: score=0.0 status=timeout
+2026-12-21 22:49:59 start os_symphony sa_skills_b_w task 454
+2026-12-21 22:53:32 done  os_symphony sa_skills_b_w task 454: score=1.0 status=completed
+2026-12-21 22:53:32 start os_symphony sa_skills_b_w task 455
+2026-12-21 23:11:49 done  os_symphony sa_skills_b_w task 455: score=0.0 status=completed
+2026-12-21 23:11:49 chunk end (window over, writers left)
+2026-12-21 23:18:41 started dockerd
+2026-12-21 23:18:41 chunk start (launch window 2100s)
+2026-12-21 23:18:49 start os_symphony sa_skills_b_w task 456
+2026-12-21 23:27:01 done  os_symphony sa_skills_b_w task 456: score=1.0 status=completed
+2026-12-21 23:27:01 start os_symphony sa_skills_b_w task 457
+2026-12-21 23:38:24 done  os_symphony sa_skills_b_w task 457: score=1.0 status=completed
+2026-12-21 23:38:24 start os_symphony sa_skills_b_w task 458
+2026-12-21 23:39:28 done  os_symphony sa_skills_b_w task 458: score=1.0 status=completed
+2026-12-21 23:39:28 start os_symphony sa_skills_b_w task 459
+2026-12-21 23:40:33 done  os_symphony sa_skills_b_w task 459: score=1.0 status=completed
+2026-12-21 23:40:33 start os_symphony sa_skills_b_w task 460
+2026-12-21 23:41:45 done  os_symphony sa_skills_b_w task 460: score=1.0 status=completed
+2026-12-21 23:41:45 start os_symphony sa_skills_b_w task 461
+2026-12-21 23:43:11 done  os_symphony sa_skills_b_w task 461: score=1.0 status=completed
+2026-12-21 23:43:11 start os_symphony sa_skills_b_w task 462
+2026-12-21 23:44:29 done  os_symphony sa_skills_b_w task 462: score=1.0 status=completed
+2026-12-21 23:44:29 start os_symphony sa_skills_b_w task 463
+2026-12-21 23:45:36 done  os_symphony sa_skills_b_w task 463: score=1.0 status=completed
+2026-12-21 23:45:36 start os_symphony sa_skills_b_w task 464
+2026-12-21 23:57:09 done  os_symphony sa_skills_b_w task 464: score=1.0 status=completed
+2026-12-21 23:57:09 chunk end (window over, writers left)
+2026-12-22 00:18:51 started dockerd
+2026-12-22 00:18:51 chunk start (launch window 2100s)
+2026-12-22 00:18:58 start os_symphony sa_skills_b_w task 470
+2026-12-22 00:22:11 done  os_symphony sa_skills_b_w task 470: score=1.0 status=completed
+2026-12-22 00:22:11 start os_symphony sa_skills_b_w task 471
+2026-12-22 00:23:22 done  os_symphony sa_skills_b_w task 471: score=1.0 status=completed
+2026-12-22 00:23:22 start os_symphony sa_skills_b_w task 472
+2026-12-22 00:27:46 done  os_symphony sa_skills_b_w task 472: score=1.0 status=completed
+2026-12-22 00:27:46 start os_symphony sa_skills_b_w task 473
+2026-12-22 00:35:45 done  os_symphony sa_skills_b_w task 473: score=1.0 status=completed
+2026-12-22 00:35:45 start os_symphony sa_skills_b_w task 474
+2026-12-22 00:42:19 done  os_symphony sa_skills_b_w task 474: score=1.0 status=completed
+2026-12-22 00:42:19 start os_symphony sa_skills_b_w task 486
+2026-12-22 00:44:47 done  os_symphony sa_skills_b_w task 486: score=1.0 status=completed
+2026-12-22 00:44:47 start os_symphony sa_skills_b_w task 487
+2026-12-22 00:47:23 done  os_symphony sa_skills_b_w task 487: score=1.0 status=completed
+2026-12-22 00:47:23 start os_symphony sa_skills_b_w task 488
+2026-12-22 00:50:49 done  os_symphony sa_skills_b_w task 488: score=1.0 status=completed
+2026-12-22 00:50:49 start os_symphony sa_skills_b_w task 489
+2026-12-22 00:53:17 done  os_symphony sa_skills_b_w task 489: score=1.0 status=completed
+2026-12-22 00:53:17 start os_symphony sa_skills_b_w task 490
+2026-12-22 00:55:21 done  os_symphony sa_skills_b_w task 490: score=1.0 status=completed
+2026-12-22 00:55:21 chunk end (window over, writers left)
+2026-12-22 01:18:58 started dockerd
+2026-12-22 01:18:58 chunk start (launch window 2100s)
+2026-12-22 01:19:06 start os_symphony sa_skills_b_w task 492
+2026-12-22 01:19:10 retry os_symphony sa_skills_b_w task 492 (chrome_crash, try 1)
+2026-12-22 01:19:10 start os_symphony sa_skills_b_w task 492
+2026-12-22 01:49:20 done  os_symphony sa_skills_b_w task 492: score=0.0 status=timeout
+2026-12-22 01:49:20 start os_symphony sa_skills_b_w task 493
+2026-12-22 01:56:26 done  os_symphony sa_skills_b_w task 493: score=0.0 status=completed
+2026-12-22 01:56:26 chunk end (window over, writers left)
+2026-12-22 02:18:45 started dockerd
+2026-12-22 02:18:45 chunk start (launch window 2100s)
+2026-12-22 02:18:51 start os_symphony sa_skills_b_w task 494
+2026-12-22 02:18:56 retry os_symphony sa_skills_b_w task 494 (chrome_crash, try 1)
+2026-12-22 02:18:56 start os_symphony sa_skills_b_w task 494
+2026-12-22 02:21:57 done  os_symphony sa_skills_b_w task 494: score=1.0 status=completed
+2026-12-22 02:21:57 start os_symphony sa_skills_b_w task 495
+2026-12-22 02:31:56 done  os_symphony sa_skills_b_w task 495: score=1.0 status=completed
+2026-12-22 02:31:56 start os_symphony sa_skills_b_w task 496
+2026-12-22 02:40:18 done  os_symphony sa_skills_b_w task 496: score=0.0 status=completed
+2026-12-22 02:40:18 start os_symphony sa_skills_b_w task 497
+2026-12-22 02:49:10 done  os_symphony sa_skills_b_w task 497: score=0.0 status=completed
+2026-12-22 02:49:10 start os_symphony sa_skills_b_w task 498
+2026-12-22 02:54:59 done  os_symphony sa_skills_b_w task 498: score=1.0 status=completed
+2026-12-22 02:54:59 chunk end (window over, writers left)
+2026-12-22 03:18:46 started dockerd
+2026-12-22 03:18:46 chunk start (launch window 2100s)
+2026-12-22 03:18:53 start os_symphony sa_skills_b_w task 499
+2026-12-22 03:24:34 done  os_symphony sa_skills_b_w task 499: score=1.0 status=completed
+2026-12-22 03:24:34 start os_symphony sa_skills_b_w task 500
+2026-12-22 03:29:25 done  os_symphony sa_skills_b_w task 500: score=0.0 status=completed
+2026-12-22 03:29:25 start os_symphony sa_skills_b_w task 501
+2026-12-22 03:59:34 done  os_symphony sa_skills_b_w task 501: score=1.0 status=timeout
+2026-12-22 03:59:34 chunk end (window over, writers left)
+2026-12-22 04:18:50 started dockerd
+2026-12-22 04:18:50 chunk start (launch window 2100s)
+2026-12-22 04:18:58 start os_symphony sa_skills_b_w task 502
+2026-12-22 04:49:23 done  os_symphony sa_skills_b_w task 502: score=1.0 status=timeout
+2026-12-22 04:49:23 start os_symphony sa_skills_b_w task 503
+2026-12-22 05:05:21 done  os_symphony sa_skills_b_w task 503: score=1.0 status=completed
+2026-12-22 05:05:21 chunk end (window over, writers left)
+2026-12-22 05:18:53 started dockerd
+2026-12-22 05:18:53 chunk start (launch window 2100s)
+2026-12-22 05:19:04 start os_symphony sa_skills_b_w task 504
+2026-12-22 05:49:20 done  os_symphony sa_skills_b_w task 504: score=1.0 status=timeout
+2026-12-22 05:49:20 start os_symphony sa_skills_b_w task 505
+2026-12-22 06:19:31 done  os_symphony sa_skills_b_w task 505: score=1.0 status=timeout
+2026-12-22 06:19:31 chunk end (window over, writers left)
+2026-12-22 06:20:32 chunk start (launch window 2100s)
+2026-12-22 06:20:33 start os_symphony sa_skills_b_w task 538
+2026-12-22 06:29:35 done  os_symphony sa_skills_b_w task 538: score=1.0 status=completed
+2026-12-22 06:29:35 start os_symphony sa_skills_b_w task 539
+2026-12-22 06:37:31 done  os_symphony sa_skills_b_w task 539: score=1.0 status=completed
+2026-12-22 06:37:31 start os_symphony sa_skills_b_w task 540
+2026-12-22 06:49:33 done  os_symphony sa_skills_b_w task 540: score=1.0 status=completed
+2026-12-22 06:49:33 start os_symphony sa_skills_b_w task 541
+2026-12-22 07:17:17 done  os_symphony sa_skills_b_w task 541: score=1.0 status=completed
+2026-12-22 07:17:17 chunk end (window over, writers left)
+2026-12-22 07:18:42 chunk start (launch window 2100s)
+2026-12-22 07:18:42 start os_symphony sa_skills_b_w task 542
+2026-12-22 07:25:18 done  os_symphony sa_skills_b_w task 542: score=1.0 status=completed
+2026-12-22 07:25:18 start os_symphony sa_skills_b_w task 543
+2026-12-22 07:38:43 done  os_symphony sa_skills_b_w task 543: score=1.0 status=completed
+2026-12-22 07:38:43 start os_symphony sa_skills_b_w task 544
+2026-12-22 08:08:54 done  os_symphony sa_skills_b_w task 544: score=1.0 status=timeout
+2026-12-22 08:08:54 chunk end (window over, writers left)
+2026-12-22 08:18:56 started dockerd
+2026-12-22 08:18:56 chunk start (launch window 2100s)
+2026-12-22 08:19:04 start os_symphony sa_skills_b_w task 545
+2026-12-22 08:32:31 done  os_symphony sa_skills_b_w task 545: score=0.0 status=completed
+2026-12-22 08:32:31 start os_symphony sa_skills_b_w task 546
+2026-12-22 08:53:17 done  os_symphony sa_skills_b_w task 546: score=0.0 status=completed
+2026-12-22 08:53:17 start os_symphony sa_skills_b_w task 547
+2026-12-22 09:23:27 done  os_symphony sa_skills_b_w task 547: score=0.0 status=timeout
+2026-12-22 09:23:27 chunk end (window over, writers left)
+2026-12-22 09:24:26 chunk start (launch window 2100s)
+2026-12-22 09:24:27 start os_symphony sa_skills_b_w task 548
+2026-12-22 09:54:38 done  os_symphony sa_skills_b_w task 548: score=0.0 status=timeout
+2026-12-22 09:54:38 start os_symphony sa_skills_b_w task 549
+2026-12-22 10:24:47 done  os_symphony sa_skills_b_w task 549: score=0.0 status=timeout
+2026-12-22 10:24:47 chunk end (window over, writers left)
+2026-12-22 10:25:56 chunk start (launch window 2100s)
+2026-12-22 10:25:56 start os_symphony sa_skills_b_w task 550
+2026-12-22 10:56:06 done  os_symphony sa_skills_b_w task 550: score=0.0 status=timeout
+2026-12-22 10:56:06 start os_symphony sa_skills_b_w task 551
+2026-12-22 11:08:36 done  os_symphony sa_skills_b_w task 551: score=1.0 status=completed
+2026-12-22 11:08:36 chunk end (window over, writers left)
+2026-12-22 11:18:53 started dockerd
+2026-12-22 11:18:53 chunk start (launch window 2100s)
+2026-12-22 11:19:02 start os_symphony sa_skills_b_w task 676
+2026-12-22 11:28:51 done  os_symphony sa_skills_b_w task 676: score=1.0 status=completed
+2026-12-22 11:28:51 start os_symphony sa_skills_b_w task 677
+2026-12-22 11:31:02 done  os_symphony sa_skills_b_w task 677: score=1.0 status=completed
+2026-12-22 11:31:02 start os_symphony sa_skills_b_w task 678
+2026-12-22 11:32:58 done  os_symphony sa_skills_b_w task 678: score=1.0 status=completed
+2026-12-22 11:32:58 start os_symphony sa_skills_b_w task 679
+2026-12-22 11:34:59 done  os_symphony sa_skills_b_w task 679: score=0.0 status=completed
+2026-12-22 11:34:59 start os_symphony sa_skills_b_w task 680
+2026-12-22 11:39:52 done  os_symphony sa_skills_b_w task 680: score=1.0 status=completed
+2026-12-22 11:39:52 start os_symphony sa_skills_b_w task 694
+2026-12-22 11:53:28 done  os_symphony sa_skills_b_w task 694: score=1.0 status=completed
+2026-12-22 11:53:28 start os_symphony sa_skills_b_w task 695
+2026-12-22 12:01:54 done  os_symphony sa_skills_b_w task 695: score=1.0 status=completed
+2026-12-22 12:01:54 chunk end (window over, writers left)
+2026-12-22 12:18:46 started dockerd
+2026-12-22 12:18:46 chunk start (launch window 2100s)
+2026-12-22 12:18:54 start os_symphony sa_skills_b_w task 696
+2026-12-22 12:19:04 retry os_symphony sa_skills_b_w task 696 (chrome_crash, try 1)
+2026-12-22 12:19:04 start os_symphony sa_skills_b_w task 696
+2026-12-22 12:19:08 retry os_symphony sa_skills_b_w task 696 (chrome_crash, try 2)
+2026-12-22 12:19:08 start os_symphony sa_skills_b_w task 696
+2026-12-22 12:19:11 GAVE UP os_symphony sa_skills_b_w task 696 (chrome_crash)
+2026-12-22 12:19:11 start os_symphony sa_skills_b_w task 697
+2026-12-22 12:19:15 retry os_symphony sa_skills_b_w task 697 (chrome_crash, try 1)
+2026-12-22 12:19:15 start os_symphony sa_skills_b_w task 697
+2026-12-22 12:26:44 done  os_symphony sa_skills_b_w task 697: score=1.0 status=completed
+2026-12-22 12:26:44 start os_symphony sa_skills_b_w task 698
+2026-12-22 12:32:19 done  os_symphony sa_skills_b_w task 698: score=1.0 status=completed
+2026-12-22 12:32:19 start os_symphony sa_skills_b_w task 699
+2026-12-22 12:36:51 done  os_symphony sa_skills_b_w task 699: score=1.0 status=completed
+2026-12-22 12:36:51 start os_symphony sa_skills_b_w task 700
+2026-12-22 12:45:42 done  os_symphony sa_skills_b_w task 700: score=1.0 status=completed
+2026-12-22 12:45:42 start os_symphony sa_skills_b_w task 701
+2026-12-22 12:52:14 done  os_symphony sa_skills_b_w task 701: score=1.0 status=completed
+2026-12-22 12:52:14 start os_symphony sa_skills_b_w task 702
+2026-12-22 13:00:37 done  os_symphony sa_skills_b_w task 702: score=1.0 status=completed
+2026-12-22 13:00:37 chunk end (window over, writers left)
+2026-12-22 13:18:51 started dockerd
+2026-12-22 13:18:51 chunk start (launch window 2100s)
+2026-12-22 13:19:02 start os_symphony sa_skills_b_w task 703
+2026-12-22 13:29:06 done  os_symphony sa_skills_b_w task 703: score=0.0 status=completed
+2026-12-22 13:29:06 start os_symphony sa_skills_b_w task 704
+2026-12-22 13:35:53 done  os_symphony sa_skills_b_w task 704: score=1.0 status=completed
+2026-12-22 13:35:53 start os_symphony sa_skills_b_w task 705
+2026-12-22 13:38:22 done  os_symphony sa_skills_b_w task 705: score=1.0 status=completed
+2026-12-22 13:38:22 start os_symphony sa_skills_b_w task 706
+2026-12-22 13:40:27 done  os_symphony sa_skills_b_w task 706: score=1.0 status=completed
+2026-12-22 13:40:27 start os_symphony sa_skills_b_w task 707
+2026-12-22 13:42:40 done  os_symphony sa_skills_b_w task 707: score=0.0 status=completed
+2026-12-22 13:42:40 start os_symphony sa_skills_b_w task 708
+2026-12-22 13:45:42 done  os_symphony sa_skills_b_w task 708: score=0.0 status=completed
+2026-12-22 13:45:42 start os_symphony sa_skills_b_w task 709
+2026-12-22 13:48:17 done  os_symphony sa_skills_b_w task 709: score=0.0 status=completed
+2026-12-22 13:48:17 start os_symphony sa_skills_b_w task 710
+2026-12-22 13:51:34 done  os_symphony sa_skills_b_w task 710: score=1.0 status=completed
+2026-12-22 13:51:34 start os_symphony sa_skills_b_w task 711
+2026-12-22 13:55:33 done  os_symphony sa_skills_b_w task 711: score=1.0 status=completed
+2026-12-22 13:55:33 chunk end (window over, writers left)
+2026-12-22 14:18:51 started dockerd
+2026-12-22 14:18:51 chunk start (launch window 2100s)
+2026-12-22 14:18:58 start os_symphony sa_skills_b_w task 712
+2026-12-22 14:21:03 done  os_symphony sa_skills_b_w task 712: score=1.0 status=completed
+2026-12-22 14:21:03 start os_symphony sa_skills_b_w task 713
+2026-12-22 14:24:03 done  os_symphony sa_skills_b_w task 713: score=1.0 status=completed
+2026-12-22 14:24:03 start os_symphony sa_skills_b_w task 768
+2026-12-22 14:30:33 done  os_symphony sa_skills_b_w task 768: score=1.0 status=completed
+2026-12-22 14:30:33 start os_symphony sa_skills_b_w task 769
+2026-12-22 14:55:37 done  os_symphony sa_skills_b_w task 769: score=1.0 status=completed
+2026-12-22 14:55:37 chunk end (window over, writers left)
+2026-12-22 15:18:43 started dockerd
+2026-12-22 15:18:43 chunk start (launch window 2100s)
+2026-12-22 15:18:51 start os_symphony sa_skills_b_w task 770
+2026-12-22 15:24:57 done  os_symphony sa_skills_b_w task 770: score=1.0 status=completed
+2026-12-22 15:24:57 start os_symphony sa_skills_b_w task 771
+2026-12-22 15:36:43 done  os_symphony sa_skills_b_w task 771: score=1.0 status=completed
+2026-12-22 15:36:43 start os_symphony sa_skills_b_w task 772
+2026-12-22 16:06:52 done  os_symphony sa_skills_b_w task 772: score=1.0 status=timeout
+2026-12-22 16:06:52 chunk end (window over, writers left)
+2026-12-22 16:18:57 started dockerd
+2026-12-22 16:18:57 chunk start (launch window 2100s)
+2026-12-22 16:19:03 start os_symphony sa_skills_b_w task 773
+2026-12-22 16:23:14 done  os_symphony sa_skills_b_w task 773: score=0.0 status=completed
+2026-12-22 16:23:14 start os_symphony sa_skills_b_w task 774
+2026-12-22 16:29:48 done  os_symphony sa_skills_b_w task 774: score=0.0 status=completed
+2026-12-22 16:29:48 start os_symphony sa_skills_b_w task 775
+2026-12-22 16:31:55 done  os_symphony sa_skills_b_w task 775: score=1.0 status=completed
+2026-12-22 16:31:55 start os_symphony sa_skills_b_w task 776
+2026-12-22 16:34:46 done  os_symphony sa_skills_b_w task 776: score=1.0 status=completed
+2026-12-22 16:34:46 start os_symphony sa_skills_b_w task 777
+2026-12-22 16:46:41 done  os_symphony sa_skills_b_w task 777: score=1.0 status=completed
+2026-12-22 16:46:41 start os_symphony sa_skills_b_w task 778
+2026-12-22 16:54:27 done  os_symphony sa_skills_b_w task 778: score=1.0 status=completed
+2026-12-22 16:54:27 chunk end (window over, writers left)
+2026-12-22 17:16:28 started dockerd
+2026-12-22 17:16:28 chunk start (launch window 2100s)
+2026-12-22 17:16:36 start os_symphony sa_skills_b_w task 779
+2026-12-22 17:27:12 done  os_symphony sa_skills_b_w task 779: score=1.0 status=completed
+2026-12-22 17:27:12 start os_symphony sa_skills_b_w task 780
+2026-12-22 17:35:46 done  os_symphony sa_skills_b_w task 780: score=0.0 status=completed
+2026-12-22 17:35:46 start os_symphony sa_skills_b_w task 781
+2026-12-22 17:38:30 done  os_symphony sa_skills_b_w task 781: score=1.0 status=completed
+2026-12-22 17:38:30 start os_symphony sa_skills_b_w task 782
+2026-12-22 17:58:19 done  os_symphony sa_skills_b_w task 782: score=0.0 status=completed
+2026-12-22 17:58:19 === os_symphony skills pass b: done
+2026-12-22 17:58:19 chunk end (window over)
+2026-12-22 17:59:23 chunk start (launch window 2100s)
+2026-12-22 17:59:23 === vlaa_gui skills pass a: start
+2026-12-22 17:59:23 resetting shopping_admin
+2026-12-22 17:59:49 reset ok
+2026-12-22 17:59:49 start vlaa_gui sa_skills_a_r task 0
+2026-12-22 17:59:54 start vlaa_gui sa_skills_a_r task 1
+2026-12-22 17:59:59 start vlaa_gui sa_skills_a_r task 2
+2026-12-22 18:01:59 done  vlaa_gui sa_skills_a_r task 0: score=1.0 status=completed
+2026-12-22 18:02:04 start vlaa_gui sa_skills_a_r task 3
+2026-12-22 18:03:14 done  vlaa_gui sa_skills_a_r task 1: score=1.0 status=completed
+2026-12-22 18:03:19 start vlaa_gui sa_skills_a_r task 4
+2026-12-22 18:03:49 done  vlaa_gui sa_skills_a_r task 3: score=1.0 status=completed
+2026-12-22 18:03:54 start vlaa_gui sa_skills_a_r task 5
+2026-12-22 18:05:09 done  vlaa_gui sa_skills_a_r task 4: score=1.0 status=completed
+2026-12-22 18:05:14 start vlaa_gui sa_skills_a_r task 6
+2026-12-22 18:05:49 done  vlaa_gui sa_skills_a_r task 2: score=1.0 status=completed
+2026-12-22 18:05:54 start vlaa_gui sa_skills_a_r task 11
+2026-12-22 18:06:09 done  vlaa_gui sa_skills_a_r task 5: score=1.0 status=completed
+2026-12-22 18:06:14 start vlaa_gui sa_skills_a_r task 12
+2026-12-22 18:06:44 done  vlaa_gui sa_skills_a_r task 6: score=0.0 status=completed
+2026-12-22 18:06:49 start vlaa_gui sa_skills_a_r task 13
+2026-12-22 18:07:34 done  vlaa_gui sa_skills_a_r task 11: score=1.0 status=completed
+2026-12-22 18:07:39 start vlaa_gui sa_skills_a_r task 14
+2026-12-22 18:08:39 done  vlaa_gui sa_skills_a_r task 12: score=1.0 status=completed
+2026-12-22 18:08:44 start vlaa_gui sa_skills_a_r task 15
+2026-12-22 18:09:49 done  vlaa_gui sa_skills_a_r task 13: score=1.0 status=completed
+2026-12-22 18:09:54 start vlaa_gui sa_skills_a_r task 41
+2026-12-22 18:10:29 done  vlaa_gui sa_skills_a_r task 41: score=1.0 status=completed
+2026-12-22 18:10:34 start vlaa_gui sa_skills_a_r task 42
+2026-12-22 18:11:09 done  vlaa_gui sa_skills_a_r task 14: score=1.0 status=completed
+2026-12-22 18:11:09 done  vlaa_gui sa_skills_a_r task 15: score=1.0 status=completed
+2026-12-22 18:11:14 start vlaa_gui sa_skills_a_r task 43
+2026-12-22 18:11:19 start vlaa_gui sa_skills_a_r task 62
+2026-12-22 18:11:59 done  vlaa_gui sa_skills_a_r task 43: score=0.0 status=completed
+2026-12-22 18:12:04 start vlaa_gui sa_skills_a_r task 63
+2026-12-22 18:12:54 done  vlaa_gui sa_skills_a_r task 42: score=1.0 status=completed
+2026-12-22 18:12:59 start vlaa_gui sa_skills_a_r task 64
+2026-12-22 18:29:14 done  vlaa_gui sa_skills_a_r task 62: score=0.0 status=failed (exit 1)
+2026-12-22 18:29:19 start vlaa_gui sa_skills_a_r task 65
+2026-12-22 18:32:19 done  vlaa_gui sa_skills_a_r task 64: score=0.0 status=failed (exit 1)
+2026-12-22 18:32:24 start vlaa_gui sa_skills_a_r task 77
+2026-12-22 18:33:39 done  vlaa_gui sa_skills_a_r task 77: score=1.0 status=completed
+2026-12-22 18:33:44 start vlaa_gui sa_skills_a_r task 78
+2026-12-22 18:35:24 done  vlaa_gui sa_skills_a_r task 78: score=1.0 status=completed
+2026-12-22 18:42:09 done  vlaa_gui sa_skills_a_r task 63: score=0.0 status=timeout
+2026-12-22 18:58:44 done  vlaa_gui sa_skills_a_r task 65: score=0.0 status=failed (exit 1)
+2026-12-22 18:58:44 chunk end (window over, readers left)
+2026-12-22 18:59:59 chunk start (launch window 2100s)
+2026-12-22 19:00:00 start vlaa_gui sa_skills_a_r task 79
+2026-12-22 19:00:05 start vlaa_gui sa_skills_a_r task 94
+2026-12-22 19:00:10 start vlaa_gui sa_skills_a_r task 95
+2026-12-22 19:01:15 done  vlaa_gui sa_skills_a_r task 95: score=1.0 status=completed
+2026-12-22 19:01:20 start vlaa_gui sa_skills_a_r task 107
+2026-12-22 19:01:35 done  vlaa_gui sa_skills_a_r task 94: score=1.0 status=completed
+2026-12-22 19:01:40 start vlaa_gui sa_skills_a_r task 108
+2026-12-22 19:01:45 done  vlaa_gui sa_skills_a_r task 79: score=1.0 status=completed
+2026-12-22 19:01:50 start vlaa_gui sa_skills_a_r task 109
+2026-12-22 19:05:30 done  vlaa_gui sa_skills_a_r task 108: score=0.0 status=completed
+2026-12-22 19:05:35 start vlaa_gui sa_skills_a_r task 110
+2026-12-22 19:05:50 done  vlaa_gui sa_skills_a_r task 107: score=0.0 status=failed (exit 1)
+2026-12-22 19:05:55 start vlaa_gui sa_skills_a_r task 111
+2026-12-22 19:06:00 retry vlaa_gui sa_skills_a_r task 111 (chrome_crash, try 1)
+2026-12-22 19:06:05 start vlaa_gui sa_skills_a_r task 111
+2026-12-22 19:07:05 done  vlaa_gui sa_skills_a_r task 109: score=0.0 status=completed
+2026-12-22 19:07:10 start vlaa_gui sa_skills_a_r task 112
+2026-12-22 19:09:40 done  vlaa_gui sa_skills_a_r task 110: score=0.0 status=completed
+2026-12-22 19:09:45 start vlaa_gui sa_skills_a_r task 113
+2026-12-22 19:10:10 done  vlaa_gui sa_skills_a_r task 112: score=0.0 status=completed
+2026-12-22 19:10:15 start vlaa_gui sa_skills_a_r task 114
+2026-12-22 19:10:20 done  vlaa_gui sa_skills_a_r task 111: score=0.0 status=completed
+2026-12-22 19:10:25 start vlaa_gui sa_skills_a_r task 115
+2026-12-22 19:12:25 done  vlaa_gui sa_skills_a_r task 113: score=1.0 status=completed
+2026-12-22 19:12:30 start vlaa_gui sa_skills_a_r task 116
+2026-12-22 19:15:30 done  vlaa_gui sa_skills_a_r task 114: score=1.0 status=completed
+2026-12-22 19:15:35 start vlaa_gui sa_skills_a_r task 119
+2026-12-22 19:17:15 done  vlaa_gui sa_skills_a_r task 115: score=0.0 status=completed
+2026-12-22 19:17:20 start vlaa_gui sa_skills_a_r task 120
+2026-12-22 19:18:15 done  vlaa_gui sa_skills_a_r task 119: score=1.0 status=completed
+2026-12-22 19:18:20 start vlaa_gui sa_skills_a_r task 121
+2026-12-22 19:19:45 done  vlaa_gui sa_skills_a_r task 120: score=1.0 status=completed
+2026-12-22 19:19:50 start vlaa_gui sa_skills_a_r task 122
+2026-12-22 19:21:50 done  vlaa_gui sa_skills_a_r task 122: score=1.0 status=completed
+2026-12-22 19:21:55 start vlaa_gui sa_skills_a_r task 123
+2026-12-22 19:22:55 done  vlaa_gui sa_skills_a_r task 121: score=1.0 status=completed
+2026-12-22 19:23:00 start vlaa_gui sa_skills_a_r task 127
+2026-12-22 19:24:15 done  vlaa_gui sa_skills_a_r task 127: score=1.0 status=completed
+2026-12-22 19:24:20 start vlaa_gui sa_skills_a_r task 128
+2026-12-22 19:24:25 done  vlaa_gui sa_skills_a_r task 123: score=1.0 status=completed
+2026-12-22 19:24:30 start vlaa_gui sa_skills_a_r task 129
+2026-12-22 19:26:55 done  vlaa_gui sa_skills_a_r task 128: score=1.0 status=completed
+2026-12-22 19:27:00 start vlaa_gui sa_skills_a_r task 130
+2026-12-22 19:29:10 done  vlaa_gui sa_skills_a_r task 129: score=1.0 status=completed
+2026-12-22 19:29:15 start vlaa_gui sa_skills_a_r task 131
+2026-12-22 19:42:40 done  vlaa_gui sa_skills_a_r task 116: score=0.0 status=timeout
+2026-12-22 19:44:50 done  vlaa_gui sa_skills_a_r task 130: score=1.0 status=completed
+2026-12-22 19:57:50 done  vlaa_gui sa_skills_a_r task 131: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-22 19:57:50 chunk end (window over, readers left)
+2026-12-22 19:58:37 chunk start (launch window 2100s)
+2026-12-22 19:58:38 start vlaa_gui sa_skills_a_r task 157
+2026-12-22 19:58:43 start vlaa_gui sa_skills_a_r task 183
+2026-12-22 19:58:48 start vlaa_gui sa_skills_a_r task 184
+2026-12-22 19:59:38 done  vlaa_gui sa_skills_a_r task 157: score=1.0 status=completed
+2026-12-22 19:59:43 start vlaa_gui sa_skills_a_r task 185
+2026-12-22 20:09:03 done  vlaa_gui sa_skills_a_r task 184: score=0.0 status=failed (exit 1)
+2026-12-22 20:09:08 start vlaa_gui sa_skills_a_r task 186
+2026-12-22 20:11:33 done  vlaa_gui sa_skills_a_r task 186: score=0.0 status=completed
+2026-12-22 20:11:38 start vlaa_gui sa_skills_a_r task 187
+2026-12-22 20:13:18 done  vlaa_gui sa_skills_a_r task 187: score=1.0 status=completed
+2026-12-22 20:13:23 start vlaa_gui sa_skills_a_r task 193
+2026-12-22 20:16:08 done  vlaa_gui sa_skills_a_r task 193: score=1.0 status=completed
+2026-12-22 20:16:13 start vlaa_gui sa_skills_a_r task 194
+2026-12-22 20:22:43 done  vlaa_gui sa_skills_a_r task 194: score=1.0 status=completed
+2026-12-22 20:22:48 start vlaa_gui sa_skills_a_r task 195
+2026-12-22 20:23:03 done  vlaa_gui sa_skills_a_r task 183: score=1.0 status=failed (exit 1)
+2026-12-22 20:23:08 start vlaa_gui sa_skills_a_r task 196
+2026-12-22 20:29:13 done  vlaa_gui sa_skills_a_r task 195: score=1.0 status=completed
+2026-12-22 20:29:18 start vlaa_gui sa_skills_a_r task 197
+2026-12-22 20:29:53 done  vlaa_gui sa_skills_a_r task 185: score=0.0 status=timeout
+2026-12-22 20:29:58 start vlaa_gui sa_skills_a_r task 198
+2026-12-22 20:31:28 done  vlaa_gui sa_skills_a_r task 198: score=1.0 status=completed
+2026-12-22 20:31:33 start vlaa_gui sa_skills_a_r task 199
+2026-12-22 20:32:38 done  vlaa_gui sa_skills_a_r task 199: score=1.0 status=completed
+2026-12-22 20:32:43 start vlaa_gui sa_skills_a_r task 200
+2026-12-22 20:35:08 done  vlaa_gui sa_skills_a_r task 200: score=1.0 status=completed
+2026-12-22 20:38:38 done  vlaa_gui sa_skills_a_r task 197: score=0.0 status=failed (exit 1)
+2026-12-22 20:52:43 done  vlaa_gui sa_skills_a_r task 196: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-22 20:52:43 chunk end (window over, readers left)
+2026-12-22 20:54:12 chunk start (launch window 2100s)
+2026-12-22 20:54:12 start vlaa_gui sa_skills_a_r task 201
+2026-12-22 20:54:17 start vlaa_gui sa_skills_a_r task 202
+2026-12-22 20:54:22 start vlaa_gui sa_skills_a_r task 203
+2026-12-22 20:55:47 done  vlaa_gui sa_skills_a_r task 202: score=1.0 status=completed
+2026-12-22 20:55:47 done  vlaa_gui sa_skills_a_r task 203: score=1.0 status=completed
+2026-12-22 20:55:52 start vlaa_gui sa_skills_a_r task 204
+2026-12-22 20:55:57 start vlaa_gui sa_skills_a_r task 208
+2026-12-22 20:57:47 done  vlaa_gui sa_skills_a_r task 204: score=0.0 status=failed (exit 1)
+2026-12-22 20:57:52 start vlaa_gui sa_skills_a_r task 209
+2026-12-22 20:58:07 done  vlaa_gui sa_skills_a_r task 208: score=1.0 status=completed
+2026-12-22 20:58:12 start vlaa_gui sa_skills_a_r task 210
+2026-12-22 20:59:27 done  vlaa_gui sa_skills_a_r task 209: score=1.0 status=completed
+2026-12-22 20:59:27 done  vlaa_gui sa_skills_a_r task 210: score=1.0 status=completed
+2026-12-22 20:59:32 start vlaa_gui sa_skills_a_r task 211
+2026-12-22 20:59:37 start vlaa_gui sa_skills_a_r task 212
+2026-12-22 21:01:27 done  vlaa_gui sa_skills_a_r task 211: score=1.0 status=completed
+2026-12-22 21:01:32 start vlaa_gui sa_skills_a_r task 213
+2026-12-22 21:04:37 done  vlaa_gui sa_skills_a_r task 213: score=1.0 status=completed
+2026-12-22 21:04:42 start vlaa_gui sa_skills_a_r task 214
+2026-12-22 21:06:27 done  vlaa_gui sa_skills_a_r task 214: score=0.0 status=completed
+2026-12-22 21:06:32 start vlaa_gui sa_skills_a_r task 215
+2026-12-22 21:06:47 done  vlaa_gui sa_skills_a_r task 201: score=1.0 status=completed
+2026-12-22 21:06:52 start vlaa_gui sa_skills_a_r task 216
+2026-12-22 21:08:27 done  vlaa_gui sa_skills_a_r task 212: score=1.0 status=completed
+2026-12-22 21:08:32 start vlaa_gui sa_skills_a_r task 217
+2026-12-22 21:08:52 done  vlaa_gui sa_skills_a_r task 216: score=1.0 status=completed
+2026-12-22 21:08:57 start vlaa_gui sa_skills_a_r task 243
+2026-12-22 21:09:22 done  vlaa_gui sa_skills_a_r task 215: score=1.0 status=completed
+2026-12-22 21:09:27 start vlaa_gui sa_skills_a_r task 244
+2026-12-22 21:12:32 done  vlaa_gui sa_skills_a_r task 243: score=1.0 status=completed
+2026-12-22 21:12:37 start vlaa_gui sa_skills_a_r task 245
+2026-12-22 21:14:02 done  vlaa_gui sa_skills_a_r task 244: score=1.0 status=completed
+2026-12-22 21:14:07 start vlaa_gui sa_skills_a_r task 246
+2026-12-22 21:15:22 done  vlaa_gui sa_skills_a_r task 245: score=1.0 status=completed
+2026-12-22 21:15:27 start vlaa_gui sa_skills_a_r task 247
+2026-12-22 21:18:17 done  vlaa_gui sa_skills_a_r task 246: score=0.0 status=completed
+2026-12-22 21:18:22 start vlaa_gui sa_skills_a_r task 288
+2026-12-22 21:28:12 done  vlaa_gui sa_skills_a_r task 217: score=1.0 status=completed
+2026-12-22 21:28:17 start vlaa_gui sa_skills_a_r task 289
+2026-12-22 21:33:37 done  vlaa_gui sa_skills_a_r task 247: score=1.0 status=failed (exit 1)
+2026-12-22 21:48:27 done  vlaa_gui sa_skills_a_r task 288: score=0.0 status=timeout
+2026-12-22 21:58:32 done  vlaa_gui sa_skills_a_r task 289: score=0.0 status=timeout
+2026-12-22 21:58:32 chunk end (window over, readers left)
+2026-12-22 21:59:25 chunk start (launch window 2100s)
+2026-12-22 21:59:25 start vlaa_gui sa_skills_a_r task 290
+2026-12-22 21:59:30 start vlaa_gui sa_skills_a_r task 291
+2026-12-22 21:59:35 start vlaa_gui sa_skills_a_r task 292
+2026-12-22 22:29:35 done  vlaa_gui sa_skills_a_r task 290: score=0.0 status=timeout
+2026-12-22 22:29:35 done  vlaa_gui sa_skills_a_r task 291: score=0.0 status=timeout
+2026-12-22 22:29:40 start vlaa_gui sa_skills_a_r task 344
+2026-12-22 22:29:45 start vlaa_gui sa_skills_a_r task 345
+2026-12-22 22:29:50 done  vlaa_gui sa_skills_a_r task 292: score=0.0 status=timeout
+2026-12-22 22:29:55 start vlaa_gui sa_skills_a_r task 346
+2026-12-22 22:30:20 done  vlaa_gui sa_skills_a_r task 344: score=1.0 status=completed
+2026-12-22 22:30:25 start vlaa_gui sa_skills_a_r task 347
+2026-12-22 22:31:20 done  vlaa_gui sa_skills_a_r task 347: score=1.0 status=completed
+2026-12-22 22:31:25 start vlaa_gui sa_skills_a_r task 348
+2026-12-22 22:31:30 done  vlaa_gui sa_skills_a_r task 346: score=1.0 status=completed
+2026-12-22 22:31:35 start vlaa_gui sa_skills_a_r task 374
+2026-12-22 22:33:10 done  vlaa_gui sa_skills_a_r task 374: score=1.0 status=completed
+2026-12-22 22:33:15 start vlaa_gui sa_skills_a_r task 375
+2026-12-22 22:33:50 done  vlaa_gui sa_skills_a_r task 375: score=1.0 status=completed
+2026-12-22 22:33:55 start vlaa_gui sa_skills_a_r task 491
+2026-12-22 22:35:05 done  vlaa_gui sa_skills_a_r task 348: score=0.0 status=failed (exit 1)
+2026-12-22 22:41:40 done  vlaa_gui sa_skills_a_r task 345: score=1.0 status=completed
+2026-12-22 22:52:25 done  vlaa_gui sa_skills_a_r task 491: score=1.0 status=completed
+2026-12-22 22:52:25 chunk end (window over, readers left)
+2026-12-22 22:53:18 chunk start (launch window 2100s)
+2026-12-22 22:53:18 start vlaa_gui sa_skills_a_r task 790
+2026-12-22 23:01:13 done  vlaa_gui sa_skills_a_r task 790: score=0.0 status=completed
+2026-12-22 23:01:13 start vlaa_gui sa_skills_a_w task 423
+2026-12-22 23:31:22 done  vlaa_gui sa_skills_a_w task 423: score=0.0 status=timeout
+2026-12-22 23:31:22 chunk end (window over, writers left)
+2026-12-22 23:32:04 chunk start (launch window 2100s)
+2026-12-22 23:32:04 start vlaa_gui sa_skills_a_w task 453
+2026-12-22 23:58:37 done  vlaa_gui sa_skills_a_w task 453: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-22 23:58:37 start vlaa_gui sa_skills_a_w task 454
+2026-12-23 00:04:00 done  vlaa_gui sa_skills_a_w task 454: score=1.0 status=completed
+2026-12-23 00:04:00 start vlaa_gui sa_skills_a_w task 455
+2026-12-23 00:13:44 done  vlaa_gui sa_skills_a_w task 455: score=1.0 status=completed
+2026-12-23 00:13:44 chunk end (window over, writers left)
+2026-12-23 00:18:41 chunk start (launch window 2100s)
+2026-12-23 00:18:41 start vlaa_gui sa_skills_a_w task 456
+2026-12-23 00:31:52 done  vlaa_gui sa_skills_a_w task 456: score=1.0 status=completed
+2026-12-23 00:31:52 start vlaa_gui sa_skills_a_w task 457
+2026-12-23 00:42:29 done  vlaa_gui sa_skills_a_w task 457: score=1.0 status=completed
+2026-12-23 00:42:29 start vlaa_gui sa_skills_a_w task 458
+2026-12-23 00:43:48 done  vlaa_gui sa_skills_a_w task 458: score=1.0 status=completed
+2026-12-23 00:43:48 start vlaa_gui sa_skills_a_w task 459
+2026-12-23 00:45:06 done  vlaa_gui sa_skills_a_w task 459: score=1.0 status=completed
+2026-12-23 00:45:06 start vlaa_gui sa_skills_a_w task 460
+2026-12-23 00:46:12 done  vlaa_gui sa_skills_a_w task 460: score=1.0 status=completed
+2026-12-23 00:46:12 start vlaa_gui sa_skills_a_w task 461
+2026-12-23 00:47:29 done  vlaa_gui sa_skills_a_w task 461: score=1.0 status=completed
+2026-12-23 00:47:29 start vlaa_gui sa_skills_a_w task 462
+2026-12-23 00:48:37 done  vlaa_gui sa_skills_a_w task 462: score=1.0 status=completed
+2026-12-23 00:48:37 start vlaa_gui sa_skills_a_w task 463
+2026-12-23 00:49:47 done  vlaa_gui sa_skills_a_w task 463: score=1.0 status=completed
+2026-12-23 00:49:47 start vlaa_gui sa_skills_a_w task 464
+2026-12-23 01:12:47 done  vlaa_gui sa_skills_a_w task 464: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-23 01:12:47 chunk end (window over, writers left)
+2026-12-23 01:18:32 chunk start (launch window 2100s)
+2026-12-23 01:18:33 start vlaa_gui sa_skills_a_w task 470
+2026-12-23 01:19:50 done  vlaa_gui sa_skills_a_w task 470: score=1.0 status=completed
+2026-12-23 01:19:50 start vlaa_gui sa_skills_a_w task 471
+2026-12-23 01:20:46 done  vlaa_gui sa_skills_a_w task 471: score=1.0 status=completed
+2026-12-23 01:20:46 start vlaa_gui sa_skills_a_w task 472
+2026-12-23 01:21:49 done  vlaa_gui sa_skills_a_w task 472: score=1.0 status=completed
+2026-12-23 01:21:49 start vlaa_gui sa_skills_a_w task 473
+2026-12-23 01:24:47 done  vlaa_gui sa_skills_a_w task 473: score=1.0 status=completed
+2026-12-23 01:24:47 start vlaa_gui sa_skills_a_w task 474
+2026-12-23 01:25:43 done  vlaa_gui sa_skills_a_w task 474: score=1.0 status=completed
+2026-12-23 01:25:43 start vlaa_gui sa_skills_a_w task 486
+2026-12-23 01:28:27 done  vlaa_gui sa_skills_a_w task 486: score=1.0 status=completed
+2026-12-23 01:28:27 start vlaa_gui sa_skills_a_w task 487
+2026-12-23 01:30:02 done  vlaa_gui sa_skills_a_w task 487: score=1.0 status=completed
+2026-12-23 01:30:02 start vlaa_gui sa_skills_a_w task 488
+2026-12-23 01:31:50 done  vlaa_gui sa_skills_a_w task 488: score=1.0 status=completed
+2026-12-23 01:31:50 start vlaa_gui sa_skills_a_w task 489
+2026-12-23 01:34:02 done  vlaa_gui sa_skills_a_w task 489: score=1.0 status=completed
+2026-12-23 01:34:02 start vlaa_gui sa_skills_a_w task 490
+2026-12-23 01:36:21 done  vlaa_gui sa_skills_a_w task 490: score=1.0 status=completed
+2026-12-23 01:36:21 start vlaa_gui sa_skills_a_w task 492
+2026-12-23 02:05:56 done  vlaa_gui sa_skills_a_w task 492: score=0.0 status=failed (exit 1)
+2026-12-23 02:05:56 chunk end (window over, writers left)
+2026-12-23 02:07:18 manual: user-approved (via main machine session) one-line vlaa_gui fix applied locally: agent.py restart_after_failed_verification uses getattr(self, "completed_tasks", []); backup in /root/sa_driver/agent.py.bak_*. Applies from the next chunk on (vlaa_gui skills pass a, from writer 493). Pass a readers 62,107,183,197,204,348 crashed with this bug; NOT set aside yet (pass a writers already started) - awaiting user decision
+2026-12-23 02:14:02 manual: user-approved (via main machine session) run claims: driver now publishes a 'running' row (machine cloud-2, started_at) to results.jsonl on other-agents-runs-2 at each run start and replaces it at run end (background publish.py, serialized by a lock); claims left by a crash are cleared at the next chunk start; finished rows now carry machine=cloud-2. Backups: state/driver.py.bak_claims, state/publish.py.bak_claims
+2026-12-23 02:18:42 chunk start (launch window 2100s)
+2026-12-23 02:18:43 start vlaa_gui sa_skills_a_w task 493
+2026-12-23 02:35:56 done  vlaa_gui sa_skills_a_w task 493: score=0.0 status=completed
+2026-12-23 02:35:56 start vlaa_gui sa_skills_a_w task 494
+2026-12-23 02:44:21 done  vlaa_gui sa_skills_a_w task 494: score=1.0 status=completed
+2026-12-23 02:44:21 start vlaa_gui sa_skills_a_w task 495
+2026-12-23 02:49:16 done  vlaa_gui sa_skills_a_w task 495: score=1.0 status=completed
+2026-12-23 02:49:16 start vlaa_gui sa_skills_a_w task 496
+2026-12-23 03:10:29 container restart at about 03:08 cut off writer vlaa_gui sa_skills_a_w task 496 (10 steps: only navigated to the orders grid; order 299 last updated 01:21, no shipment track added). Cleared its stale run claim. Scheduled task paused, waiting for the user's decision
+2026-12-23 03:11:00 manual: user chose (via main machine session) to rerun the 6 vlaa_gui skills pass a readers crashed by the completed_tasks bug: 62,107,183,197,204,348 set aside as vlaa_fix_rerun; listed in state/rerun_after_writers.txt and marked 'rerun after writers' in the report
+2026-12-23 03:23:40 manual: user approved rerunning only writer 496 (cut off by container restart, DB showed no change); set aside as cut_off_rerun
+2026-12-23 03:24:04 started dockerd
+2026-12-23 03:24:04 chunk start (launch window 2100s)
+2026-12-23 03:24:11 start vlaa_gui sa_skills_a_r task 62
+2026-12-23 03:24:16 start vlaa_gui sa_skills_a_r task 107
+2026-12-23 03:24:21 start vlaa_gui sa_skills_a_r task 183
+2026-12-23 03:33:41 done  vlaa_gui sa_skills_a_r task 62: score=1.0 status=completed
+2026-12-23 03:33:46 start vlaa_gui sa_skills_a_r task 197
+2026-12-23 03:37:16 done  vlaa_gui sa_skills_a_r task 107: score=1.0 status=completed
+2026-12-23 03:37:21 start vlaa_gui sa_skills_a_r task 204
+2026-12-23 03:40:26 done  vlaa_gui sa_skills_a_r task 197: score=0.0 status=completed
+2026-12-23 03:40:31 start vlaa_gui sa_skills_a_r task 348
+2026-12-23 03:42:31 done  vlaa_gui sa_skills_a_r task 204: score=0.0 status=completed
+2026-12-23 03:42:56 done  vlaa_gui sa_skills_a_r task 348: score=1.0 status=completed
+2026-12-23 03:54:41 done  vlaa_gui sa_skills_a_r task 183: score=1.0 status=timeout
+2026-12-23 03:54:41 start vlaa_gui sa_skills_a_w task 496
+2026-12-23 03:57:36 done  vlaa_gui sa_skills_a_w task 496: score=0.0 status=completed
+2026-12-23 03:57:36 start vlaa_gui sa_skills_a_w task 497
+2026-12-23 04:03:54 done  vlaa_gui sa_skills_a_w task 497: score=0.0 status=completed
+2026-12-23 04:03:54 chunk end (window over, writers left)
+2026-12-23 04:18:46 started dockerd
+2026-12-23 04:18:46 chunk start (launch window 2100s)
+2026-12-23 04:18:53 start vlaa_gui sa_skills_a_w task 498
+2026-12-23 04:23:10 done  vlaa_gui sa_skills_a_w task 498: score=1.0 status=completed
+2026-12-23 04:23:10 start vlaa_gui sa_skills_a_w task 499
+2026-12-23 04:26:39 done  vlaa_gui sa_skills_a_w task 499: score=1.0 status=completed
+2026-12-23 04:26:39 start vlaa_gui sa_skills_a_w task 500
+2026-12-23 04:33:55 done  vlaa_gui sa_skills_a_w task 500: score=0.0 status=completed
+2026-12-23 04:33:55 start vlaa_gui sa_skills_a_w task 501
+2026-12-23 04:57:16 done  vlaa_gui sa_skills_a_w task 501: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-23 04:57:16 chunk end (window over, writers left)
+2026-12-23 05:18:54 started dockerd
+2026-12-23 05:18:54 chunk start (launch window 2100s)
+2026-12-23 05:19:04 start vlaa_gui sa_skills_a_w task 502
+2026-12-23 05:48:18 done  vlaa_gui sa_skills_a_w task 502: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-23 05:48:18 start vlaa_gui sa_skills_a_w task 503
+2026-12-23 06:05:51 done  vlaa_gui sa_skills_a_w task 503: score=1.0 status=completed
+2026-12-23 06:05:51 chunk end (window over, writers left)
+2026-12-23 06:18:41 started dockerd
+2026-12-23 06:18:41 chunk start (launch window 2100s)
+2026-12-23 06:18:52 start vlaa_gui sa_skills_a_w task 504
+2026-12-23 06:41:41 done  vlaa_gui sa_skills_a_w task 504: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-23 06:41:41 start vlaa_gui sa_skills_a_w task 505
+2026-12-23 07:02:06 done  vlaa_gui sa_skills_a_w task 505: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-23 07:02:06 chunk end (window over, writers left)
+2026-12-23 07:17:47 manual: user asked (via main machine session) to stop this machine's run after the current batch; no chunk was running; hourly scheduled task paused. Stopped at vlaa_gui skills pass a, writers phase
+2026-12-23 07:40:00 manual: RESUME POINT (user asked, via another session, to clear shopping_admin off this machine and switch it to GitLab). All 491 shopping_admin results are published on other-agents-runs-2.
+  - os_symphony skills: passes a and b complete.
+  - vlaa_gui skills: pass a readers 91/91 done; pass a writers 37/91 done (last 505), resume at writer 538 WITHOUT a site reset (the site must be in pass a's post-writer state, which is lost when the container is removed: resuming later means redoing pass a's writers from a reset, or accepting the change); pass b not started.
+  - shopping_admin image: shopping_admin_final_0719:latest, from the user's Google Drive copy, file id 1See0ZhJRw0WTTL9y8hFlgaduwPZ_nGfd, with a local IPv6 nginx fix (original tagged :orig).
+  - hourly scheduled task stays paused.
+2026-12-23 07:38:34 manual: removed container shopping_admin and images shopping_admin_final_0719:latest and :orig (user request, switching this machine to GitLab)
+2026-12-23 08:09:58 chunk start (launch window 2100s) site gitlab
+2026-12-23 08:09:58 no agent combinations chosen for gitlab (write /root/sa_driver/combos_gitlab.txt): nothing to run
+2026-12-23 08:12:00 manual: GitLab set up (user request via another session). Image am1n3e/webarena-verified-gitlab:latest (WebArena-Verified slim, Docker Hub; 22.0 GB layer, sha256 verified) streamed into docker import + 7 small layers and config rebuilt locally (no compressed copy kept); dockerd switched to the overlay2 store (/etc/docker/daemon.json). Container "gitlab" on :8023 (env-ctrl on :8024); boots in ~40 s; content spot-check passed (tasks 317, 308/314, 132 answers; 10/10 task start pages); WebArena auto_login for gitlab works. Driver now per site (site.txt = gitlab; 69 readers, 111 writers, 8 fuzzy; tags gl_*; reset = fresh container; boot wait 900 s); no GitLab combinations chosen yet (combos_gitlab.txt absent -> exit 7). shopping_admin path unchanged (remove site.txt). Hourly task still paused.
+2026-12-23 08:12:09 manual: user chose the GitLab combinations: no-skills first (agent_s3, os_symphony, vlaa_gui; driver order). combos_gitlab.txt written; hourly runs resumed
+2026-12-23 08:12:28 chunk start (launch window 2100s) site gitlab
+2026-12-23 08:12:28 === agent_s3 noskills pass a: start
+2026-12-23 08:12:28 resetting gitlab
+2026-12-23 08:13:07 reset ok
+2026-12-23 08:13:07 start agent_s3 gl_noskills_a_r task 44
+2026-12-23 08:13:12 start agent_s3 gl_noskills_a_r task 45
+2026-12-23 08:13:17 start agent_s3 gl_noskills_a_r task 46
+2026-12-23 08:13:22 retry agent_s3 gl_noskills_a_r task 46 (chrome_crash, try 1)
+2026-12-23 08:13:27 start agent_s3 gl_noskills_a_r task 46
+2026-12-23 08:13:47 done  agent_s3 gl_noskills_a_r task 44: score=1.0 status=completed
+2026-12-23 08:13:52 start agent_s3 gl_noskills_a_r task 102
+2026-12-23 08:14:12 done  agent_s3 gl_noskills_a_r task 45: score=0.0 status=completed
+2026-12-23 08:14:17 start agent_s3 gl_noskills_a_r task 103
+2026-12-23 08:14:47 done  agent_s3 gl_noskills_a_r task 46: score=1.0 status=completed
+2026-12-23 08:14:52 start agent_s3 gl_noskills_a_r task 104
+2026-12-23 08:15:22 done  agent_s3 gl_noskills_a_r task 103: score=0.0 status=completed
+2026-12-23 08:15:27 start agent_s3 gl_noskills_a_r task 105
+2026-12-23 08:17:47 done  agent_s3 gl_noskills_a_r task 102: score=0.0 status=completed
+2026-12-23 08:17:52 start agent_s3 gl_noskills_a_r task 106
+2026-12-23 08:18:37 done  agent_s3 gl_noskills_a_r task 104: score=0.0 status=completed
+2026-12-23 08:18:42 start agent_s3 gl_noskills_a_r task 132
+2026-12-23 08:19:17 done  agent_s3 gl_noskills_a_r task 132: score=1.0 status=completed
+2026-12-23 08:19:22 start agent_s3 gl_noskills_a_r task 133
+2026-12-23 08:19:47 done  agent_s3 gl_noskills_a_r task 133: score=1.0 status=completed
+2026-12-23 08:19:52 start agent_s3 gl_noskills_a_r task 134
+2026-12-23 08:20:07 done  agent_s3 gl_noskills_a_r task 106: score=0.0 status=completed
+2026-12-23 08:20:12 start agent_s3 gl_noskills_a_r task 135
+2026-12-23 08:22:22 done  agent_s3 gl_noskills_a_r task 135: score=1.0 status=completed
+2026-12-23 08:22:27 start agent_s3 gl_noskills_a_r task 136
+2026-12-23 08:23:07 done  agent_s3 gl_noskills_a_r task 134: score=1.0 status=completed
+2026-12-23 08:23:12 start agent_s3 gl_noskills_a_r task 156
+2026-12-23 08:24:27 done  agent_s3 gl_noskills_a_r task 156: score=1.0 status=completed
+2026-12-23 08:24:32 start agent_s3 gl_noskills_a_r task 168
+2026-12-23 08:25:42 done  agent_s3 gl_noskills_a_r task 136: score=0.0 status=completed
+2026-12-23 08:25:47 start agent_s3 gl_noskills_a_r task 169
+2026-12-23 08:26:02 done  agent_s3 gl_noskills_a_r task 105: score=1.0 status=completed
+2026-12-23 08:26:07 start agent_s3 gl_noskills_a_r task 170
+2026-12-23 08:49:22 done  agent_s3 gl_noskills_a_r task 170: score=1.0 status=completed
+2026-12-23 08:54:42 done  agent_s3 gl_noskills_a_r task 168: score=1.0 status=timeout
+2026-12-23 08:55:12 done  agent_s3 gl_noskills_a_r task 169: score=0.0 status=completed
+2026-12-23 08:55:12 chunk end (window over, readers left)
+2026-12-23 08:56:09 manual: noted pending job (merge other-agents-runs-2 into other-agents-runs once the GitLab no-skills runs finish): /root/sa_driver/PENDING.md
+2026-12-23 09:18:52 started dockerd
+2026-12-23 09:18:52 chunk start (launch window 2100s) site gitlab
+2026-12-23 09:20:21 start agent_s3 gl_noskills_a_r task 171
+2026-12-23 09:20:27 start agent_s3 gl_noskills_a_r task 172
+2026-12-23 09:20:32 start agent_s3 gl_noskills_a_r task 173
+2026-12-23 09:21:37 done  agent_s3 gl_noskills_a_r task 172: score=1.0 status=completed
+2026-12-23 09:21:42 start agent_s3 gl_noskills_a_r task 174
+2026-12-23 09:37:57 done  agent_s3 gl_noskills_a_r task 174: score=0.0 status=completed
+2026-12-23 09:38:02 start agent_s3 gl_noskills_a_r task 175
+2026-12-23 09:39:42 done  agent_s3 gl_noskills_a_r task 175: score=1.0 status=completed
+2026-12-23 09:39:47 start agent_s3 gl_noskills_a_r task 176
+2026-12-23 09:42:12 done  agent_s3 gl_noskills_a_r task 176: score=1.0 status=completed
+2026-12-23 09:42:17 start agent_s3 gl_noskills_a_r task 177
+2026-12-23 09:50:52 done  agent_s3 gl_noskills_a_r task 171: score=0.0 status=timeout
+2026-12-23 09:50:52 done  agent_s3 gl_noskills_a_r task 173: score=0.0 status=timeout
+2026-12-23 09:50:57 start agent_s3 gl_noskills_a_r task 178
+2026-12-23 09:51:02 start agent_s3 gl_noskills_a_r task 179
+2026-12-23 09:54:02 done  agent_s3 gl_noskills_a_r task 178: score=0.0 status=completed
+2026-12-23 09:57:57 done  agent_s3 gl_noskills_a_r task 177: score=0.0 status=completed
+2026-12-23 10:04:12 done  agent_s3 gl_noskills_a_r task 179: score=0.0 status=completed
+2026-12-23 10:04:12 chunk end (window over, readers left)
+2026-12-23 10:18:23 manual: user moved os_symphony and vlaa_gui to their own sessions; combos_gitlab.txt = agent_s3 noskills + skills; pending merge now waits for the agent_s3 GitLab runs
+2026-12-23 10:18:57 started dockerd
+2026-12-23 10:18:57 chunk start (launch window 2100s) site gitlab
+2026-12-23 10:19:44 start agent_s3 gl_noskills_a_r task 180
+2026-12-23 10:19:49 start agent_s3 gl_noskills_a_r task 181
+2026-12-23 10:19:54 start agent_s3 gl_noskills_a_r task 182
+2026-12-23 10:23:09 done  agent_s3 gl_noskills_a_r task 180: score=1.0 status=completed
+2026-12-23 10:23:14 start agent_s3 gl_noskills_a_r task 205
+2026-12-23 10:23:39 done  agent_s3 gl_noskills_a_r task 205: score=1.0 status=completed
+2026-12-23 10:23:44 start agent_s3 gl_noskills_a_r task 206
+2026-12-23 10:24:09 done  agent_s3 gl_noskills_a_r task 206: score=1.0 status=completed
+2026-12-23 10:24:14 start agent_s3 gl_noskills_a_r task 207
+2026-12-23 10:25:14 done  agent_s3 gl_noskills_a_r task 207: score=1.0 status=completed
+2026-12-23 10:25:19 start agent_s3 gl_noskills_a_r task 258
+2026-12-23 10:25:44 done  agent_s3 gl_noskills_a_r task 258: score=1.0 status=completed
+2026-12-23 10:25:49 start agent_s3 gl_noskills_a_r task 259
+2026-12-23 10:29:29 done  agent_s3 gl_noskills_a_r task 182: score=1.0 status=completed
+2026-12-23 10:29:34 start agent_s3 gl_noskills_a_r task 293
+2026-12-23 10:30:19 done  agent_s3 gl_noskills_a_r task 293: score=0.0 status=completed
+2026-12-23 10:30:24 start agent_s3 gl_noskills_a_r task 294
+2026-12-23 10:31:04 done  agent_s3 gl_noskills_a_r task 294: score=0.0 status=completed
+2026-12-23 10:31:09 start agent_s3 gl_noskills_a_r task 295
+2026-12-23 10:32:14 done  agent_s3 gl_noskills_a_r task 295: score=0.0 status=completed
+2026-12-23 10:32:19 start agent_s3 gl_noskills_a_r task 296
+2026-12-23 10:35:59 done  agent_s3 gl_noskills_a_r task 296: score=0.0 status=completed
+2026-12-23 10:36:04 start agent_s3 gl_noskills_a_r task 297
+2026-12-23 10:36:29 done  agent_s3 gl_noskills_a_r task 259: score=0.0 status=completed
+2026-12-23 10:36:34 start agent_s3 gl_noskills_a_r task 303
+2026-12-23 10:38:34 done  agent_s3 gl_noskills_a_r task 303: score=1.0 status=completed
+2026-12-23 10:38:39 start agent_s3 gl_noskills_a_r task 304
+2026-12-23 10:38:59 done  agent_s3 gl_noskills_a_r task 297: score=0.0 status=completed
+2026-12-23 10:39:04 start agent_s3 gl_noskills_a_r task 305
+2026-12-23 10:43:19 done  agent_s3 gl_noskills_a_r task 304: score=1.0 status=completed
+2026-12-23 10:43:24 start agent_s3 gl_noskills_a_r task 306
+2026-12-23 10:49:59 done  agent_s3 gl_noskills_a_r task 181: score=0.0 status=timeout
+2026-12-23 10:50:04 start agent_s3 gl_noskills_a_r task 307
+2026-12-23 10:58:14 done  agent_s3 gl_noskills_a_r task 305: score=1.0 status=completed
+2026-12-23 11:04:09 done  agent_s3 gl_noskills_a_r task 306: score=1.0 status=completed
+2026-12-23 11:20:15 done  agent_s3 gl_noskills_a_r task 307: score=0.0 status=timeout
+2026-12-23 11:20:15 chunk end (window over, readers left)
+2026-12-23 11:20:59 chunk start (launch window 2100s) site gitlab
+2026-12-23 11:21:00 start agent_s3 gl_noskills_a_r task 308
+2026-12-23 11:21:05 start agent_s3 gl_noskills_a_r task 309
+2026-12-23 11:21:10 start agent_s3 gl_noskills_a_r task 310
+2026-12-23 11:22:40 done  agent_s3 gl_noskills_a_r task 308: score=1.0 status=completed
+2026-12-23 11:22:45 start agent_s3 gl_noskills_a_r task 311
+2026-12-23 11:22:50 retry agent_s3 gl_noskills_a_r task 311 (chrome_crash, try 1)
+2026-12-23 11:22:55 start agent_s3 gl_noskills_a_r task 311
+2026-12-23 11:23:00 done  agent_s3 gl_noskills_a_r task 309: score=1.0 status=completed
+2026-12-23 11:23:05 start agent_s3 gl_noskills_a_r task 312
+2026-12-23 11:23:55 done  agent_s3 gl_noskills_a_r task 311: score=1.0 status=completed
+2026-12-23 11:24:00 start agent_s3 gl_noskills_a_r task 314
+2026-12-23 11:25:00 done  agent_s3 gl_noskills_a_r task 314: score=1.0 status=completed
+2026-12-23 11:25:05 start agent_s3 gl_noskills_a_r task 315
+2026-12-23 11:25:10 done  agent_s3 gl_noskills_a_r task 310: score=1.0 status=completed
+2026-12-23 11:25:15 start agent_s3 gl_noskills_a_r task 316
+2026-12-23 11:26:00 done  agent_s3 gl_noskills_a_r task 312: score=1.0 status=completed
+2026-12-23 11:26:05 start agent_s3 gl_noskills_a_r task 317
+2026-12-23 11:27:05 done  agent_s3 gl_noskills_a_r task 316: score=1.0 status=completed
+2026-12-23 11:27:10 start agent_s3 gl_noskills_a_r task 318
+2026-12-23 11:28:10 done  agent_s3 gl_noskills_a_r task 317: score=1.0 status=completed
+2026-12-23 11:28:15 start agent_s3 gl_noskills_a_r task 339
+2026-12-23 11:29:20 done  agent_s3 gl_noskills_a_r task 315: score=1.0 status=completed
+2026-12-23 11:29:25 start agent_s3 gl_noskills_a_r task 340
+2026-12-23 11:29:30 done  agent_s3 gl_noskills_a_r task 318: score=1.0 status=completed
+2026-12-23 11:29:35 start agent_s3 gl_noskills_a_r task 341
+2026-12-23 11:29:40 done  agent_s3 gl_noskills_a_r task 339: score=1.0 status=completed
+2026-12-23 11:29:45 start agent_s3 gl_noskills_a_r task 342
+2026-12-23 11:29:50 retry agent_s3 gl_noskills_a_r task 342 (chrome_crash, try 1)
+2026-12-23 11:29:55 start agent_s3 gl_noskills_a_r task 342
+2026-12-23 11:31:50 done  agent_s3 gl_noskills_a_r task 341: score=1.0 status=completed
+2026-12-23 11:31:55 start agent_s3 gl_noskills_a_r task 343
+2026-12-23 11:32:25 done  agent_s3 gl_noskills_a_r task 340: score=1.0 status=completed
+2026-12-23 11:32:30 start agent_s3 gl_noskills_a_r task 349
+2026-12-23 11:33:25 done  agent_s3 gl_noskills_a_r task 349: score=1.0 status=completed
+2026-12-23 11:33:30 start agent_s3 gl_noskills_a_r task 350
+2026-12-23 11:36:25 done  agent_s3 gl_noskills_a_r task 350: score=1.0 status=completed
+2026-12-23 11:36:30 start agent_s3 gl_noskills_a_r task 357
+2026-12-23 11:36:45 done  agent_s3 gl_noskills_a_r task 343: score=0.0 status=completed
+2026-12-23 11:36:50 start agent_s3 gl_noskills_a_r task 783
+2026-12-23 11:37:55 done  agent_s3 gl_noskills_a_r task 357: score=1.0 status=completed
+2026-12-23 11:38:00 start agent_s3 gl_noskills_a_r task 784
+2026-12-23 11:41:55 done  agent_s3 gl_noskills_a_r task 342: score=1.0 status=completed
+2026-12-23 11:42:00 start agent_s3 gl_noskills_a_r task 785
+2026-12-23 11:42:10 done  agent_s3 gl_noskills_a_r task 784: score=0.0 status=completed
+2026-12-23 11:42:15 start agent_s3 gl_noskills_a_r task 786
+2026-12-23 11:43:50 done  agent_s3 gl_noskills_a_r task 785: score=1.0 status=completed
+2026-12-23 11:43:55 start agent_s3 gl_noskills_a_r task 787
+2026-12-23 11:45:35 done  agent_s3 gl_noskills_a_r task 787: score=1.0 status=completed
+2026-12-23 11:45:40 start agent_s3 gl_noskills_a_r task 788
+2026-12-23 11:46:20 done  agent_s3 gl_noskills_a_r task 786: score=0.0 status=completed
+2026-12-23 11:46:25 start agent_s3 gl_noskills_a_r task 789
+2026-12-23 11:48:20 done  agent_s3 gl_noskills_a_r task 788: score=1.0 status=completed
+2026-12-23 12:07:00 done  agent_s3 gl_noskills_a_r task 783: score=1.0 status=timeout
+2026-12-23 12:16:35 done  agent_s3 gl_noskills_a_r task 789: score=1.0 status=timeout
+2026-12-23 12:16:35 chunk end (window over, writers left)
+2026-12-23 12:18:37 chunk start (launch window 2100s) site gitlab
+2026-12-23 12:18:37 start agent_s3 gl_noskills_a_w task 389
+2026-12-23 12:19:59 done  agent_s3 gl_noskills_a_w task 389: score=1.0 status=completed
+2026-12-23 12:19:59 start agent_s3 gl_noskills_a_w task 390
+2026-12-23 12:22:32 done  agent_s3 gl_noskills_a_w task 390: score=1.0 status=completed
+2026-12-23 12:22:32 start agent_s3 gl_noskills_a_w task 391
+2026-12-23 12:27:12 done  agent_s3 gl_noskills_a_w task 391: score=1.0 status=completed
+2026-12-23 12:27:12 start agent_s3 gl_noskills_a_w task 392
+2026-12-23 12:28:33 done  agent_s3 gl_noskills_a_w task 392: score=1.0 status=completed
+2026-12-23 12:28:33 start agent_s3 gl_noskills_a_w task 393
+2026-12-23 12:30:15 done  agent_s3 gl_noskills_a_w task 393: score=1.0 status=completed
+2026-12-23 12:30:15 start agent_s3 gl_noskills_a_w task 394
+2026-12-23 12:31:31 done  agent_s3 gl_noskills_a_w task 394: score=1.0 status=completed
+2026-12-23 12:31:31 start agent_s3 gl_noskills_a_w task 395
+2026-12-23 12:33:02 done  agent_s3 gl_noskills_a_w task 395: score=1.0 status=completed
+2026-12-23 12:33:02 start agent_s3 gl_noskills_a_w task 396
+2026-12-23 12:34:17 done  agent_s3 gl_noskills_a_w task 396: score=1.0 status=completed
+2026-12-23 12:34:17 start agent_s3 gl_noskills_a_w task 397
+2026-12-23 12:36:26 done  agent_s3 gl_noskills_a_w task 397: score=1.0 status=completed
+2026-12-23 12:36:26 start agent_s3 gl_noskills_a_w task 398
+2026-12-23 13:06:48 done  agent_s3 gl_noskills_a_w task 398: score=0.0 status=timeout
+2026-12-23 13:06:48 chunk end (window over, writers left)
+2026-12-23 13:19:01 started dockerd
+2026-12-23 13:19:01 chunk start (launch window 2100s) site gitlab
+2026-12-23 13:19:49 start agent_s3 gl_noskills_a_w task 411
+2026-12-23 13:25:00 done  agent_s3 gl_noskills_a_w task 411: score=1.0 status=completed
+2026-12-23 13:25:00 start agent_s3 gl_noskills_a_w task 412
+2026-12-23 13:28:46 done  agent_s3 gl_noskills_a_w task 412: score=1.0 status=completed
+2026-12-23 13:28:46 start agent_s3 gl_noskills_a_w task 413
+2026-12-23 13:33:08 done  agent_s3 gl_noskills_a_w task 413: score=1.0 status=completed
+2026-12-23 13:33:08 start agent_s3 gl_noskills_a_w task 414
+2026-12-23 13:35:22 done  agent_s3 gl_noskills_a_w task 414: score=0.0 status=completed
+2026-12-23 13:35:22 start agent_s3 gl_noskills_a_w task 415
+2026-12-23 13:44:41 done  agent_s3 gl_noskills_a_w task 415: score=0.0 status=completed
+2026-12-23 13:44:41 start agent_s3 gl_noskills_a_w task 416
+2026-12-23 13:51:15 done  agent_s3 gl_noskills_a_w task 416: score=1.0 status=completed
+2026-12-23 13:51:15 start agent_s3 gl_noskills_a_w task 417
+2026-12-23 14:02:45 done  agent_s3 gl_noskills_a_w task 417: score=0.0 status=completed
+2026-12-23 14:02:45 chunk end (window over, writers left)
+2026-12-23 14:19:00 started dockerd
+2026-12-23 14:19:00 chunk start (launch window 2100s) site gitlab
+2026-12-23 14:19:53 start agent_s3 gl_noskills_a_w task 418
+2026-12-23 14:20:46 done  agent_s3 gl_noskills_a_w task 418: score=0.0 status=completed
+2026-12-23 14:20:46 start agent_s3 gl_noskills_a_w task 419
+2026-12-23 14:21:43 done  agent_s3 gl_noskills_a_w task 419: score=1.0 status=completed
+2026-12-23 14:21:43 start agent_s3 gl_noskills_a_w task 420
+2026-12-23 14:22:48 done  agent_s3 gl_noskills_a_w task 420: score=1.0 status=completed
+2026-12-23 14:22:48 start agent_s3 gl_noskills_a_w task 421
+2026-12-23 14:23:51 done  agent_s3 gl_noskills_a_w task 421: score=1.0 status=completed
+2026-12-23 14:23:51 start agent_s3 gl_noskills_a_w task 422
+2026-12-23 14:25:14 done  agent_s3 gl_noskills_a_w task 422: score=1.0 status=completed
+2026-12-23 14:25:14 start agent_s3 gl_noskills_a_w task 441
+2026-12-23 14:45:32 done  agent_s3 gl_noskills_a_w task 441: score=0.0 status=completed
+2026-12-23 14:45:32 start agent_s3 gl_noskills_a_w task 442
+2026-12-23 14:52:30 done  agent_s3 gl_noskills_a_w task 442: score=0.0 status=completed
+2026-12-23 14:52:30 start agent_s3 gl_noskills_a_w task 443
+2026-12-23 14:53:04 done  agent_s3 gl_noskills_a_w task 443: score=0.0 status=completed
+2026-12-23 14:53:04 start agent_s3 gl_noskills_a_w task 444
+2026-12-23 14:54:18 done  agent_s3 gl_noskills_a_w task 444: score=0.0 status=completed
+2026-12-23 14:54:18 chunk end (window over, writers left)
+2026-12-23 15:18:51 started dockerd
+2026-12-23 15:18:51 chunk start (launch window 2100s) site gitlab
+2026-12-23 15:19:34 start agent_s3 gl_noskills_a_w task 445
+2026-12-23 15:25:55 done  agent_s3 gl_noskills_a_w task 445: score=0.0 status=completed
+2026-12-23 15:25:55 start agent_s3 gl_noskills_a_w task 446
+2026-12-23 15:29:00 done  agent_s3 gl_noskills_a_w task 446: score=1.0 status=completed
+2026-12-23 15:29:00 start agent_s3 gl_noskills_a_w task 447
+2026-12-23 15:30:03 done  agent_s3 gl_noskills_a_w task 447: score=1.0 status=completed
+2026-12-23 15:30:03 start agent_s3 gl_noskills_a_w task 448
+2026-12-23 15:31:17 done  agent_s3 gl_noskills_a_w task 448: score=1.0 status=completed
+2026-12-23 15:31:17 start agent_s3 gl_noskills_a_w task 449
+2026-12-23 15:32:26 done  agent_s3 gl_noskills_a_w task 449: score=1.0 status=completed
+2026-12-23 15:32:26 start agent_s3 gl_noskills_a_w task 450
+2026-12-23 15:34:33 done  agent_s3 gl_noskills_a_w task 450: score=1.0 status=completed
+2026-12-23 15:34:33 start agent_s3 gl_noskills_a_w task 451
+2026-12-23 15:37:03 done  agent_s3 gl_noskills_a_w task 451: score=1.0 status=completed
+2026-12-23 15:37:03 start agent_s3 gl_noskills_a_w task 452
+2026-12-23 15:39:09 done  agent_s3 gl_noskills_a_w task 452: score=1.0 status=completed
+2026-12-23 15:39:09 start agent_s3 gl_noskills_a_w task 475
+2026-12-23 15:41:08 done  agent_s3 gl_noskills_a_w task 475: score=1.0 status=completed
+2026-12-23 15:41:08 start agent_s3 gl_noskills_a_w task 476
+2026-12-23 15:41:55 done  agent_s3 gl_noskills_a_w task 476: score=1.0 status=completed
+2026-12-23 15:41:55 start agent_s3 gl_noskills_a_w task 477
+2026-12-23 15:42:53 done  agent_s3 gl_noskills_a_w task 477: score=1.0 status=completed
+2026-12-23 15:42:53 start agent_s3 gl_noskills_a_w task 478
+2026-12-23 15:43:56 done  agent_s3 gl_noskills_a_w task 478: score=1.0 status=completed
+2026-12-23 15:43:56 start agent_s3 gl_noskills_a_w task 479
+2026-12-23 15:44:45 done  agent_s3 gl_noskills_a_w task 479: score=1.0 status=completed
+2026-12-23 15:44:45 start agent_s3 gl_noskills_a_w task 480
+2026-12-23 15:46:26 done  agent_s3 gl_noskills_a_w task 480: score=1.0 status=completed
+2026-12-23 15:46:26 start agent_s3 gl_noskills_a_w task 481
+2026-12-23 15:49:10 done  agent_s3 gl_noskills_a_w task 481: score=1.0 status=completed
+2026-12-23 15:49:10 start agent_s3 gl_noskills_a_w task 482
+2026-12-23 15:52:16 done  agent_s3 gl_noskills_a_w task 482: score=1.0 status=completed
+2026-12-23 15:52:16 start agent_s3 gl_noskills_a_w task 483
+2026-12-23 15:54:13 done  agent_s3 gl_noskills_a_w task 483: score=1.0 status=completed
+2026-12-23 15:54:13 chunk end (window over, writers left)
+2026-12-23 16:18:55 started dockerd
+2026-12-23 16:18:55 chunk start (launch window 2100s) site gitlab
+2026-12-23 16:19:38 start agent_s3 gl_noskills_a_w task 484
+2026-12-23 16:22:33 done  agent_s3 gl_noskills_a_w task 484: score=1.0 status=completed
+2026-12-23 16:22:33 start agent_s3 gl_noskills_a_w task 485
+2026-12-23 16:23:50 done  agent_s3 gl_noskills_a_w task 485: score=1.0 status=completed
+2026-12-23 16:23:50 start agent_s3 gl_noskills_a_w task 522
+2026-12-23 16:30:42 done  agent_s3 gl_noskills_a_w task 522: score=1.0 status=completed
+2026-12-23 16:30:42 start agent_s3 gl_noskills_a_w task 523
+2026-12-23 16:35:52 done  agent_s3 gl_noskills_a_w task 523: score=1.0 status=completed
+2026-12-23 16:35:52 start agent_s3 gl_noskills_a_w task 524
+2026-12-23 16:42:22 done  agent_s3 gl_noskills_a_w task 524: score=1.0 status=completed
+2026-12-23 16:42:22 start agent_s3 gl_noskills_a_w task 525
+2026-12-23 16:46:44 done  agent_s3 gl_noskills_a_w task 525: score=1.0 status=completed
+2026-12-23 16:46:44 start agent_s3 gl_noskills_a_w task 526
+2026-12-23 16:49:23 done  agent_s3 gl_noskills_a_w task 526: score=1.0 status=completed
+2026-12-23 16:49:23 start agent_s3 gl_noskills_a_w task 527
+2026-12-23 16:51:02 done  agent_s3 gl_noskills_a_w task 527: score=1.0 status=completed
+2026-12-23 16:51:02 start agent_s3 gl_noskills_a_w task 533
+2026-12-23 16:52:50 done  agent_s3 gl_noskills_a_w task 533: score=1.0 status=completed
+2026-12-23 16:52:50 start agent_s3 gl_noskills_a_w task 534
+2026-12-23 16:54:58 done  agent_s3 gl_noskills_a_w task 534: score=1.0 status=completed
+2026-12-23 16:54:58 chunk end (window over, writers left)
+2026-12-23 17:18:52 started dockerd
+2026-12-23 17:18:52 chunk start (launch window 2100s) site gitlab
+2026-12-23 17:19:34 start agent_s3 gl_noskills_a_w task 535
+2026-12-23 17:22:53 done  agent_s3 gl_noskills_a_w task 535: score=1.0 status=completed
+2026-12-23 17:22:53 start agent_s3 gl_noskills_a_w task 536
+2026-12-23 17:25:18 done  agent_s3 gl_noskills_a_w task 536: score=1.0 status=completed
+2026-12-23 17:25:18 start agent_s3 gl_noskills_a_w task 537
+2026-12-23 17:29:20 done  agent_s3 gl_noskills_a_w task 537: score=1.0 status=completed
+2026-12-23 17:29:20 start agent_s3 gl_noskills_a_w task 567
+2026-12-23 17:32:40 done  agent_s3 gl_noskills_a_w task 567: score=1.0 status=completed
+2026-12-23 17:32:40 start agent_s3 gl_noskills_a_w task 568
+2026-12-23 17:34:44 done  agent_s3 gl_noskills_a_w task 568: score=1.0 status=completed
+2026-12-23 17:34:44 start agent_s3 gl_noskills_a_w task 569
+2026-12-23 17:36:49 done  agent_s3 gl_noskills_a_w task 569: score=1.0 status=completed
+2026-12-23 17:36:49 start agent_s3 gl_noskills_a_w task 570
+2026-12-23 17:46:54 done  agent_s3 gl_noskills_a_w task 570: score=1.0 status=completed
+2026-12-23 17:46:54 start agent_s3 gl_noskills_a_w task 576
+2026-12-23 17:49:10 done  agent_s3 gl_noskills_a_w task 576: score=1.0 status=completed
+2026-12-23 17:49:10 start agent_s3 gl_noskills_a_w task 577
+2026-12-23 17:52:10 done  agent_s3 gl_noskills_a_w task 577: score=1.0 status=completed
+2026-12-23 17:52:10 start agent_s3 gl_noskills_a_w task 578
+2026-12-23 17:54:20 done  agent_s3 gl_noskills_a_w task 578: score=1.0 status=completed
+2026-12-23 17:54:20 chunk end (window over, writers left)
+2026-12-23 18:18:58 started dockerd
+2026-12-23 18:18:58 chunk start (launch window 2100s) site gitlab
+2026-12-23 18:19:35 start agent_s3 gl_noskills_a_w task 579
+2026-12-23 18:21:43 done  agent_s3 gl_noskills_a_w task 579: score=1.0 status=completed
+2026-12-23 18:21:43 start agent_s3 gl_noskills_a_w task 590
+2026-12-23 18:25:18 done  agent_s3 gl_noskills_a_w task 590: score=0.0 status=completed
+2026-12-23 18:25:18 start agent_s3 gl_noskills_a_w task 591
+2026-12-23 18:26:47 done  agent_s3 gl_noskills_a_w task 591: score=0.0 status=completed
+2026-12-23 18:26:47 start agent_s3 gl_noskills_a_w task 592
+2026-12-23 18:28:47 done  agent_s3 gl_noskills_a_w task 592: score=0.0 status=completed
+2026-12-23 18:28:47 start agent_s3 gl_noskills_a_w task 593
+2026-12-23 18:30:19 done  agent_s3 gl_noskills_a_w task 593: score=1.0 status=completed
+2026-12-23 18:30:19 start agent_s3 gl_noskills_a_w task 594
+2026-12-23 18:34:04 done  agent_s3 gl_noskills_a_w task 594: score=1.0 status=completed
+2026-12-23 18:34:04 start agent_s3 gl_noskills_a_w task 658
+2026-12-23 18:36:10 done  agent_s3 gl_noskills_a_w task 658: score=0.0 status=completed
+2026-12-23 18:36:10 start agent_s3 gl_noskills_a_w task 659
+2026-12-23 18:54:48 done  agent_s3 gl_noskills_a_w task 659: score=0.0 status=completed
+2026-12-23 18:54:48 chunk end (window over, writers left)
+2026-12-23 19:18:48 started dockerd
+2026-12-23 19:18:48 chunk start (launch window 2100s) site gitlab
+2026-12-23 19:19:30 start agent_s3 gl_noskills_a_w task 660
+2026-12-23 19:21:50 done  agent_s3 gl_noskills_a_w task 660: score=0.0 status=completed
+2026-12-23 19:21:50 start agent_s3 gl_noskills_a_w task 661
+2026-12-23 19:23:59 done  agent_s3 gl_noskills_a_w task 661: score=0.0 status=completed
+2026-12-23 19:23:59 start agent_s3 gl_noskills_a_w task 662
+2026-12-23 19:25:44 done  agent_s3 gl_noskills_a_w task 662: score=1.0 status=completed
+2026-12-23 19:25:44 start agent_s3 gl_noskills_a_w task 663
+2026-12-23 19:27:14 done  agent_s3 gl_noskills_a_w task 663: score=1.0 status=completed
+2026-12-23 19:27:14 start agent_s3 gl_noskills_a_w task 664
+2026-12-23 19:30:00 done  agent_s3 gl_noskills_a_w task 664: score=1.0 status=completed
+2026-12-23 19:30:00 start agent_s3 gl_noskills_a_w task 665
+2026-12-23 19:31:18 done  agent_s3 gl_noskills_a_w task 665: score=1.0 status=completed
+2026-12-23 19:31:18 start agent_s3 gl_noskills_a_w task 666
+2026-12-23 20:01:23 done  agent_s3 gl_noskills_a_w task 666: score=0.0 status=timeout
+2026-12-23 20:01:23 chunk end (window over, writers left)
+2026-12-23 20:18:46 started dockerd
+2026-12-23 20:18:46 chunk start (launch window 2100s) site gitlab
+2026-12-23 20:19:31 start agent_s3 gl_noskills_a_w task 667
+2026-12-23 20:23:27 done  agent_s3 gl_noskills_a_w task 667: score=1.0 status=completed
+2026-12-23 20:23:27 start agent_s3 gl_noskills_a_w task 668
+2026-12-23 20:37:00 done  agent_s3 gl_noskills_a_w task 668: score=0.0 status=completed
+2026-12-23 20:37:00 start agent_s3 gl_noskills_a_w task 669
+2026-12-23 20:38:33 done  agent_s3 gl_noskills_a_w task 669: score=1.0 status=completed
+2026-12-23 20:38:33 start agent_s3 gl_noskills_a_w task 670
+2026-12-23 20:39:53 done  agent_s3 gl_noskills_a_w task 670: score=1.0 status=completed
+2026-12-23 20:39:53 start agent_s3 gl_noskills_a_w task 736
+2026-12-23 20:45:10 done  agent_s3 gl_noskills_a_w task 736: score=0.0 status=completed
+2026-12-23 20:45:10 start agent_s3 gl_noskills_a_w task 742
+2026-12-23 20:51:26 done  agent_s3 gl_noskills_a_w task 742: score=1.0 status=completed
+2026-12-23 20:51:26 start agent_s3 gl_noskills_a_w task 743
+2026-12-23 20:53:30 done  agent_s3 gl_noskills_a_w task 743: score=1.0 status=completed
+2026-12-23 20:53:30 start agent_s3 gl_noskills_a_w task 744
+2026-12-23 20:55:04 done  agent_s3 gl_noskills_a_w task 744: score=1.0 status=completed
+2026-12-23 20:55:04 chunk end (window over, writers left)
+2026-12-23 21:18:54 started dockerd
+2026-12-23 21:18:54 chunk start (launch window 2100s) site gitlab
+2026-12-23 21:19:35 start agent_s3 gl_noskills_a_w task 745
+2026-12-23 21:24:58 done  agent_s3 gl_noskills_a_w task 745: score=1.0 status=completed
+2026-12-23 21:24:58 start agent_s3 gl_noskills_a_w task 746
+2026-12-23 21:32:17 done  agent_s3 gl_noskills_a_w task 746: score=1.0 status=completed
+2026-12-23 21:32:17 start agent_s3 gl_noskills_a_w task 747
+2026-12-23 21:35:39 done  agent_s3 gl_noskills_a_w task 747: score=1.0 status=completed
+2026-12-23 21:35:39 start agent_s3 gl_noskills_a_w task 748
+2026-12-23 21:42:21 done  agent_s3 gl_noskills_a_w task 748: score=1.0 status=completed
+2026-12-23 21:42:21 start agent_s3 gl_noskills_a_w task 749
+2026-12-23 21:53:03 done  agent_s3 gl_noskills_a_w task 749: score=1.0 status=completed
+2026-12-23 21:53:03 start agent_s3 gl_noskills_a_w task 750
+2026-12-23 21:55:16 done  agent_s3 gl_noskills_a_w task 750: score=1.0 status=completed
+2026-12-23 21:55:16 chunk end (window over, writers left)
+2026-12-23 22:18:48 started dockerd
+2026-12-23 22:18:48 chunk start (launch window 2100s) site gitlab
+2026-12-23 22:19:24 start agent_s3 gl_noskills_a_w task 751
+2026-12-23 22:22:17 done  agent_s3 gl_noskills_a_w task 751: score=1.0 status=completed
+2026-12-23 22:22:17 start agent_s3 gl_noskills_a_w task 752
+2026-12-23 22:23:34 done  agent_s3 gl_noskills_a_w task 752: score=1.0 status=completed
+2026-12-23 22:23:34 start agent_s3 gl_noskills_a_w task 753
+2026-12-23 22:24:45 done  agent_s3 gl_noskills_a_w task 753: score=1.0 status=completed
+2026-12-23 22:24:45 start agent_s3 gl_noskills_a_w task 754
+2026-12-23 22:25:57 done  agent_s3 gl_noskills_a_w task 754: score=1.0 status=completed
+2026-12-23 22:25:57 start agent_s3 gl_noskills_a_w task 755
+2026-12-23 22:27:25 done  agent_s3 gl_noskills_a_w task 755: score=1.0 status=completed
+2026-12-23 22:27:25 start agent_s3 gl_noskills_a_w task 756
+2026-12-23 22:28:56 done  agent_s3 gl_noskills_a_w task 756: score=1.0 status=completed
+2026-12-23 22:28:56 start agent_s3 gl_noskills_a_w task 799
+2026-12-23 22:32:22 done  agent_s3 gl_noskills_a_w task 799: score=1.0 status=completed
+2026-12-23 22:32:22 start agent_s3 gl_noskills_a_w task 800
+2026-12-23 22:36:23 done  agent_s3 gl_noskills_a_w task 800: score=1.0 status=completed
+2026-12-23 22:36:23 start agent_s3 gl_noskills_a_w task 801
+2026-12-23 22:39:25 done  agent_s3 gl_noskills_a_w task 801: score=1.0 status=completed
+2026-12-23 22:39:25 start agent_s3 gl_noskills_a_w task 802
+2026-12-23 22:41:26 done  agent_s3 gl_noskills_a_w task 802: score=1.0 status=completed
+2026-12-23 22:41:26 start agent_s3 gl_noskills_a_w task 803
+2026-12-23 22:44:05 done  agent_s3 gl_noskills_a_w task 803: score=1.0 status=completed
+2026-12-23 22:44:05 start agent_s3 gl_noskills_a_w task 804
+2026-12-23 23:04:56 done  agent_s3 gl_noskills_a_w task 804: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:04:56 chunk end (window over, writers left)
