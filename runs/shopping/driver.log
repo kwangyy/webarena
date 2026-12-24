@@ -773,3 +773,5 @@
 2026-12-24 21:29:15 chunk end (window over, writers left)
 2026-12-24 21:30:37 chunk start (launch window 2100s)
 2026-12-24 21:30:37 start vlaa_gui sh_noskills_b_w task 509
+2026-12-24 22:00:45 done  vlaa_gui sh_noskills_b_w task 509: score=0.0 status=timeout
+2026-12-24 22:00:45 start vlaa_gui sh_noskills_b_w task 510
