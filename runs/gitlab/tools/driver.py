@@ -219,6 +219,7 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
     if has_result(agent, task, t):  # before unclaim, which publishes
+        usage_log.apply_rule(os.path.join(tdir(agent, task, t), "result.json"))
         usage_log.add_to_result(agent, task, t, os.path.join(tdir(agent, task, t), "result.json"))
     unclaim(agent, task, t)
     if has_result(agent, task, t):

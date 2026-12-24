@@ -71,7 +71,7 @@ def main() -> int:
                          "ended_by": d.get("ended_by"), "answer": d.get("answer"), "steps": d.get("steps"),
                          "agent_seconds": d.get("agent_seconds"), "eval_types": d.get("eval_types"),
                          "grade_error": d.get("grade_error"), "machine": MACHINE,
-                         **({"usage": d["usage"]} if "usage" in d else {})})
+                         **{k: d[k] for k in ("usage", "failed_tries_rule", "graded_score") if k in d}})
         # Runs in flight on this machine (claims), so other machines can avoid them.
         for key, c in sorted(site_claims.items()):
             agent, name = key.split("/")
@@ -88,9 +88,10 @@ def main() -> int:
         shutil.copy(os.path.join(HOME, "driver.log"), os.path.join(out, "driver.log"))
         for n in glob.glob(os.path.join(HOME, "notes", "*.md")):
             shutil.copy(n, os.path.join(out, "notes", os.path.basename(n)))
-        for t in ("driver.py", "report.py", "publish.py", "usage_log.py", "chunk.sh", "SUBAGENT_PROMPT.md"):
+        for t in ("driver.py", "report.py", "publish.py", "usage_log.py", "usage_hook/sitecustomize.py",
+                  "usage_hook/failed_tries.py", "chunk.sh", "SUBAGENT_PROMPT.md"):
             if os.path.exists(os.path.join(HOME, t)):
-                shutil.copy(os.path.join(HOME, t), os.path.join(out, "tools", t))
+                shutil.copy(os.path.join(HOME, t), os.path.join(out, "tools", os.path.basename(t)))
         all_rows += rows
 
         # Logs of the runs finished since the last publish.
