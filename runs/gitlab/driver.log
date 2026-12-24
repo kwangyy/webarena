@@ -368,3 +368,5 @@
 2026-12-24 06:31:53 start vlaa_gui gl_noskills_a_w task 665
 2026-12-24 06:33:52 done  vlaa_gui gl_noskills_a_w task 665: score=1.0 status=completed
 2026-12-24 06:33:52 start vlaa_gui gl_noskills_a_w task 666
+2026-12-24 06:56:47 done  vlaa_gui gl_noskills_a_w task 666: score=0.0 status=failed (exit 1)
+2026-12-24 06:56:47 start vlaa_gui gl_noskills_a_w task 667
