@@ -2060,3 +2060,5 @@
 2026-12-24 22:49:29 start agent_s3 gl_noskills_b_w task 806
 2026-12-24 22:52:30 done  agent_s3 gl_noskills_b_w task 806: score=1.0 status=completed
 2026-12-24 22:52:30 start agent_s3 gl_noskills_b_w task 807
+2026-12-24 22:55:18 done  agent_s3 gl_noskills_b_w task 807: score=1.0 status=completed
+2026-12-24 22:55:18 chunk end (window over, writers left)
