@@ -24,6 +24,8 @@ import subprocess
 import sys
 import time
 
+from usage_sum import add_to_result
+
 REPO = os.path.expanduser("~/webarena")
 R = os.path.join(REPO, "results", "other_agents")
 HOME = "/root/sh_driver"
@@ -178,6 +180,21 @@ def model_down_count(delta_status: str | None = None) -> int:
     return n
 
 
+def usage_log(agent: str, task: int, t: str) -> str:
+    return os.path.join(R, agent, f"_parallel_logs_{t}", f"{task}.usage.jsonl")
+
+
+def usage_env(agent: str, task: int, t: str) -> dict:
+    """Environment that makes usage_hook/sitecustomize.py log each model call of the run (tokens, cost)."""
+    p = usage_log(agent, task, t)
+    if os.path.exists(p):  # an earlier try of this run: keep it, but count only the new one
+        os.replace(p, f"{p}.{int(time.time())}")
+    path = os.path.join(HOME, "usage_hook")
+    if os.environ.get("PYTHONPATH"):
+        path += os.pathsep + os.environ["PYTHONPATH"]
+    return {**os.environ, "SA_USAGE_LOG": p, "PYTHONPATH": path}
+
+
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log_dir = os.path.join(R, agent, f"_parallel_logs_{t}")
     os.makedirs(log_dir, exist_ok=True)
@@ -185,11 +202,15 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=usage_env(agent, task, t))
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    try:
+        add_to_result(usage_log(agent, task, t), os.path.join(tdir(agent, task, t), "result.json"))
+    except Exception as e:  # accounting must never stop the benchmark
+        log(f"usage not added for {agent} {t} task {task}: {e!r}")
     unclaim(agent, task, t)
     if has_result(agent, task, t):
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
