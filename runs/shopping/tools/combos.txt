@@ -1,2 +1,2 @@
 vlaa_gui:noskills
-vlaa_gui:skills
+# removed 2026-12-24, user runs no-skills only: vlaa_gui:skills
