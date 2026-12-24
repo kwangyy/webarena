@@ -1,4 +1,4 @@
-# reddit benchmark report (2026-12-24 14:13:32 UTC)
+# reddit benchmark report (2026-12-24 14:19:16 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: WebArena-Verified's slim image (am1n3e/webarena-verified-reddit), not the original WebArena image. Scores are out of 11 readers, 95 writers, 106 total.
 
@@ -9,7 +9,7 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: WebArena-Verifi
 | os_symphony | noskills | a | not run | | | | | | |
 | os_symphony | noskills | b | not run | | | | | | |
 | vlaa_gui | noskills | a | 6/11 = 54.5% | 75/95 = 78.9% | 81/106 = 76.4% | 4 | 0 | 0 | 185 |
-| vlaa_gui | noskills | b | 7/11 = 63.6% | 48/95 = 50.5% (61/95 run) | 55/106 = 51.9% (72/106 run) | 2 | 0 | 0 | 128 |
+| vlaa_gui | noskills | b | 7/11 = 63.6% | 48/95 = 50.5% (62/95 run) | 55/106 = 51.9% (73/106 run) | 2 | 0 | 0 | 130 |
 | vlaa_gui | noskills | **avg** | 6.5/11 = 59.1% | 61.5/95 = 64.7% | 68.0/106 = 64.2% | | | | |
 | agent_s3 | skills | a | not run | | | | | | |
 | agent_s3 | skills | b | not run | | | | | | |
