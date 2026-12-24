@@ -417,3 +417,5 @@
 2026-12-24 13:01:35 start vlaa_gui rd_noskills_b_w task 627
 2026-12-24 13:03:07 done  vlaa_gui rd_noskills_b_w task 627: score=0.0 status=completed
 2026-12-24 13:03:07 start vlaa_gui rd_noskills_b_w task 628
+2026-12-24 13:22:21 done  vlaa_gui rd_noskills_b_w task 628: score=1.0 status=completed
+2026-12-24 13:22:21 chunk end (window over, writers left)
