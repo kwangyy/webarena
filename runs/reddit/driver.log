@@ -393,3 +393,7 @@
 2026-12-24 13:00:20 start os_symphony rd_noskills_b_w task 618
 2026-12-24 13:17:49 done  os_symphony rd_noskills_b_w task 618: score=0.0 status=completed
 2026-12-24 13:17:49 chunk end (window over, writers left)
+2026-12-24 13:28:13 skills passes removed from combos.txt on the user's request; only no-skills is run
+2026-12-24 13:38:52 started dockerd
+2026-12-24 13:38:52 chunk start (launch window 2100s)
+2026-12-24 13:38:59 start os_symphony rd_noskills_b_w task 619
