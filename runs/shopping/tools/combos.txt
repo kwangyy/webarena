@@ -1,2 +1,3 @@
 os_symphony:noskills
-os_symphony:skills
+# removed 24 Dec 13:42Z, user: only no skills
+# os_symphony:skills
