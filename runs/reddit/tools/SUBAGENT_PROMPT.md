@@ -8,10 +8,10 @@ Never run git yourself, never touch ~/webarena's tracked files, never start or s
    If it prints RUNNING, run it again. Keep repeating until it prints FINISHED.
    This is the most important rule: never stop before FINISHED, or tasks in flight are lost.
 3. Run: `python3 /root/rd_driver/report.py /tmp/rd_report.md >/dev/null; sed -n 5,20p /tmp/rd_report.md`
-   and `grep -E "$(date -u +%F)" /root/rd_driver/driver.log | grep -E 'retry|GAVE|STOP|RESET|stale|cut off|redo|chunk' | tail -20`
+   and `grep -E "$(date -u +%F)" /root/rd_driver/driver.log | grep -E 'retry|GAVE|STOP|RESET|stale|cut off|redo|chunk|failed tries' | tail -20`
 4. Write a note to `/root/rd_driver/notes/<UTC time as YYYYMMDDTHHMMZ>.md` (use `date -u +%Y%m%dT%H%MZ`), at most 15 lines:
    - chunk start/end time, exit code from FINISHED, combination/pass/phase reached
-   - runs finished this chunk with scores (from driver.log 'done' lines of this chunk), timeouts, step-limit stops
+   - runs finished this chunk with scores (from driver.log 'done' lines of this chunk), timeouts, step-limit stops, "3 failed tries in a row" stops
    - anything unusual: retries, give-ups, resets, Docker trouble, many timeouts in a row, odd answers
    Facts only; no speculation beyond one short "possible cause" line if something failed.
 5. Run: `python3 /root/rd_driver/publish.py` (Bash timeout 180000). If it prints REFUSED or push failed, say so.
