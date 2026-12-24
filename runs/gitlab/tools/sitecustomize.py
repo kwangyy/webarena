@@ -112,8 +112,4 @@ try:
         _install(os.environ["SA_USAGE_LOG"])
 except Exception:
     pass
-# only the agent process (gui_agent.py); not swallowed: a run without the rule must not pass as one with it
-if os.environ.get("SA_FAILED_TRIES") and any(a.endswith("gui_agent.py") for a in getattr(sys, "orig_argv", [])):
-    import failed_tries
-    failed_tries.install(int(os.environ["SA_FAILED_TRIES"]), os.path.join(os.getcwd(), failed_tries.MARKER))
 _chain()
