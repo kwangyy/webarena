@@ -527,3 +527,9 @@
 2026-12-24 08:42:08 done  agent_s3 rd_skills_a_r task 66: score=1.0 status=completed
 2026-12-24 08:54:28 done  agent_s3 rd_skills_a_r task 68: score=1.0 status=completed
 2026-12-24 08:54:28 chunk end (window over, readers left)
+2026-12-24 09:01:54 low-reasoning + max_tokens 4096 test run (not part of any pass): agent_s3 task 723 tag usagelow4096
+2026-12-24 09:01:54 start agent_s3 usagelow4096 task 723
+2026-12-24 09:36:40 resumed by the user (default reasoning) with a new rule: 3 failed tries in a row end the run with score 0; applies from agent_s3 skills pass a task 723 on (none of the 221 earlier pass runs had 3 in a row)
+2026-12-24 09:37:02 started dockerd
+2026-12-24 09:37:02 chunk start (launch window 1320s)
+2026-12-24 09:37:14 start agent_s3 rd_skills_a_r task 723

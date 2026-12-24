@@ -41,6 +41,8 @@ if os.path.exists(_CF):
     COMBOS = [c for c in COMBOS if c in _keep]
 READERS = [int(x) for line in open(os.path.join(R, "reddit_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, "reddit_writers.txt")) if not line.startswith("#") for x in line.split()]
+MAX_FAILED_TRIES = 3  # the user's rule: this many steps in a row without a usable action end the run with score 0
+FAILED_TRIES = f"ended: {MAX_FAILED_TRIES} failed tries in a row"
 MODEL_DOWN = "stopped early: no model call succeeded"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-4"
@@ -193,7 +195,7 @@ def usage_env(agent: str, task: int, t: str) -> dict:
     if os.path.exists(p):  # an earlier try of this run
         os.replace(p, f"{p}.{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}")
     old = os.environ.get("PYTHONPATH")
-    return {**os.environ, "SA_USAGE_LOG": p, "PYTHONPATH": USAGE_HOOK + (os.pathsep + old if old else "")}
+    return {**os.environ, "SA_USAGE_LOG": p, "SA_MAX_FAILED_TRIES": str(MAX_FAILED_TRIES), "PYTHONPATH": USAGE_HOOK + (os.pathsep + old if old else "")}
 
 
 def add_usage(agent: str, task: int, t: str) -> None:
@@ -223,6 +225,20 @@ def add_usage(agent: str, task: int, t: str) -> None:
         log(f"usage block not written for {agent} {t} task {task}: {e!r}")
 
 
+def apply_failed_tries(agent: str, task: int, t: str) -> None:
+    """A run the hook ended on MAX_FAILED_TRIES failed tries in a row: score 0, with a status that says so."""
+    rp = os.path.join(tdir(agent, task, t), "result.json")
+    if not os.path.exists(os.path.join(tdir(agent, task, t), "failed_tries.json")):
+        return
+    d = json.load(open(rp))
+    if d.get("agent_status") == FAILED_TRIES:
+        return
+    d.update({"score_before_rule": d.get("score"), "score": 0.0, "agent_status": FAILED_TRIES,
+              "ended_by": "failed_tries"})
+    json.dump(d, open(rp + ".tmp", "w"), indent=2, ensure_ascii=False)
+    os.replace(rp + ".tmp", rp)
+
+
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log_dir = os.path.join(R, agent, f"_parallel_logs_{t}")
     os.makedirs(log_dir, exist_ok=True)
@@ -236,6 +252,7 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
     if has_result(agent, task, t):
+        apply_failed_tries(agent, task, t)
         add_usage(agent, task, t)  # before the publish that unclaim starts
     unclaim(agent, task, t)
     if has_result(agent, task, t):
