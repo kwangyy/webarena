@@ -64,7 +64,7 @@ for agent, setting in COMBOS:
     if len(tot["all"]) == 2:
         a = {k: sum(v) / 2 for k, v in tot.items()}
         lines.append(f"| {agent} | {setting} | **avg** | {a['r']:.1f}/130 = {100 * a['r'] / 130:.1f}% | "
-                     f"{a['w']:.1f}/57 = {100 * a['w'] / 57:.1f}% | {a['all']:.1f}/187 = {100 * a['all'] / 187:.1f}% | | | | |")
+                     f"{a['w']:.1f}/57 = {100 * a['w'] / 57:.1f}% | {a['all']:.1f}/187 = {100 * a['all'] / 187:.1f}% | | | | | |")
 lines += ["", f"## The {len(FUZZY)} LLM-graded tasks (fuzzy_match)", "", "| Agent | Skills | Pass | Score |", "|---|---|---|---|"]
 lines += fuzzy_rows
 text = "\n".join(lines) + "\n"
