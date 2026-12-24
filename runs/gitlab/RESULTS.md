@@ -1,4 +1,4 @@
-# gitlab benchmark report (2026-12-24 15:33:05 UTC)
+# gitlab benchmark report (2026-12-24 15:44:56 UTC)
 
 Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 69 readers, 111 writers, 180 total.
 
@@ -9,8 +9,8 @@ Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Scores are out of 69 
 | os_symphony | noskills | a | not run | | | | | | |
 | os_symphony | noskills | b | not run | | | | | | |
 | vlaa_gui | noskills | a | 40/69 = 58.0% | 86/111 = 77.5% | 126/180 = 70.0% | 7 | 0 | 0 | 170 |
-| vlaa_gui | noskills | b | 47/69 = 68.1% | 13/111 = 11.7% (15/111 run) | 60/180 = 33.3% (84/180 run) | 4 | 0 | 0 | 143 |
-| vlaa_gui | noskills | **avg** | 43.5/69 = 63.0% | 49.5/111 = 44.6% | 93.0/180 = 51.7% | | | | |
+| vlaa_gui | noskills | b | 47/69 = 68.1% | 14/111 = 12.6% (16/111 run) | 61/180 = 33.9% (85/180 run) | 4 | 0 | 0 | 144 |
+| vlaa_gui | noskills | **avg** | 43.5/69 = 63.0% | 50.0/111 = 45.0% | 93.5/180 = 51.9% | | | | |
 | agent_s3 | skills | a | not run | | | | | | |
 | agent_s3 | skills | b | not run | | | | | | |
 | os_symphony | skills | a | not run | | | | | | |
