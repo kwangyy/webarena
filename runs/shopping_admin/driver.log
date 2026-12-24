@@ -1812,3 +1812,4 @@
 2026-12-24 11:40:13 start agent_s3 gl_noskills_b_r task 788
 2026-12-24 11:42:23 done  agent_s3 gl_noskills_b_r task 788: score=1.0 status=completed
 2026-12-24 11:42:28 start agent_s3 gl_noskills_b_r task 789
+2026-12-24 11:50:43 done  agent_s3 gl_noskills_b_r task 342: score=0.0 status=timeout
