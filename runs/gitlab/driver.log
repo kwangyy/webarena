@@ -499,3 +499,4 @@
 2026-12-24 11:58:17 start vlaa_gui gl_noskills_b_r task 177
 2026-12-24 11:59:37 done  vlaa_gui gl_noskills_b_r task 176: score=1.0 status=completed
 2026-12-24 11:59:42 start vlaa_gui gl_noskills_b_r task 178
+2026-12-24 12:01:27 done  vlaa_gui gl_noskills_b_r task 173: score=0.0 status=failed (exit 1)
