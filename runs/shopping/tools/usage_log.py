@@ -3,7 +3,6 @@ import json
 import os
 
 HOOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "usage_hook")
-MAX_FAILED_TRIES = "3"  # usage_hook/fail_rule.py
 TOKENS = ("prompt_tokens", "completion_tokens", "cached_tokens", "reasoning_tokens")
 
 
@@ -11,7 +10,7 @@ def run_env(path: str) -> dict:
     """Environment for one run; starts its log file empty."""
     open(path, "w").close()
     old = os.environ.get("PYTHONPATH")
-    return {**os.environ, "SA_USAGE_LOG": path, "SA_MAX_FAILED_TRIES": MAX_FAILED_TRIES, "PYTHONPATH": HOOK + (os.pathsep + old if old else "")}
+    return {**os.environ, "SA_USAGE_LOG": path, "PYTHONPATH": HOOK + (os.pathsep + old if old else "")}
 
 
 def _blank() -> dict:
@@ -45,10 +44,6 @@ def add_to_result(result_path: str, log_path: str) -> None:
     try:
         d = json.load(open(result_path))
         d["usage"] = summarize(log_path)
-        d["failed_tries_limit"] = int(MAX_FAILED_TRIES)
-        ft = os.path.join(os.path.dirname(result_path), "failed_tries.json")
-        if os.path.exists(ft):
-            d["failed_tries"] = {k: v for k, v in json.load(open(ft)).items() if k in ("failed_tries", "longest", "no_call_steps")}
         tmp = result_path + ".tmp"
         with open(tmp, "w") as f:
             json.dump(d, f, indent=2, ensure_ascii=False)

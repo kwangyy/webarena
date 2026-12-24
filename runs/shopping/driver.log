@@ -399,3 +399,4 @@
 2026-12-24 09:50:57 start os_symphony sh_noskills_a_w task 587
 2026-12-24 10:21:06 done  os_symphony sh_noskills_a_w task 587: score=0.0 status=timeout
 2026-12-24 10:21:06 chunk end (window over, writers left)
+2026-12-24 10:21:58 note: rule '3 failed tries in a row' removed; it was on only for 586 and 587 and ended neither

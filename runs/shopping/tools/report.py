@@ -33,8 +33,8 @@ def fmt(res, n):
 lines = [f"# shopping benchmark report ({time.strftime('%F %T', time.gmtime())} UTC)", "",
          "Model deepseek/deepseek-v4.1-flash, grader openai/gpt-4.1. Site: am1n3e/webarena-verified-shopping (slim image, not the original). Scores are out of 130 readers, 57 writers, 187 total.",
          ""]
-lines += ["| Agent | Skills | Pass | Readers | Writers | Total | Timeouts | 3 failed tries | Stopped early | Gave up | Median s/task |",
-          "|---|---|---|---|---|---|---|---|---|---|---|"]
+lines += ["| Agent | Skills | Pass | Readers | Writers | Total | Timeouts | Stopped early | Gave up | Median s/task |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
 fuzzy_rows = []
 for agent, setting in COMBOS:
     tot = {"r": [], "w": [], "all": []}
@@ -43,17 +43,16 @@ for agent, setting in COMBOS:
         w = load(agent, setting, p, "w", WRITERS)
         allr = list(r.values()) + list(w.values())
         if not allr:
-            lines.append(f"| {agent} | {setting} | {p} | not run | | | | | | | |")
+            lines.append(f"| {agent} | {setting} | {p} | not run | | | | | | |")
             continue
         to = sum("timeout" in (d.get("agent_status") or "") for d in allr)
-        ft = sum("failed tries in a row" in (d.get("agent_status") or "") for d in allr)
-        se = sum("stopped early" in (d.get("agent_status") or "") for d in allr) - ft
+        se = sum("stopped early" in (d.get("agent_status") or "") for d in allr)
         gu = sum(1 for f in os.listdir(STATE) if f.startswith(f"gaveup_{agent}_") and f"_sh_{setting}_{p}_" in f) \
             if os.path.isdir(STATE) else 0
         secs = [d["agent_seconds"] for d in allr if isinstance(d.get("agent_seconds"), (int, float))]
         med = f"{statistics.median(secs):.0f}" if secs else "-"
         all_res = {**{("r", k): v for k, v in r.items()}, **{("w", k): v for k, v in w.items()}}
-        lines.append(f"| {agent} | {setting} | {p} | {fmt(r, 130)} | {fmt(w, 57)} | {fmt(all_res, 187)} | {to} | {ft} | {se} | {gu} | {med} |")
+        lines.append(f"| {agent} | {setting} | {p} | {fmt(r, 130)} | {fmt(w, 57)} | {fmt(all_res, 187)} | {to} | {se} | {gu} | {med} |")
         tot["r"].append(sum((d.get("score") or 0) for d in r.values()))
         tot["w"].append(sum((d.get("score") or 0) for d in w.values()))
         tot["all"].append(tot["r"][-1] + tot["w"][-1])
@@ -64,7 +63,7 @@ for agent, setting in COMBOS:
     if len(tot["all"]) == 2:
         a = {k: sum(v) / 2 for k, v in tot.items()}
         lines.append(f"| {agent} | {setting} | **avg** | {a['r']:.1f}/130 = {100 * a['r'] / 130:.1f}% | "
-                     f"{a['w']:.1f}/57 = {100 * a['w'] / 57:.1f}% | {a['all']:.1f}/187 = {100 * a['all'] / 187:.1f}% | | | | | |")
+                     f"{a['w']:.1f}/57 = {100 * a['w'] / 57:.1f}% | {a['all']:.1f}/187 = {100 * a['all'] / 187:.1f}% | | | | |")
 lines += ["", f"## The {len(FUZZY)} LLM-graded tasks (fuzzy_match)", "", "| Agent | Skills | Pass | Score |", "|---|---|---|---|"]
 lines += fuzzy_rows
 text = "\n".join(lines) + "\n"
