@@ -213,24 +213,6 @@ def add_usage(agent: str, task: int, t: str) -> None:
         log(f"usage block failed for {agent} {t} task {task}: {type(exc).__name__}: {exc}")
 
 
-# The user's rule (2026-12-24): 3 failed tries in a row end the run and the task counts as failed.
-# usage_hook/sitecustomize.py ends the run and leaves failed_tries.json; the score is set here.
-MAX_FAILED_TRIES = 3
-FAILED_TRIES_STATUS = f"failed: {MAX_FAILED_TRIES} failed tries in a row"
-
-
-def apply_failed_tries(agent: str, task: int, t: str) -> None:
-    if not os.path.exists(os.path.join(tdir(agent, task, t), "failed_tries.json")):
-        return
-    rf = os.path.join(tdir(agent, task, t), "result.json")
-    d = json.load(open(rf))
-    d.update({"grader_score": d.get("score"), "score": 0.0, "agent_status_raw": d.get("agent_status"),
-              "agent_status": FAILED_TRIES_STATUS, "ended_by": "failed_tries"})
-    with open(rf + ".tmp", "w") as f:
-        json.dump(d, f, indent=2, ensure_ascii=False)
-    os.replace(rf + ".tmp", rf)
-
-
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log_dir = os.path.join(R, agent, f"_parallel_logs_{t}")
     os.makedirs(log_dir, exist_ok=True)
@@ -240,10 +222,7 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     os.makedirs(USAGE_DIR, exist_ok=True)
     usage_log = os.path.join(USAGE_DIR, f"{agent}_{task}_{t}_{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}.jsonl")
     _usage_logs[(agent, task, t)] = usage_log
-    marker = os.path.join(tdir(agent, task, t), "failed_tries.json")
-    if os.path.exists(marker):
-        os.remove(marker)
-    env = {**os.environ, "SA_USAGE_LOG": usage_log, "SA_MAX_FAILED_TRIES": str(MAX_FAILED_TRIES),
+    env = {**os.environ, "SA_USAGE_LOG": usage_log,
            "PYTHONPATH": os.pathsep.join(x for x in (USAGE_HOOK, os.environ.get("PYTHONPATH", "")) if x)}
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
                             cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=env)
@@ -253,7 +232,6 @@ def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
     unclaim(agent, task, t)
     if has_result(agent, task, t):
-        apply_failed_tries(agent, task, t)
         add_usage(agent, task, t)
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
         sc = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("score")

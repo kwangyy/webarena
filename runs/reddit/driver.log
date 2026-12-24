@@ -337,3 +337,7 @@
 2026-12-24 10:08:34 start os_symphony rd_noskills_b_w task 595
 2026-12-24 10:16:04 done  os_symphony rd_noskills_b_w task 595: score=1.0 status=completed
 2026-12-24 10:16:04 chunk end (window over, writers left)
+2026-12-24 10:16:48 3-failed-tries rule removed on the user's request (was on for writers 403-410, 580-584, 595 of pass b; it ended none of them)
+2026-12-24 10:38:59 started dockerd
+2026-12-24 10:38:59 chunk start (launch window 2100s)
+2026-12-24 10:39:11 start os_symphony rd_noskills_b_w task 596
