@@ -20,3 +20,4 @@
 - User asked: after 3 passes with the rule, send the average cost per pass.
 - 794 pass b: first real run ended by the 3-failed-tries rule (step 10, score 0). The grader would have credited its empty answer (graded_score 1).
 - 792 pass b: timeout with empty answer, credited 1 by the grader (N/A task).
+- 793 pass b: timeout, credited 1 by the grader (N/A task).
