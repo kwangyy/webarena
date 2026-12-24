@@ -392,3 +392,6 @@
 2026-12-24 08:48:23 start os_symphony sh_noskills_a_w task 585
 2026-12-24 09:15:07 done  os_symphony sh_noskills_a_w task 585: score=1.0 status=completed
 2026-12-24 09:15:07 chunk end (window over, writers left)
+2026-12-24 09:40:39 note: new rule from here: 3 failed tries in a row end a run with score 0 (usage_hook/fail_rule.py); default reasoning effort, no token cap
+2026-12-24 09:40:44 chunk start (launch window 2100s)
+2026-12-24 09:40:46 start os_symphony sh_noskills_a_w task 586

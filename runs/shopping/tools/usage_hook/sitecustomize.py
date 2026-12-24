@@ -23,6 +23,9 @@ if os.environ.get("SA_USAGE_LOG"):
     import time
 
     _PATH = os.environ["SA_USAGE_LOG"]
+    _RULE = None
+    if os.environ.get("SA_MAX_FAILED_TRIES"):  # fail_rule.py: end the run after N failed tries in a row
+        import fail_rule as _RULE
     _V1 = ("openai.resources.chat.completions.completions", "openai.resources.chat.completions")
     _V0 = ("openai.api_resources.chat_completion",)
 
@@ -64,6 +67,8 @@ if os.environ.get("SA_USAGE_LOG"):
                 _log(side, seen, t0, exc=exc)
                 raise
             _log(side, seen, t0, out=out)
+            if _RULE is not None:
+                _RULE.ok_calls[0] += 1
             return out
         logged._usage_logged = True
         return logged
