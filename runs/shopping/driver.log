@@ -644,3 +644,4 @@
 2026-12-24 08:06:35 done  agent_s3 sh_noskills_b_r task 329: score=1.0 status=completed
 2026-12-24 08:06:40 start agent_s3 sh_noskills_b_r task 332
 2026-12-24 08:10:55 done  agent_s3 sh_noskills_b_r task 331: score=1.0 status=completed
+2026-12-24 08:18:30 done  agent_s3 sh_noskills_b_r task 319: score=0.0 status=timeout
