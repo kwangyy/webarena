@@ -473,3 +473,7 @@
 2026-12-24 15:19:07 start vlaa_gui rd_noskills_b_w task 652
 2026-12-24 15:19:52 done  vlaa_gui rd_noskills_b_w task 652: score=1.0 status=completed
 2026-12-24 15:19:52 chunk end (window over, writers left)
+2026-12-24 15:20:52 NOTE: skills passes taken out of the queue at the user's request; only the no-skills passes run
+2026-12-24 15:44:16 started dockerd
+2026-12-24 15:44:16 chunk start (launch window 2100s)
+2026-12-24 15:44:24 start vlaa_gui rd_noskills_b_w task 714
