@@ -597,3 +597,4 @@
 2026-12-24 07:04:16 done  agent_s3 sh_noskills_b_r task 272: score=0.0 status=timeout
 2026-12-24 07:04:21 start agent_s3 sh_noskills_b_r task 284
 2026-12-24 07:19:36 done  agent_s3 sh_noskills_b_r task 282: score=0.0 status=completed
+2026-12-24 07:22:56 done  agent_s3 sh_noskills_b_r task 283: score=0.0 status=stopped at the step limit without done() or fail()
