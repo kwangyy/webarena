@@ -261,3 +261,5 @@
 2026-12-23 23:12:44 done  vlaa_gui rd_noskills_b_r task 27: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:12:44 done  vlaa_gui rd_noskills_b_r task 28: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:12:49 STOP: 5 runs in a row could not reach the model
+2026-12-24 06:26:22 resumed by the user: 7 credit-error (402) runs set aside for rerun (732-735 pass a, 27-29 pass b); pass b will be reset again
+2026-12-24 06:26:31 cleared stale run claims: vlaa_gui/29_rd_noskills_b_r
