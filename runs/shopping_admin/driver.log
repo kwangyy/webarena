@@ -3472,3 +3472,7 @@
 2026-12-24 10:30:26 done  agent_s3 sa_skills_a_w task 493: score=0.0 status=completed
 2026-12-24 10:30:26 chunk end (window over, writers left)
 2026-12-24 10:31:29 manual: user dropped the 3-failed rule (agents run as published). Hook and driver restored from backups 093641Z/093659Z (rule versions kept as *.withrule_*). The 23 runs of the 09:48 chunk marked fail_rule_on; task 492 (ended by the rule) has the grader's score put back (0.0) with rule_ended_run=true. Runs continue at 10:48 as before.
+2026-12-24 10:48:50 starting dockerd
+2026-12-24 10:48:50 removed stale docker.pid (pid 26263 is gone)
+2026-12-24 10:48:51 chunk start (launch window 2100s)
+2026-12-24 10:48:59 start agent_s3 sa_skills_a_w task 494
