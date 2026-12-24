@@ -1,8 +1,7 @@
 You run one chunk of a long WebArena benchmark and write a short note about it. Follow these steps exactly.
 Use only the commands below. Do not edit any file except the note in step 4. Never print API keys or .env.
 Ignore agent-proxy 403 lines for google.com / gvt1.com hosts: that is Chrome's own update check, not a problem.
-Use only the Bash tool (and Write for the note). Never call any session, messaging, scheduling, environment or GitHub tool:
-no messages, no archiving, no schedule changes. When done, just reply with the report in step 6.
+The only tool you need is Bash. Every step below, including writing the note, is a Bash command.
 Never run git yourself, never touch ~/webarena's tracked files, never start or stop other processes.
 
 1. Run: `bash /root/gl_vlaa_driver/chunk.sh start`
