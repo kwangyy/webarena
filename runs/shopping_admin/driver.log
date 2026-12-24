@@ -3417,3 +3417,11 @@
 2026-12-24 08:19:08 start agent_s3 sa_skills_a_w task 453
 2026-12-24 08:42:44 done  agent_s3 sa_skills_a_w task 453: score=1.0 status=stopped at the step limit without done() or fail()
 2026-12-24 08:42:44 chunk end (window over, writers left)
+2026-12-24 08:43:19 manual: user asked to pause after the current batch (done 08:42) and test a 4096-token reasoning limit with low effort; hourly task disabled
+2026-12-24 08:44:16 manual: capped test agent_s3 task 203 tag usagetestcap_skills_a_r: deepseek reasoning effort low + call max_tokens 4096 (OpenRouter rejects effort and max_tokens together in reasoning). score 1.0, 4 steps, 21 s, 15 calls, 0 calls hit the cap (max 550 reasoning/call), cost $0.009837 (deepseek $0.005492, ui-tars $0.001654, grader $0.00269). Temporary option removed; hourly task stays off.
+2026-12-24 09:37:50 manual: user rule added: 3 failed tries in a row (no action, or the 1.333 s placeholder) ends the run; driver records it as score 0, status 'ended: 3 failed tries in a row' (original score kept as graded_score_before_rule). Hook usage_hook/sitecustomize.py (SA_FAIL_STREAK=3 set by driver usage_env). Past runs: agent_s3 4/457 would have ended, vlaa_gui 0/364, os_symphony 0/364. Default reasoning effort, no 4096 cap. Hourly task re-enabled.
+2026-12-24 09:42:42 manual: rule changed per user: 3 failed calls in a row to the agent's own model (API error, empty reply, finish_reason length, or a reply giving no valid action) ends the run (agent exits 9 after writing failed_calls_stop.json); driver records score 0, status 'ended: 3 failed model calls in a row'. Replaces the per-step rule; takes effect from the 09:48 chunk.
+2026-12-24 09:48:49 starting dockerd
+2026-12-24 09:48:49 removed stale docker.pid (pid 8548 is gone)
+2026-12-24 09:48:54 chunk start (launch window 2100s)
+2026-12-24 09:49:01 start agent_s3 sa_skills_a_w task 454
