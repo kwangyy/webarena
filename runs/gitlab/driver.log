@@ -1659,3 +1659,5 @@
 2026-12-24 07:53:30 === agent_s3 noskills pass a: done
 2026-12-24 07:53:30 === agent_s3 noskills pass b: start
 2026-12-24 07:53:30 resetting gitlab
+2026-12-24 07:54:31 reset ok
+2026-12-24 07:54:31 chunk end (window over, readers left)
