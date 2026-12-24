@@ -730,3 +730,5 @@
 2026-12-24 18:02:35 start vlaa_gui sh_noskills_b_w task 432
 2026-12-24 18:03:30 done  vlaa_gui sh_noskills_b_w task 432: score=1.0 status=completed
 2026-12-24 18:03:30 start vlaa_gui sh_noskills_b_w task 433
+2026-12-24 18:04:25 done  vlaa_gui sh_noskills_b_w task 433: score=1.0 status=completed
+2026-12-24 18:04:25 chunk end (window over, writers left)
