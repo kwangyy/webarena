@@ -470,3 +470,5 @@
 2026-12-24 09:58:57 start vlaa_gui sh_noskills_b_r task 126
 2026-12-24 10:15:17 done  vlaa_gui sh_noskills_b_r task 124: score=0.0 status=completed
 2026-12-24 10:15:52 done  vlaa_gui sh_noskills_b_r task 125: score=0.0 status=failed (exit 1)
+2026-12-24 10:29:02 done  vlaa_gui sh_noskills_b_r task 126: score=0.0 status=timeout
+2026-12-24 10:29:02 chunk end (window over, readers left)
