@@ -1,0 +1,362 @@
+2026-12-23 10:14:06 resetting gitlab
+2026-12-23 10:14:39 reset ok
+2026-12-23 10:16:20 chunk start (launch window 2100s) site gitlab
+2026-12-23 10:16:20 === vlaa_gui noskills pass a: start
+2026-12-23 10:16:20 resetting gitlab
+2026-12-23 10:16:54 reset ok
+2026-12-23 10:16:54 start vlaa_gui gl_noskills_a_r task 44
+2026-12-23 10:16:59 start vlaa_gui gl_noskills_a_r task 45
+2026-12-23 10:17:04 start vlaa_gui gl_noskills_a_r task 46
+2026-12-23 10:17:49 done  vlaa_gui gl_noskills_a_r task 44: score=1.0 status=completed
+2026-12-23 10:17:54 start vlaa_gui gl_noskills_a_r task 102
+2026-12-23 10:18:19 done  vlaa_gui gl_noskills_a_r task 45: score=0.0 status=completed
+2026-12-23 10:18:24 start vlaa_gui gl_noskills_a_r task 103
+2026-12-23 10:18:29 done  vlaa_gui gl_noskills_a_r task 46: score=0.0 status=completed
+2026-12-23 10:18:34 start vlaa_gui gl_noskills_a_r task 104
+2026-12-23 10:19:34 done  vlaa_gui gl_noskills_a_r task 102: score=0.0 status=completed
+2026-12-23 10:19:39 start vlaa_gui gl_noskills_a_r task 105
+2026-12-23 10:20:24 done  vlaa_gui gl_noskills_a_r task 103: score=0.0 status=completed
+2026-12-23 10:20:24 done  vlaa_gui gl_noskills_a_r task 104: score=0.0 status=completed
+2026-12-23 10:20:29 start vlaa_gui gl_noskills_a_r task 106
+2026-12-23 10:20:34 start vlaa_gui gl_noskills_a_r task 132
+2026-12-23 10:21:39 done  vlaa_gui gl_noskills_a_r task 132: score=1.0 status=completed
+2026-12-23 10:21:44 start vlaa_gui gl_noskills_a_r task 133
+2026-12-23 10:22:29 done  vlaa_gui gl_noskills_a_r task 133: score=1.0 status=completed
+2026-12-23 10:22:34 start vlaa_gui gl_noskills_a_r task 134
+2026-12-23 10:24:04 done  vlaa_gui gl_noskills_a_r task 106: score=1.0 status=completed
+2026-12-23 10:24:09 start vlaa_gui gl_noskills_a_r task 135
+2026-12-23 10:24:54 done  vlaa_gui gl_noskills_a_r task 105: score=0.0 status=completed
+2026-12-23 10:24:59 start vlaa_gui gl_noskills_a_r task 136
+2026-12-23 10:25:04 done  vlaa_gui gl_noskills_a_r task 134: score=1.0 status=completed
+2026-12-23 10:25:09 start vlaa_gui gl_noskills_a_r task 156
+2026-12-23 10:26:14 done  vlaa_gui gl_noskills_a_r task 136: score=0.0 status=completed
+2026-12-23 10:26:19 start vlaa_gui gl_noskills_a_r task 168
+2026-12-23 10:27:39 done  vlaa_gui gl_noskills_a_r task 156: score=1.0 status=completed
+2026-12-23 10:27:44 start vlaa_gui gl_noskills_a_r task 169
+2026-12-23 10:35:44 done  vlaa_gui gl_noskills_a_r task 135: score=0.0 status=failed (exit 1)
+2026-12-23 10:35:49 start vlaa_gui gl_noskills_a_r task 170
+2026-12-23 10:36:59 done  vlaa_gui gl_noskills_a_r task 170: score=0.0 status=completed
+2026-12-23 10:37:04 start vlaa_gui gl_noskills_a_r task 171
+2026-12-23 10:38:04 done  vlaa_gui gl_noskills_a_r task 171: score=1.0 status=completed
+2026-12-23 10:38:09 start vlaa_gui gl_noskills_a_r task 172
+2026-12-23 10:42:24 done  vlaa_gui gl_noskills_a_r task 169: score=0.0 status=failed (exit 1)
+2026-12-23 10:42:29 start vlaa_gui gl_noskills_a_r task 173
+2026-12-23 10:42:49 done  vlaa_gui gl_noskills_a_r task 172: score=1.0 status=completed
+2026-12-23 10:42:54 start vlaa_gui gl_noskills_a_r task 174
+2026-12-23 10:44:34 done  vlaa_gui gl_noskills_a_r task 174: score=0.0 status=completed
+2026-12-23 10:44:39 start vlaa_gui gl_noskills_a_r task 175
+2026-12-23 10:44:59 done  vlaa_gui gl_noskills_a_r task 173: score=0.0 status=completed
+2026-12-23 10:45:04 start vlaa_gui gl_noskills_a_r task 176
+2026-12-23 10:46:34 done  vlaa_gui gl_noskills_a_r task 175: score=1.0 status=completed
+2026-12-23 10:46:39 start vlaa_gui gl_noskills_a_r task 177
+2026-12-23 10:49:14 done  vlaa_gui gl_noskills_a_r task 177: score=0.0 status=completed
+2026-12-23 10:49:19 start vlaa_gui gl_noskills_a_r task 178
+2026-12-23 10:50:39 done  vlaa_gui gl_noskills_a_r task 176: score=1.0 status=completed
+2026-12-23 10:50:44 start vlaa_gui gl_noskills_a_r task 179
+2026-12-23 10:52:29 done  vlaa_gui gl_noskills_a_r task 179: score=0.0 status=completed
+2026-12-23 10:56:29 done  vlaa_gui gl_noskills_a_r task 168: score=1.0 status=timeout
+2026-12-23 11:04:44 done  vlaa_gui gl_noskills_a_r task 178: score=0.0 status=completed
+2026-12-23 11:04:44 chunk end (window over, readers left)
+2026-12-23 11:13:41 started dockerd
+2026-12-23 11:13:41 chunk start (launch window 2100s) site gitlab
+2026-12-23 11:16:14 start vlaa_gui gl_noskills_a_r task 180
+2026-12-23 11:16:19 start vlaa_gui gl_noskills_a_r task 181
+2026-12-23 11:16:24 start vlaa_gui gl_noskills_a_r task 182
+2026-12-23 11:16:34 retry vlaa_gui gl_noskills_a_r task 180 (no_result, try 1)
+2026-12-23 11:16:34 retry vlaa_gui gl_noskills_a_r task 181 (no_result, try 1)
+2026-12-23 11:16:34 retry vlaa_gui gl_noskills_a_r task 182 (no_result, try 1)
+2026-12-23 11:16:39 start vlaa_gui gl_noskills_a_r task 182
+2026-12-23 11:16:44 start vlaa_gui gl_noskills_a_r task 181
+2026-12-23 11:16:49 start vlaa_gui gl_noskills_a_r task 180
+2026-12-23 11:16:54 retry vlaa_gui gl_noskills_a_r task 182 (no_result, try 2)
+2026-12-23 11:16:54 retry vlaa_gui gl_noskills_a_r task 181 (no_result, try 2)
+2026-12-23 11:16:54 retry vlaa_gui gl_noskills_a_r task 180 (no_result, try 2)
+2026-12-23 11:16:59 start vlaa_gui gl_noskills_a_r task 180
+2026-12-23 11:17:04 start vlaa_gui gl_noskills_a_r task 181
+2026-12-23 11:17:09 start vlaa_gui gl_noskills_a_r task 182
+2026-12-23 11:17:14 GAVE UP vlaa_gui gl_noskills_a_r task 180 (no_result)
+2026-12-23 11:21:59 chunk start (launch window 2100s) site gitlab
+2026-12-23 11:21:59 === vlaa_gui noskills pass a: start
+2026-12-23 11:21:59 resetting gitlab
+2026-12-23 11:22:40 reset ok
+2026-12-23 11:22:40 start vlaa_gui gl_noskills_a_r task 180
+2026-12-23 11:22:45 start vlaa_gui gl_noskills_a_r task 181
+2026-12-23 11:22:50 start vlaa_gui gl_noskills_a_r task 182
+2026-12-23 11:22:55 retry vlaa_gui gl_noskills_a_r task 181 (chrome_crash, try 1)
+2026-12-23 11:23:00 start vlaa_gui gl_noskills_a_r task 181
+2026-12-23 11:26:26 done  vlaa_gui gl_noskills_a_r task 181: score=1.0 status=completed
+2026-12-23 11:26:31 start vlaa_gui gl_noskills_a_r task 205
+2026-12-23 11:27:51 done  vlaa_gui gl_noskills_a_r task 205: score=1.0 status=completed
+2026-12-23 11:27:56 start vlaa_gui gl_noskills_a_r task 206
+2026-12-23 11:29:31 done  vlaa_gui gl_noskills_a_r task 206: score=1.0 status=completed
+2026-12-23 11:29:36 start vlaa_gui gl_noskills_a_r task 207
+2026-12-23 11:32:21 done  vlaa_gui gl_noskills_a_r task 207: score=1.0 status=completed
+2026-12-23 11:32:26 start vlaa_gui gl_noskills_a_r task 258
+2026-12-23 11:33:11 done  vlaa_gui gl_noskills_a_r task 258: score=1.0 status=completed
+2026-12-23 11:33:16 start vlaa_gui gl_noskills_a_r task 259
+2026-12-23 11:33:41 done  vlaa_gui gl_noskills_a_r task 180: score=0.0 status=completed
+2026-12-23 11:33:46 start vlaa_gui gl_noskills_a_r task 293
+2026-12-23 11:38:06 done  vlaa_gui gl_noskills_a_r task 293: score=0.0 status=completed
+2026-12-23 11:38:11 start vlaa_gui gl_noskills_a_r task 294
+2026-12-23 11:39:11 done  vlaa_gui gl_noskills_a_r task 294: score=0.0 status=completed
+2026-12-23 11:39:16 start vlaa_gui gl_noskills_a_r task 295
+2026-12-23 11:40:31 done  vlaa_gui gl_noskills_a_r task 295: score=0.0 status=completed
+2026-12-23 11:40:36 start vlaa_gui gl_noskills_a_r task 296
+2026-12-23 11:42:16 done  vlaa_gui gl_noskills_a_r task 296: score=0.0 status=completed
+2026-12-23 11:42:21 start vlaa_gui gl_noskills_a_r task 297
+2026-12-23 11:47:06 done  vlaa_gui gl_noskills_a_r task 297: score=0.0 status=completed
+2026-12-23 11:47:11 start vlaa_gui gl_noskills_a_r task 303
+2026-12-23 11:52:46 done  vlaa_gui gl_noskills_a_r task 303: score=1.0 status=completed
+2026-12-23 11:52:51 start vlaa_gui gl_noskills_a_r task 304
+2026-12-23 11:53:01 done  vlaa_gui gl_noskills_a_r task 182: score=0.0 status=timeout
+2026-12-23 11:53:06 start vlaa_gui gl_noskills_a_r task 305
+2026-12-23 11:53:11 done  vlaa_gui gl_noskills_a_r task 259: score=0.0 status=completed
+2026-12-23 11:53:16 start vlaa_gui gl_noskills_a_r task 306
+2026-12-23 11:56:06 done  vlaa_gui gl_noskills_a_r task 305: score=1.0 status=completed
+2026-12-23 11:56:11 start vlaa_gui gl_noskills_a_r task 307
+2026-12-23 11:56:41 done  vlaa_gui gl_noskills_a_r task 304: score=1.0 status=completed
+2026-12-23 11:56:46 start vlaa_gui gl_noskills_a_r task 308
+2026-12-23 11:58:31 done  vlaa_gui gl_noskills_a_r task 308: score=1.0 status=completed
+2026-12-23 12:02:31 done  vlaa_gui gl_noskills_a_r task 306: score=1.0 status=completed
+2026-12-23 12:26:16 done  vlaa_gui gl_noskills_a_r task 307: score=0.0 status=timeout
+2026-12-23 12:26:16 chunk end (window over, readers left)
+2026-12-23 12:27:05 chunk start (launch window 2100s) site gitlab
+2026-12-23 12:27:05 start vlaa_gui gl_noskills_a_r task 309
+2026-12-23 12:27:10 start vlaa_gui gl_noskills_a_r task 310
+2026-12-23 12:27:15 start vlaa_gui gl_noskills_a_r task 311
+2026-12-23 12:28:25 done  vlaa_gui gl_noskills_a_r task 310: score=1.0 status=completed
+2026-12-23 12:28:30 start vlaa_gui gl_noskills_a_r task 312
+2026-12-23 12:28:50 done  vlaa_gui gl_noskills_a_r task 311: score=1.0 status=completed
+2026-12-23 12:28:55 start vlaa_gui gl_noskills_a_r task 314
+2026-12-23 12:29:55 done  vlaa_gui gl_noskills_a_r task 314: score=1.0 status=completed
+2026-12-23 12:30:00 start vlaa_gui gl_noskills_a_r task 315
+2026-12-23 12:30:05 done  vlaa_gui gl_noskills_a_r task 309: score=1.0 status=completed
+2026-12-23 12:30:10 start vlaa_gui gl_noskills_a_r task 316
+2026-12-23 12:31:40 done  vlaa_gui gl_noskills_a_r task 316: score=1.0 status=completed
+2026-12-23 12:31:45 start vlaa_gui gl_noskills_a_r task 317
+2026-12-23 12:31:50 done  vlaa_gui gl_noskills_a_r task 315: score=1.0 status=completed
+2026-12-23 12:31:55 start vlaa_gui gl_noskills_a_r task 318
+2026-12-23 12:33:40 done  vlaa_gui gl_noskills_a_r task 318: score=1.0 status=completed
+2026-12-23 12:33:45 start vlaa_gui gl_noskills_a_r task 339
+2026-12-23 12:34:45 done  vlaa_gui gl_noskills_a_r task 317: score=1.0 status=completed
+2026-12-23 12:34:50 start vlaa_gui gl_noskills_a_r task 340
+2026-12-23 12:36:45 done  vlaa_gui gl_noskills_a_r task 339: score=0.0 status=completed
+2026-12-23 12:36:50 start vlaa_gui gl_noskills_a_r task 341
+2026-12-23 12:42:55 done  vlaa_gui gl_noskills_a_r task 340: score=1.0 status=completed
+2026-12-23 12:43:00 start vlaa_gui gl_noskills_a_r task 342
+2026-12-23 12:45:00 done  vlaa_gui gl_noskills_a_r task 341: score=0.0 status=completed
+2026-12-23 12:45:05 start vlaa_gui gl_noskills_a_r task 343
+2026-12-23 12:47:00 done  vlaa_gui gl_noskills_a_r task 343: score=1.0 status=completed
+2026-12-23 12:47:05 start vlaa_gui gl_noskills_a_r task 349
+2026-12-23 12:48:05 done  vlaa_gui gl_noskills_a_r task 312: score=1.0 status=completed
+2026-12-23 12:48:10 start vlaa_gui gl_noskills_a_r task 350
+2026-12-23 12:48:30 done  vlaa_gui gl_noskills_a_r task 349: score=1.0 status=completed
+2026-12-23 12:48:35 start vlaa_gui gl_noskills_a_r task 357
+2026-12-23 12:50:05 done  vlaa_gui gl_noskills_a_r task 357: score=1.0 status=completed
+2026-12-23 12:50:10 start vlaa_gui gl_noskills_a_r task 783
+2026-12-23 12:51:20 done  vlaa_gui gl_noskills_a_r task 342: score=0.0 status=completed
+2026-12-23 12:51:25 start vlaa_gui gl_noskills_a_r task 784
+2026-12-23 12:53:05 done  vlaa_gui gl_noskills_a_r task 350: score=1.0 status=completed
+2026-12-23 12:53:10 start vlaa_gui gl_noskills_a_r task 785
+2026-12-23 12:56:45 done  vlaa_gui gl_noskills_a_r task 785: score=1.0 status=completed
+2026-12-23 12:56:50 start vlaa_gui gl_noskills_a_r task 786
+2026-12-23 12:58:00 done  vlaa_gui gl_noskills_a_r task 786: score=0.0 status=completed
+2026-12-23 12:58:05 start vlaa_gui gl_noskills_a_r task 787
+2026-12-23 13:00:45 done  vlaa_gui gl_noskills_a_r task 787: score=1.0 status=completed
+2026-12-23 13:00:50 start vlaa_gui gl_noskills_a_r task 788
+2026-12-23 13:03:05 done  vlaa_gui gl_noskills_a_r task 784: score=0.0 status=completed
+2026-12-23 13:17:55 done  vlaa_gui gl_noskills_a_r task 788: score=1.0 status=completed
+2026-12-23 13:20:15 done  vlaa_gui gl_noskills_a_r task 783: score=1.0 status=timeout
+2026-12-23 13:20:15 chunk end (window over, readers left)
+2026-12-23 13:21:04 chunk start (launch window 2100s) site gitlab
+2026-12-23 13:21:05 start vlaa_gui gl_noskills_a_r task 789
+2026-12-23 13:51:15 done  vlaa_gui gl_noskills_a_r task 789: score=1.0 status=timeout
+2026-12-23 13:51:15 start vlaa_gui gl_noskills_a_w task 389
+2026-12-23 13:52:56 done  vlaa_gui gl_noskills_a_w task 389: score=1.0 status=completed
+2026-12-23 13:52:56 start vlaa_gui gl_noskills_a_w task 390
+2026-12-23 13:54:41 done  vlaa_gui gl_noskills_a_w task 390: score=1.0 status=completed
+2026-12-23 13:54:41 start vlaa_gui gl_noskills_a_w task 391
+2026-12-23 13:56:27 done  vlaa_gui gl_noskills_a_w task 391: score=1.0 status=completed
+2026-12-23 13:56:27 chunk end (window over, writers left)
+2026-12-23 14:13:44 started dockerd
+2026-12-23 14:13:44 chunk start (launch window 2100s) site gitlab
+2026-12-23 14:14:29 start vlaa_gui gl_noskills_a_w task 392
+2026-12-23 14:17:15 done  vlaa_gui gl_noskills_a_w task 392: score=1.0 status=completed
+2026-12-23 14:17:15 start vlaa_gui gl_noskills_a_w task 393
+2026-12-23 14:19:58 done  vlaa_gui gl_noskills_a_w task 393: score=1.0 status=completed
+2026-12-23 14:19:58 start vlaa_gui gl_noskills_a_w task 394
+2026-12-23 14:23:08 done  vlaa_gui gl_noskills_a_w task 394: score=1.0 status=completed
+2026-12-23 14:23:08 start vlaa_gui gl_noskills_a_w task 395
+2026-12-23 14:26:12 done  vlaa_gui gl_noskills_a_w task 395: score=1.0 status=completed
+2026-12-23 14:26:12 start vlaa_gui gl_noskills_a_w task 396
+2026-12-23 14:28:16 done  vlaa_gui gl_noskills_a_w task 396: score=1.0 status=completed
+2026-12-23 14:28:16 start vlaa_gui gl_noskills_a_w task 397
+2026-12-23 14:30:26 done  vlaa_gui gl_noskills_a_w task 397: score=1.0 status=completed
+2026-12-23 14:30:26 start vlaa_gui gl_noskills_a_w task 398
+2026-12-23 14:56:08 done  vlaa_gui gl_noskills_a_w task 398: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-23 14:56:08 chunk end (window over, writers left)
+2026-12-23 15:13:41 started dockerd
+2026-12-23 15:13:41 chunk start (launch window 2100s) site gitlab
+2026-12-23 15:14:23 start vlaa_gui gl_noskills_a_w task 411
+2026-12-23 15:20:20 done  vlaa_gui gl_noskills_a_w task 411: score=1.0 status=completed
+2026-12-23 15:20:20 start vlaa_gui gl_noskills_a_w task 412
+2026-12-23 15:29:54 done  vlaa_gui gl_noskills_a_w task 412: score=1.0 status=completed
+2026-12-23 15:29:54 start vlaa_gui gl_noskills_a_w task 413
+2026-12-23 15:33:41 done  vlaa_gui gl_noskills_a_w task 413: score=1.0 status=completed
+2026-12-23 15:33:41 start vlaa_gui gl_noskills_a_w task 414
+2026-12-23 15:36:17 done  vlaa_gui gl_noskills_a_w task 414: score=0.0 status=completed
+2026-12-23 15:36:17 start vlaa_gui gl_noskills_a_w task 415
+2026-12-23 15:53:17 done  vlaa_gui gl_noskills_a_w task 415: score=1.0 status=failed (exit 1)
+2026-12-23 15:53:17 chunk end (window over, writers left)
+2026-12-23 16:13:47 started dockerd
+2026-12-23 16:13:47 chunk start (launch window 2100s) site gitlab
+2026-12-23 16:14:23 start vlaa_gui gl_noskills_a_w task 416
+2026-12-23 16:21:39 done  vlaa_gui gl_noskills_a_w task 416: score=1.0 status=completed
+2026-12-23 16:21:39 start vlaa_gui gl_noskills_a_w task 417
+2026-12-23 16:29:20 done  vlaa_gui gl_noskills_a_w task 417: score=0.0 status=completed
+2026-12-23 16:29:20 start vlaa_gui gl_noskills_a_w task 418
+2026-12-23 16:32:13 done  vlaa_gui gl_noskills_a_w task 418: score=1.0 status=completed
+2026-12-23 16:32:13 start vlaa_gui gl_noskills_a_w task 419
+2026-12-23 16:34:15 done  vlaa_gui gl_noskills_a_w task 419: score=1.0 status=completed
+2026-12-23 16:34:15 start vlaa_gui gl_noskills_a_w task 420
+2026-12-23 16:35:32 done  vlaa_gui gl_noskills_a_w task 420: score=1.0 status=completed
+2026-12-23 16:35:32 start vlaa_gui gl_noskills_a_w task 421
+2026-12-23 16:37:09 done  vlaa_gui gl_noskills_a_w task 421: score=0.0 status=completed
+2026-12-23 16:37:09 start vlaa_gui gl_noskills_a_w task 422
+2026-12-23 16:38:50 done  vlaa_gui gl_noskills_a_w task 422: score=1.0 status=completed
+2026-12-23 16:38:50 start vlaa_gui gl_noskills_a_w task 441
+2026-12-23 16:40:16 done  vlaa_gui gl_noskills_a_w task 441: score=0.0 status=completed
+2026-12-23 16:40:16 start vlaa_gui gl_noskills_a_w task 442
+2026-12-23 16:48:11 done  vlaa_gui gl_noskills_a_w task 442: score=0.0 status=completed
+2026-12-23 16:48:11 start vlaa_gui gl_noskills_a_w task 443
+2026-12-23 17:00:43 done  vlaa_gui gl_noskills_a_w task 443: score=0.0 status=completed
+2026-12-23 17:00:43 chunk end (window over, writers left)
+2026-12-23 17:13:43 started dockerd
+2026-12-23 17:13:43 chunk start (launch window 2100s) site gitlab
+2026-12-23 17:14:35 start vlaa_gui gl_noskills_a_w task 444
+2026-12-23 17:15:57 done  vlaa_gui gl_noskills_a_w task 444: score=0.0 status=completed
+2026-12-23 17:15:57 start vlaa_gui gl_noskills_a_w task 445
+2026-12-23 17:18:11 done  vlaa_gui gl_noskills_a_w task 445: score=0.0 status=completed
+2026-12-23 17:18:11 start vlaa_gui gl_noskills_a_w task 446
+2026-12-23 17:22:00 done  vlaa_gui gl_noskills_a_w task 446: score=1.0 status=completed
+2026-12-23 17:22:00 start vlaa_gui gl_noskills_a_w task 447
+2026-12-23 17:23:09 done  vlaa_gui gl_noskills_a_w task 447: score=1.0 status=completed
+2026-12-23 17:23:09 start vlaa_gui gl_noskills_a_w task 448
+2026-12-23 17:24:48 done  vlaa_gui gl_noskills_a_w task 448: score=1.0 status=completed
+2026-12-23 17:24:48 start vlaa_gui gl_noskills_a_w task 449
+2026-12-23 17:26:31 done  vlaa_gui gl_noskills_a_w task 449: score=1.0 status=completed
+2026-12-23 17:26:31 start vlaa_gui gl_noskills_a_w task 450
+2026-12-23 17:39:53 done  vlaa_gui gl_noskills_a_w task 450: score=1.0 status=completed
+2026-12-23 17:39:53 start vlaa_gui gl_noskills_a_w task 451
+2026-12-23 17:44:15 done  vlaa_gui gl_noskills_a_w task 451: score=1.0 status=completed
+2026-12-23 17:44:15 start vlaa_gui gl_noskills_a_w task 452
+2026-12-23 17:46:49 done  vlaa_gui gl_noskills_a_w task 452: score=1.0 status=completed
+2026-12-23 17:46:49 start vlaa_gui gl_noskills_a_w task 475
+2026-12-23 17:48:01 done  vlaa_gui gl_noskills_a_w task 475: score=1.0 status=completed
+2026-12-23 17:48:01 start vlaa_gui gl_noskills_a_w task 476
+2026-12-23 17:49:04 done  vlaa_gui gl_noskills_a_w task 476: score=1.0 status=completed
+2026-12-23 17:49:04 chunk end (window over, writers left)
+2026-12-23 18:13:52 started dockerd
+2026-12-23 18:13:52 chunk start (launch window 2100s) site gitlab
+2026-12-23 18:14:29 start vlaa_gui gl_noskills_a_w task 477
+2026-12-23 18:16:21 done  vlaa_gui gl_noskills_a_w task 477: score=1.0 status=completed
+2026-12-23 18:16:21 start vlaa_gui gl_noskills_a_w task 478
+2026-12-23 18:18:23 done  vlaa_gui gl_noskills_a_w task 478: score=1.0 status=completed
+2026-12-23 18:18:23 start vlaa_gui gl_noskills_a_w task 479
+2026-12-23 18:19:26 done  vlaa_gui gl_noskills_a_w task 479: score=1.0 status=completed
+2026-12-23 18:19:26 start vlaa_gui gl_noskills_a_w task 480
+2026-12-23 18:22:07 done  vlaa_gui gl_noskills_a_w task 480: score=1.0 status=completed
+2026-12-23 18:22:07 start vlaa_gui gl_noskills_a_w task 481
+2026-12-23 18:25:35 done  vlaa_gui gl_noskills_a_w task 481: score=1.0 status=completed
+2026-12-23 18:25:35 start vlaa_gui gl_noskills_a_w task 482
+2026-12-23 18:27:33 done  vlaa_gui gl_noskills_a_w task 482: score=1.0 status=completed
+2026-12-23 18:27:33 start vlaa_gui gl_noskills_a_w task 483
+2026-12-23 18:29:45 done  vlaa_gui gl_noskills_a_w task 483: score=1.0 status=completed
+2026-12-23 18:29:45 start vlaa_gui gl_noskills_a_w task 484
+2026-12-23 18:32:04 done  vlaa_gui gl_noskills_a_w task 484: score=1.0 status=completed
+2026-12-23 18:32:04 start vlaa_gui gl_noskills_a_w task 485
+2026-12-23 18:33:49 done  vlaa_gui gl_noskills_a_w task 485: score=1.0 status=completed
+2026-12-23 18:33:49 start vlaa_gui gl_noskills_a_w task 522
+2026-12-23 18:42:35 done  vlaa_gui gl_noskills_a_w task 522: score=1.0 status=completed
+2026-12-23 18:42:35 start vlaa_gui gl_noskills_a_w task 523
+2026-12-23 18:47:22 done  vlaa_gui gl_noskills_a_w task 523: score=1.0 status=completed
+2026-12-23 18:47:22 start vlaa_gui gl_noskills_a_w task 524
+2026-12-23 19:00:50 done  vlaa_gui gl_noskills_a_w task 524: score=1.0 status=completed
+2026-12-23 19:00:50 chunk end (window over, writers left)
+2026-12-23 19:13:42 started dockerd
+2026-12-23 19:13:42 chunk start (launch window 2100s) site gitlab
+2026-12-23 19:14:23 start vlaa_gui gl_noskills_a_w task 525
+2026-12-23 19:30:07 done  vlaa_gui gl_noskills_a_w task 525: score=1.0 status=failed (exit 1)
+2026-12-23 19:30:07 start vlaa_gui gl_noskills_a_w task 526
+2026-12-23 19:56:33 done  vlaa_gui gl_noskills_a_w task 526: score=1.0 status=failed (exit 1)
+2026-12-23 19:56:33 chunk end (window over, writers left)
+2026-12-23 20:13:52 started dockerd
+2026-12-23 20:13:52 chunk start (launch window 2100s) site gitlab
+2026-12-23 20:14:44 start vlaa_gui gl_noskills_a_w task 527
+2026-12-23 20:31:20 done  vlaa_gui gl_noskills_a_w task 527: score=1.0 status=completed
+2026-12-23 20:31:20 start vlaa_gui gl_noskills_a_w task 533
+2026-12-23 20:32:52 done  vlaa_gui gl_noskills_a_w task 533: score=1.0 status=completed
+2026-12-23 20:32:52 start vlaa_gui gl_noskills_a_w task 534
+2026-12-23 20:36:00 done  vlaa_gui gl_noskills_a_w task 534: score=1.0 status=completed
+2026-12-23 20:36:00 start vlaa_gui gl_noskills_a_w task 535
+2026-12-23 20:48:18 done  vlaa_gui gl_noskills_a_w task 535: score=1.0 status=completed
+2026-12-23 20:48:18 start vlaa_gui gl_noskills_a_w task 536
+2026-12-23 20:51:56 done  vlaa_gui gl_noskills_a_w task 536: score=1.0 status=completed
+2026-12-23 20:51:56 chunk end (window over, writers left)
+2026-12-23 21:13:40 started dockerd
+2026-12-23 21:13:40 chunk start (launch window 2100s) site gitlab
+2026-12-23 21:14:27 start vlaa_gui gl_noskills_a_w task 537
+2026-12-23 21:22:53 done  vlaa_gui gl_noskills_a_w task 537: score=1.0 status=completed
+2026-12-23 21:22:53 start vlaa_gui gl_noskills_a_w task 567
+2026-12-23 21:30:01 done  vlaa_gui gl_noskills_a_w task 567: score=1.0 status=completed
+2026-12-23 21:30:01 start vlaa_gui gl_noskills_a_w task 568
+2026-12-23 21:33:15 done  vlaa_gui gl_noskills_a_w task 568: score=1.0 status=completed
+2026-12-23 21:33:15 start vlaa_gui gl_noskills_a_w task 569
+2026-12-23 21:36:49 done  vlaa_gui gl_noskills_a_w task 569: score=0.0 status=completed
+2026-12-23 21:36:49 start vlaa_gui gl_noskills_a_w task 570
+2026-12-23 21:41:19 done  vlaa_gui gl_noskills_a_w task 570: score=1.0 status=completed
+2026-12-23 21:41:19 start vlaa_gui gl_noskills_a_w task 576
+2026-12-23 21:43:45 done  vlaa_gui gl_noskills_a_w task 576: score=1.0 status=completed
+2026-12-23 21:43:45 start vlaa_gui gl_noskills_a_w task 577
+2026-12-23 21:47:07 done  vlaa_gui gl_noskills_a_w task 577: score=1.0 status=completed
+2026-12-23 21:47:07 start vlaa_gui gl_noskills_a_w task 578
+2026-12-23 21:50:05 done  vlaa_gui gl_noskills_a_w task 578: score=1.0 status=completed
+2026-12-23 21:50:05 chunk end (window over, writers left)
+2026-12-23 22:13:49 started dockerd
+2026-12-23 22:13:49 chunk start (launch window 2100s) site gitlab
+2026-12-23 22:14:30 start vlaa_gui gl_noskills_a_w task 579
+2026-12-23 22:16:46 done  vlaa_gui gl_noskills_a_w task 579: score=1.0 status=completed
+2026-12-23 22:16:46 start vlaa_gui gl_noskills_a_w task 590
+2026-12-23 22:19:14 done  vlaa_gui gl_noskills_a_w task 590: score=0.0 status=completed
+2026-12-23 22:19:14 start vlaa_gui gl_noskills_a_w task 591
+2026-12-23 22:22:47 done  vlaa_gui gl_noskills_a_w task 591: score=0.0 status=completed
+2026-12-23 22:22:47 start vlaa_gui gl_noskills_a_w task 592
+2026-12-23 22:24:23 done  vlaa_gui gl_noskills_a_w task 592: score=0.0 status=completed
+2026-12-23 22:24:23 start vlaa_gui gl_noskills_a_w task 593
+2026-12-23 22:26:24 done  vlaa_gui gl_noskills_a_w task 593: score=1.0 status=completed
+2026-12-23 22:26:24 start vlaa_gui gl_noskills_a_w task 594
+2026-12-23 22:28:03 done  vlaa_gui gl_noskills_a_w task 594: score=1.0 status=completed
+2026-12-23 22:28:03 start vlaa_gui gl_noskills_a_w task 658
+2026-12-23 22:30:58 done  vlaa_gui gl_noskills_a_w task 658: score=0.0 status=completed
+2026-12-23 22:30:58 start vlaa_gui gl_noskills_a_w task 659
+2026-12-23 22:42:20 done  vlaa_gui gl_noskills_a_w task 659: score=0.0 status=completed
+2026-12-23 22:42:20 start vlaa_gui gl_noskills_a_w task 660
+2026-12-23 22:45:18 done  vlaa_gui gl_noskills_a_w task 660: score=0.0 status=completed
+2026-12-23 22:45:18 start vlaa_gui gl_noskills_a_w task 661
+2026-12-23 22:47:26 done  vlaa_gui gl_noskills_a_w task 661: score=0.0 status=completed
+2026-12-23 22:47:26 start vlaa_gui gl_noskills_a_w task 662
+2026-12-23 22:49:41 done  vlaa_gui gl_noskills_a_w task 662: score=1.0 status=completed
+2026-12-23 22:49:41 chunk end (window over, writers left)
+2026-12-23 23:13:53 started dockerd
+2026-12-23 23:13:53 chunk start (launch window 2100s) site gitlab
+2026-12-23 23:14:30 start vlaa_gui gl_noskills_a_w task 663
+2026-12-23 23:16:10 done  vlaa_gui gl_noskills_a_w task 663: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:16:10 start vlaa_gui gl_noskills_a_w task 664
+2026-12-23 23:17:49 done  vlaa_gui gl_noskills_a_w task 664: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:17:49 start vlaa_gui gl_noskills_a_w task 665
+2026-12-23 23:19:27 done  vlaa_gui gl_noskills_a_w task 665: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:19:27 start vlaa_gui gl_noskills_a_w task 666
+2026-12-23 23:21:06 done  vlaa_gui gl_noskills_a_w task 666: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:21:06 start vlaa_gui gl_noskills_a_w task 667
+2026-12-23 23:22:45 done  vlaa_gui gl_noskills_a_w task 667: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:22:45 STOP: 5 runs in a row could not reach the model
