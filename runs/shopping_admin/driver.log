@@ -1624,3 +1624,11 @@
 2026-12-23 22:44:05 start agent_s3 gl_noskills_a_w task 804
 2026-12-23 23:04:56 done  agent_s3 gl_noskills_a_w task 804: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:04:56 chunk end (window over, writers left)
+2026-12-23 23:18:31 manual: chunk skipped, OpenRouter returns 402 Insufficient credits (since task 804 at 23:04); waiting for user to top up
+2026-12-24 00:18:33 manual: chunk skipped, OpenRouter still 402 Insufficient credits
+2026-12-24 01:18:32 manual: chunk skipped, OpenRouter still 402 Insufficient credits
+2026-12-24 02:18:38 manual: chunk skipped, OpenRouter still 402 Insufficient credits
+2026-12-24 03:18:51 manual: OpenRouter answers 200 again; resuming chunks (804 kept as stopped-early 0.0 pending user decision)
+2026-12-24 03:19:04 started dockerd
+2026-12-24 03:19:04 chunk start (launch window 2100s) site gitlab
+2026-12-24 03:20:11 start agent_s3 gl_noskills_a_w task 805
