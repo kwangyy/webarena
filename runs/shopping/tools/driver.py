@@ -45,7 +45,6 @@ if os.path.exists(_CF):
 READERS = [int(x) for line in open(os.path.join(R, "shopping_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, "shopping_writers.txt")) if not line.startswith("#") for x in line.split()]
 MODEL_DOWN = "stopped early: no model call succeeded"
-FAILED_TRIES = "3"  # end a run as failed after this many steps in a row without a usable action
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-8"
 RUNNING = os.path.join(HOME, "state", "running.json")
@@ -190,7 +189,6 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     env, USAGE_LOGS[(agent, task, t)] = usage.run_env(agent, task, t)
-    env["SA_FAILED_TRIES"] = FAILED_TRIES  # usage_hook/failed_tries.py
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
                             cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=env)
 
