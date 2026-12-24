@@ -656,3 +656,4 @@
 2026-12-24 18:36:40 start os_symphony sh_noskills_b_r task 335
 2026-12-24 18:41:35 done  os_symphony sh_noskills_b_r task 333: score=1.0 status=completed
 2026-12-24 18:41:40 start os_symphony sh_noskills_b_r task 336
+2026-12-24 18:41:45 retry os_symphony sh_noskills_b_r task 336 (chrome_crash, try 1)
