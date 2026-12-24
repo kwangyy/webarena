@@ -3502,3 +3502,5 @@
 2026-12-24 12:05:32 start agent_s3 sa_skills_a_w task 503
 2026-12-24 12:22:07 done  agent_s3 sa_skills_a_w task 503: score=1.0 status=completed
 2026-12-24 12:22:07 start agent_s3 sa_skills_a_w task 504
+2026-12-24 12:38:43 done  agent_s3 sa_skills_a_w task 504: score=1.0 status=stopped at the step limit without done() or fail()
+2026-12-24 12:38:43 chunk end (window over, writers left)
