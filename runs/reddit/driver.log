@@ -293,3 +293,6 @@
 2026-12-24 07:14:30 done  os_symphony rd_noskills_b_r task 67: score=1.0 status=completed
 2026-12-24 07:18:00 done  os_symphony rd_noskills_b_r task 68: score=0.0 status=timeout
 2026-12-24 07:18:00 chunk end (window over, readers left)
+2026-12-24 07:38:47 started dockerd
+2026-12-24 07:38:47 chunk start (launch window 2100s)
+2026-12-24 07:38:58 start os_symphony rd_noskills_b_r task 726
