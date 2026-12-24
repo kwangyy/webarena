@@ -8,3 +8,4 @@
 - 653-657 (noskills a, all 0; Agent S3 a also all 0): the task says "broke after just three days of use" but the grader needs "(it) broke after three days of use", so copying the task's wording fails. 653, 654, 655, 657 had every other required item; 656 also mistyped the SKU (B0041MSF25 for B0041MSF2S). Benchmark flaw, no grading changed.
 - 24 Dec 13:42Z: the user wants only the no-skills passes; skills removed from combos.txt (none had run). Total is now 374 runs. Exit 10 after no-skills pass b is the end.
 - noskills b: 225 timed out with no answer and scored 1 (empty-answer credit). Check for more at the end.
+- noskills b: 313 also timed out with no answer and scored 1.
