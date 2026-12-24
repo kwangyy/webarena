@@ -402,3 +402,5 @@
 2026-12-24 10:21:58 note: rule '3 failed tries in a row' removed; it was on only for 586 and 587 and ended neither
 2026-12-24 10:22:22 chunk start (launch window 2100s)
 2026-12-24 10:22:22 start os_symphony sh_noskills_a_w task 588
+2026-12-24 10:29:29 done  os_symphony sh_noskills_a_w task 588: score=1.0 status=completed
+2026-12-24 10:29:29 start os_symphony sh_noskills_a_w task 589
