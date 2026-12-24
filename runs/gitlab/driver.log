@@ -369,3 +369,9 @@
 2026-12-24 13:44:48 start os_symphony gl_noskills_a_w task 668
 2026-12-24 14:13:43 done  os_symphony gl_noskills_a_w task 668: score=0.0 status=completed
 2026-12-24 14:13:43 chunk end (window over, writers left)
+2026-12-24 19:35:18 new machine: pass a goes on from a fresh site with its 31 writers left
+2026-12-24 19:57:21 chunk start (launch window 2100s) site gitlab
+2026-12-24 19:57:21 === os_symphony noskills pass a: start
+2026-12-24 19:57:21 resetting gitlab
+2026-12-24 19:58:05 reset ok
+2026-12-24 19:58:05 start os_symphony gl_noskills_a_w task 669
