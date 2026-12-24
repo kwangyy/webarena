@@ -634,3 +634,4 @@
 2026-12-24 18:24:20 start os_symphony sh_noskills_b_r task 324
 2026-12-24 18:24:25 start os_symphony sh_noskills_b_r task 325
 2026-12-24 18:24:30 start os_symphony sh_noskills_b_r task 326
+2026-12-24 18:24:35 retry os_symphony sh_noskills_b_r task 326 (chrome_crash, try 1)
