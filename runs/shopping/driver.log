@@ -771,3 +771,5 @@
 2026-12-24 20:59:07 start vlaa_gui sh_noskills_b_w task 508
 2026-12-24 21:29:15 done  vlaa_gui sh_noskills_b_w task 508: score=1.0 status=timeout
 2026-12-24 21:29:15 chunk end (window over, writers left)
+2026-12-24 21:30:37 chunk start (launch window 2100s)
+2026-12-24 21:30:37 start vlaa_gui sh_noskills_b_w task 509
