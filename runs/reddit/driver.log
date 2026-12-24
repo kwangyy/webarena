@@ -564,3 +564,5 @@
 2026-12-24 10:38:28 start agent_s3 rd_skills_a_w task 410
 2026-12-24 10:40:53 done  agent_s3 rd_skills_a_w task 410: score=1.0 status=completed
 2026-12-24 10:40:53 start agent_s3 rd_skills_a_w task 580
+2026-12-24 10:42:32 done  agent_s3 rd_skills_a_w task 580: score=1.0 status=completed
+2026-12-24 10:42:32 chunk end (window over, writers left)
