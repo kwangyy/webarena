@@ -1,0 +1,263 @@
+2026-12-23 10:20:32 chunk start (launch window 2100s)
+2026-12-23 10:20:32 === vlaa_gui noskills pass a: start
+2026-12-23 10:20:32 resetting reddit
+2026-12-23 10:20:42 reset ok
+2026-12-23 10:20:42 start vlaa_gui rd_noskills_a_r task 27
+2026-12-23 10:20:47 start vlaa_gui rd_noskills_a_r task 28
+2026-12-23 10:20:52 start vlaa_gui rd_noskills_a_r task 29
+2026-12-23 10:23:42 done  vlaa_gui rd_noskills_a_r task 27: score=1.0 status=completed
+2026-12-23 10:23:47 start vlaa_gui rd_noskills_a_r task 30
+2026-12-23 10:25:07 done  vlaa_gui rd_noskills_a_r task 28: score=0.0 status=completed
+2026-12-23 10:25:12 start vlaa_gui rd_noskills_a_r task 31
+2026-12-23 10:25:32 done  vlaa_gui rd_noskills_a_r task 30: score=1.0 status=completed
+2026-12-23 10:25:37 start vlaa_gui rd_noskills_a_r task 66
+2026-12-23 10:26:42 done  vlaa_gui rd_noskills_a_r task 31: score=1.0 status=completed
+2026-12-23 10:26:47 start vlaa_gui rd_noskills_a_r task 67
+2026-12-23 10:45:52 done  vlaa_gui rd_noskills_a_r task 29: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-23 10:45:57 start vlaa_gui rd_noskills_a_r task 68
+2026-12-23 10:52:02 done  vlaa_gui rd_noskills_a_r task 66: score=0.0 status=stopped at the step limit without done() or fail()
+2026-12-23 10:52:07 start vlaa_gui rd_noskills_a_r task 69
+2026-12-23 10:56:27 done  vlaa_gui rd_noskills_a_r task 69: score=1.0 status=completed
+2026-12-23 10:56:52 done  vlaa_gui rd_noskills_a_r task 67: score=0.0 status=timeout
+2026-12-23 11:05:42 done  vlaa_gui rd_noskills_a_r task 68: score=0.0 status=completed
+2026-12-23 11:05:42 chunk end (window over, readers left)
+2026-12-23 11:06:25 chunk start (launch window 2100s)
+2026-12-23 11:06:25 start vlaa_gui rd_noskills_a_r task 723
+2026-12-23 11:06:30 start vlaa_gui rd_noskills_a_r task 726
+2026-12-23 11:23:35 done  vlaa_gui rd_noskills_a_r task 726: score=1.0 status=completed
+2026-12-23 11:36:35 done  vlaa_gui rd_noskills_a_r task 723: score=1.0 status=timeout
+2026-12-23 11:36:35 start vlaa_gui rd_noskills_a_w task 399
+2026-12-23 11:37:37 done  vlaa_gui rd_noskills_a_w task 399: score=1.0 status=completed
+2026-12-23 11:37:37 start vlaa_gui rd_noskills_a_w task 400
+2026-12-23 11:38:40 done  vlaa_gui rd_noskills_a_w task 400: score=1.0 status=completed
+2026-12-23 11:38:40 start vlaa_gui rd_noskills_a_w task 401
+2026-12-23 11:39:45 done  vlaa_gui rd_noskills_a_w task 401: score=1.0 status=completed
+2026-12-23 11:39:45 start vlaa_gui rd_noskills_a_w task 402
+2026-12-23 11:41:03 done  vlaa_gui rd_noskills_a_w task 402: score=1.0 status=completed
+2026-12-23 11:41:03 start vlaa_gui rd_noskills_a_w task 403
+2026-12-23 11:42:04 done  vlaa_gui rd_noskills_a_w task 403: score=1.0 status=completed
+2026-12-23 11:42:04 chunk end (window over, writers left)
+2026-12-23 11:44:05 chunk start (launch window 2100s)
+2026-12-23 11:44:05 start vlaa_gui rd_noskills_a_w task 404
+2026-12-23 11:47:07 done  vlaa_gui rd_noskills_a_w task 404: score=1.0 status=completed
+2026-12-23 11:47:07 start vlaa_gui rd_noskills_a_w task 405
+2026-12-23 11:48:50 done  vlaa_gui rd_noskills_a_w task 405: score=1.0 status=completed
+2026-12-23 11:48:50 start vlaa_gui rd_noskills_a_w task 406
+2026-12-23 11:55:14 done  vlaa_gui rd_noskills_a_w task 406: score=1.0 status=completed
+2026-12-23 11:55:14 start vlaa_gui rd_noskills_a_w task 407
+2026-12-23 11:56:44 done  vlaa_gui rd_noskills_a_w task 407: score=0.0 status=completed
+2026-12-23 11:56:44 start vlaa_gui rd_noskills_a_w task 408
+2026-12-23 11:58:01 done  vlaa_gui rd_noskills_a_w task 408: score=0.0 status=completed
+2026-12-23 11:58:01 start vlaa_gui rd_noskills_a_w task 409
+2026-12-23 12:22:44 done  vlaa_gui rd_noskills_a_w task 409: score=1.0 status=completed
+2026-12-23 12:22:44 chunk end (window over, writers left)
+2026-12-23 12:44:11 started dockerd
+2026-12-23 12:44:11 chunk start (launch window 2100s)
+2026-12-23 12:44:36 start vlaa_gui rd_noskills_a_w task 410
+2026-12-23 13:00:44 done  vlaa_gui rd_noskills_a_w task 410: score=1.0 status=completed
+2026-12-23 13:00:44 start vlaa_gui rd_noskills_a_w task 580
+2026-12-23 13:12:09 done  vlaa_gui rd_noskills_a_w task 580: score=1.0 status=completed
+2026-12-23 13:12:09 start vlaa_gui rd_noskills_a_w task 581
+2026-12-23 13:17:30 done  vlaa_gui rd_noskills_a_w task 581: score=1.0 status=completed
+2026-12-23 13:17:30 start vlaa_gui rd_noskills_a_w task 582
+2026-12-23 13:21:07 done  vlaa_gui rd_noskills_a_w task 582: score=1.0 status=completed
+2026-12-23 13:21:07 chunk end (window over, writers left)
+2026-12-23 13:44:04 started dockerd
+2026-12-23 13:44:04 chunk start (launch window 2100s)
+2026-12-23 13:44:12 start vlaa_gui rd_noskills_a_w task 583
+2026-12-23 13:47:02 done  vlaa_gui rd_noskills_a_w task 583: score=1.0 status=completed
+2026-12-23 13:47:02 start vlaa_gui rd_noskills_a_w task 584
+2026-12-23 13:50:43 done  vlaa_gui rd_noskills_a_w task 584: score=0.0 status=completed
+2026-12-23 13:50:43 start vlaa_gui rd_noskills_a_w task 595
+2026-12-23 14:07:49 done  vlaa_gui rd_noskills_a_w task 595: score=0.0 status=completed
+2026-12-23 14:07:49 start vlaa_gui rd_noskills_a_w task 596
+2026-12-23 14:10:41 done  vlaa_gui rd_noskills_a_w task 596: score=1.0 status=completed
+2026-12-23 14:10:41 start vlaa_gui rd_noskills_a_w task 597
+2026-12-23 14:15:22 done  vlaa_gui rd_noskills_a_w task 597: score=1.0 status=completed
+2026-12-23 14:15:22 start vlaa_gui rd_noskills_a_w task 598
+2026-12-23 14:18:55 done  vlaa_gui rd_noskills_a_w task 598: score=1.0 status=completed
+2026-12-23 14:18:55 start vlaa_gui rd_noskills_a_w task 599
+2026-12-23 14:23:37 done  vlaa_gui rd_noskills_a_w task 599: score=1.0 status=completed
+2026-12-23 14:23:37 chunk end (window over, writers left)
+2026-12-23 14:44:08 started dockerd
+2026-12-23 14:44:08 chunk start (launch window 2100s)
+2026-12-23 14:44:16 start vlaa_gui rd_noskills_a_w task 600
+2026-12-23 14:45:29 done  vlaa_gui rd_noskills_a_w task 600: score=1.0 status=completed
+2026-12-23 14:45:29 start vlaa_gui rd_noskills_a_w task 601
+2026-12-23 14:49:36 done  vlaa_gui rd_noskills_a_w task 601: score=1.0 status=completed
+2026-12-23 14:49:36 start vlaa_gui rd_noskills_a_w task 602
+2026-12-23 14:50:33 done  vlaa_gui rd_noskills_a_w task 602: score=1.0 status=completed
+2026-12-23 14:50:33 start vlaa_gui rd_noskills_a_w task 603
+2026-12-23 14:52:57 done  vlaa_gui rd_noskills_a_w task 603: score=1.0 status=completed
+2026-12-23 14:52:57 start vlaa_gui rd_noskills_a_w task 604
+2026-12-23 14:55:55 done  vlaa_gui rd_noskills_a_w task 604: score=1.0 status=completed
+2026-12-23 14:55:55 start vlaa_gui rd_noskills_a_w task 605
+2026-12-23 14:56:40 done  vlaa_gui rd_noskills_a_w task 605: score=1.0 status=completed
+2026-12-23 14:56:40 start vlaa_gui rd_noskills_a_w task 606
+2026-12-23 15:00:05 done  vlaa_gui rd_noskills_a_w task 606: score=1.0 status=completed
+2026-12-23 15:00:05 start vlaa_gui rd_noskills_a_w task 607
+2026-12-23 15:01:25 done  vlaa_gui rd_noskills_a_w task 607: score=1.0 status=completed
+2026-12-23 15:01:25 start vlaa_gui rd_noskills_a_w task 608
+2026-12-23 15:07:26 done  vlaa_gui rd_noskills_a_w task 608: score=1.0 status=completed
+2026-12-23 15:07:26 start vlaa_gui rd_noskills_a_w task 609
+2026-12-23 15:08:50 done  vlaa_gui rd_noskills_a_w task 609: score=1.0 status=completed
+2026-12-23 15:08:50 start vlaa_gui rd_noskills_a_w task 610
+2026-12-23 15:10:12 done  vlaa_gui rd_noskills_a_w task 610: score=1.0 status=completed
+2026-12-23 15:10:12 start vlaa_gui rd_noskills_a_w task 611
+2026-12-23 15:11:23 done  vlaa_gui rd_noskills_a_w task 611: score=1.0 status=completed
+2026-12-23 15:11:23 start vlaa_gui rd_noskills_a_w task 612
+2026-12-23 15:12:53 done  vlaa_gui rd_noskills_a_w task 612: score=1.0 status=completed
+2026-12-23 15:12:53 start vlaa_gui rd_noskills_a_w task 613
+2026-12-23 15:14:35 done  vlaa_gui rd_noskills_a_w task 613: score=1.0 status=completed
+2026-12-23 15:14:35 start vlaa_gui rd_noskills_a_w task 614
+2026-12-23 15:16:24 done  vlaa_gui rd_noskills_a_w task 614: score=1.0 status=completed
+2026-12-23 15:16:24 start vlaa_gui rd_noskills_a_w task 615
+2026-12-23 15:26:16 done  vlaa_gui rd_noskills_a_w task 615: score=0.0 status=completed
+2026-12-23 15:26:16 chunk end (window over, writers left)
+2026-12-23 15:44:14 started dockerd
+2026-12-23 15:44:14 chunk start (launch window 2100s)
+2026-12-23 15:44:21 start vlaa_gui rd_noskills_a_w task 616
+2026-12-23 15:49:03 done  vlaa_gui rd_noskills_a_w task 616: score=1.0 status=completed
+2026-12-23 15:49:03 start vlaa_gui rd_noskills_a_w task 617
+2026-12-23 15:56:10 done  vlaa_gui rd_noskills_a_w task 617: score=0.0 status=completed
+2026-12-23 15:56:10 start vlaa_gui rd_noskills_a_w task 618
+2026-12-23 16:00:19 done  vlaa_gui rd_noskills_a_w task 618: score=0.0 status=completed
+2026-12-23 16:00:19 start vlaa_gui rd_noskills_a_w task 619
+2026-12-23 16:03:51 done  vlaa_gui rd_noskills_a_w task 619: score=0.0 status=completed
+2026-12-23 16:03:51 start vlaa_gui rd_noskills_a_w task 620
+2026-12-23 16:12:18 done  vlaa_gui rd_noskills_a_w task 620: score=1.0 status=completed
+2026-12-23 16:12:18 start vlaa_gui rd_noskills_a_w task 621
+2026-12-23 16:13:35 done  vlaa_gui rd_noskills_a_w task 621: score=1.0 status=completed
+2026-12-23 16:13:35 start vlaa_gui rd_noskills_a_w task 622
+2026-12-23 16:15:23 done  vlaa_gui rd_noskills_a_w task 622: score=1.0 status=completed
+2026-12-23 16:15:23 start vlaa_gui rd_noskills_a_w task 623
+2026-12-23 16:21:54 done  vlaa_gui rd_noskills_a_w task 623: score=1.0 status=completed
+2026-12-23 16:21:54 chunk end (window over, writers left)
+2026-12-23 16:44:10 started dockerd
+2026-12-23 16:44:10 chunk start (launch window 2100s)
+2026-12-23 16:44:18 start vlaa_gui rd_noskills_a_w task 624
+2026-12-23 16:46:15 done  vlaa_gui rd_noskills_a_w task 624: score=0.0 status=completed
+2026-12-23 16:46:15 start vlaa_gui rd_noskills_a_w task 625
+2026-12-23 17:00:58 done  vlaa_gui rd_noskills_a_w task 625: score=0.0 status=completed
+2026-12-23 17:00:58 start vlaa_gui rd_noskills_a_w task 626
+2026-12-23 17:02:49 done  vlaa_gui rd_noskills_a_w task 626: score=0.0 status=completed
+2026-12-23 17:02:49 start vlaa_gui rd_noskills_a_w task 627
+2026-12-23 17:04:25 done  vlaa_gui rd_noskills_a_w task 627: score=0.0 status=completed
+2026-12-23 17:04:25 start vlaa_gui rd_noskills_a_w task 628
+2026-12-23 17:05:59 done  vlaa_gui rd_noskills_a_w task 628: score=1.0 status=completed
+2026-12-23 17:05:59 start vlaa_gui rd_noskills_a_w task 629
+2026-12-23 17:17:36 done  vlaa_gui rd_noskills_a_w task 629: score=1.0 status=completed
+2026-12-23 17:17:36 start vlaa_gui rd_noskills_a_w task 630
+2026-12-23 17:20:14 done  vlaa_gui rd_noskills_a_w task 630: score=1.0 status=completed
+2026-12-23 17:20:14 chunk end (window over, writers left)
+2026-12-23 17:44:11 started dockerd
+2026-12-23 17:44:11 chunk start (launch window 2100s)
+2026-12-23 17:44:19 start vlaa_gui rd_noskills_a_w task 631
+2026-12-23 17:50:26 done  vlaa_gui rd_noskills_a_w task 631: score=1.0 status=completed
+2026-12-23 17:50:26 start vlaa_gui rd_noskills_a_w task 632
+2026-12-23 17:52:33 done  vlaa_gui rd_noskills_a_w task 632: score=1.0 status=completed
+2026-12-23 17:52:33 start vlaa_gui rd_noskills_a_w task 633
+2026-12-23 17:57:03 done  vlaa_gui rd_noskills_a_w task 633: score=1.0 status=completed
+2026-12-23 17:57:03 start vlaa_gui rd_noskills_a_w task 634
+2026-12-23 17:59:55 done  vlaa_gui rd_noskills_a_w task 634: score=1.0 status=completed
+2026-12-23 17:59:55 start vlaa_gui rd_noskills_a_w task 635
+2026-12-23 18:01:40 done  vlaa_gui rd_noskills_a_w task 635: score=1.0 status=completed
+2026-12-23 18:01:40 start vlaa_gui rd_noskills_a_w task 636
+2026-12-23 18:05:50 done  vlaa_gui rd_noskills_a_w task 636: score=1.0 status=completed
+2026-12-23 18:05:50 start vlaa_gui rd_noskills_a_w task 637
+2026-12-23 18:08:43 done  vlaa_gui rd_noskills_a_w task 637: score=1.0 status=completed
+2026-12-23 18:08:43 start vlaa_gui rd_noskills_a_w task 638
+2026-12-23 18:33:54 done  vlaa_gui rd_noskills_a_w task 638: score=1.0 status=completed
+2026-12-23 18:33:54 chunk end (window over, writers left)
+2026-12-23 18:44:05 started dockerd
+2026-12-23 18:44:05 chunk start (launch window 2100s)
+2026-12-23 18:44:12 start vlaa_gui rd_noskills_a_w task 639
+2026-12-23 18:49:45 done  vlaa_gui rd_noskills_a_w task 639: score=1.0 status=completed
+2026-12-23 18:49:45 start vlaa_gui rd_noskills_a_w task 640
+2026-12-23 18:51:11 done  vlaa_gui rd_noskills_a_w task 640: score=1.0 status=completed
+2026-12-23 18:51:11 start vlaa_gui rd_noskills_a_w task 641
+2026-12-23 18:52:19 done  vlaa_gui rd_noskills_a_w task 641: score=1.0 status=completed
+2026-12-23 18:52:19 start vlaa_gui rd_noskills_a_w task 642
+2026-12-23 18:53:20 done  vlaa_gui rd_noskills_a_w task 642: score=0.0 status=completed
+2026-12-23 18:53:20 start vlaa_gui rd_noskills_a_w task 643
+2026-12-23 18:56:54 done  vlaa_gui rd_noskills_a_w task 643: score=0.0 status=completed
+2026-12-23 18:56:54 start vlaa_gui rd_noskills_a_w task 644
+2026-12-23 19:11:17 done  vlaa_gui rd_noskills_a_w task 644: score=0.0 status=completed
+2026-12-23 19:11:17 start vlaa_gui rd_noskills_a_w task 645
+2026-12-23 19:12:53 done  vlaa_gui rd_noskills_a_w task 645: score=1.0 status=completed
+2026-12-23 19:12:53 start vlaa_gui rd_noskills_a_w task 646
+2026-12-23 19:15:03 done  vlaa_gui rd_noskills_a_w task 646: score=0.0 status=completed
+2026-12-23 19:15:03 start vlaa_gui rd_noskills_a_w task 647
+2026-12-23 19:19:11 done  vlaa_gui rd_noskills_a_w task 647: score=0.0 status=completed
+2026-12-23 19:19:11 chunk end (window over, writers left)
+2026-12-23 19:44:08 started dockerd
+2026-12-23 19:44:08 chunk start (launch window 2100s)
+2026-12-23 19:44:15 start vlaa_gui rd_noskills_a_w task 648
+2026-12-23 19:48:14 done  vlaa_gui rd_noskills_a_w task 648: score=1.0 status=completed
+2026-12-23 19:48:14 start vlaa_gui rd_noskills_a_w task 649
+2026-12-23 19:50:55 done  vlaa_gui rd_noskills_a_w task 649: score=1.0 status=completed
+2026-12-23 19:50:55 start vlaa_gui rd_noskills_a_w task 650
+2026-12-23 19:51:36 done  vlaa_gui rd_noskills_a_w task 650: score=1.0 status=completed
+2026-12-23 19:51:36 start vlaa_gui rd_noskills_a_w task 651
+2026-12-23 19:52:32 done  vlaa_gui rd_noskills_a_w task 651: score=1.0 status=completed
+2026-12-23 19:52:32 start vlaa_gui rd_noskills_a_w task 652
+2026-12-23 19:53:10 done  vlaa_gui rd_noskills_a_w task 652: score=1.0 status=completed
+2026-12-23 19:53:10 start vlaa_gui rd_noskills_a_w task 714
+2026-12-23 19:54:51 done  vlaa_gui rd_noskills_a_w task 714: score=1.0 status=completed
+2026-12-23 19:54:51 start vlaa_gui rd_noskills_a_w task 715
+2026-12-23 19:56:38 done  vlaa_gui rd_noskills_a_w task 715: score=0.0 status=completed
+2026-12-23 19:56:38 start vlaa_gui rd_noskills_a_w task 716
+2026-12-23 20:16:05 done  vlaa_gui rd_noskills_a_w task 716: score=1.0 status=completed
+2026-12-23 20:16:05 start vlaa_gui rd_noskills_a_w task 717
+2026-12-23 20:18:36 done  vlaa_gui rd_noskills_a_w task 717: score=1.0 status=completed
+2026-12-23 20:18:36 start vlaa_gui rd_noskills_a_w task 718
+2026-12-23 20:21:26 done  vlaa_gui rd_noskills_a_w task 718: score=1.0 status=completed
+2026-12-23 20:21:26 chunk end (window over, writers left)
+2026-12-23 20:44:07 started dockerd
+2026-12-23 20:44:07 chunk start (launch window 2100s)
+2026-12-23 20:44:14 start vlaa_gui rd_noskills_a_w task 719
+2026-12-23 20:47:16 done  vlaa_gui rd_noskills_a_w task 719: score=1.0 status=completed
+2026-12-23 20:47:16 start vlaa_gui rd_noskills_a_w task 720
+2026-12-23 20:53:24 done  vlaa_gui rd_noskills_a_w task 720: score=1.0 status=completed
+2026-12-23 20:53:24 start vlaa_gui rd_noskills_a_w task 721
+2026-12-23 21:03:14 done  vlaa_gui rd_noskills_a_w task 721: score=1.0 status=completed
+2026-12-23 21:03:14 start vlaa_gui rd_noskills_a_w task 722
+2026-12-23 21:07:21 done  vlaa_gui rd_noskills_a_w task 722: score=1.0 status=completed
+2026-12-23 21:07:21 start vlaa_gui rd_noskills_a_w task 724
+2026-12-23 21:38:01 done  vlaa_gui rd_noskills_a_w task 724: score=0.0 status=timeout
+2026-12-23 21:38:01 chunk end (window over, writers left)
+2026-12-23 21:44:05 started dockerd
+2026-12-23 21:44:05 chunk start (launch window 2100s)
+2026-12-23 21:44:13 start vlaa_gui rd_noskills_a_w task 725
+2026-12-23 21:47:51 done  vlaa_gui rd_noskills_a_w task 725: score=1.0 status=completed
+2026-12-23 21:47:51 start vlaa_gui rd_noskills_a_w task 727
+2026-12-23 22:17:59 done  vlaa_gui rd_noskills_a_w task 727: score=1.0 status=timeout
+2026-12-23 22:17:59 start vlaa_gui rd_noskills_a_w task 728
+2026-12-23 22:28:32 done  vlaa_gui rd_noskills_a_w task 728: score=1.0 status=completed
+2026-12-23 22:28:32 chunk end (window over, writers left)
+2026-12-23 22:44:11 started dockerd
+2026-12-23 22:44:11 chunk start (launch window 2100s)
+2026-12-23 22:44:18 start vlaa_gui rd_noskills_a_w task 729
+2026-12-23 22:53:46 done  vlaa_gui rd_noskills_a_w task 729: score=1.0 status=completed
+2026-12-23 22:53:46 start vlaa_gui rd_noskills_a_w task 730
+2026-12-23 22:58:16 done  vlaa_gui rd_noskills_a_w task 730: score=0.0 status=failed (exit 1)
+2026-12-23 22:58:16 start vlaa_gui rd_noskills_a_w task 731
+2026-12-23 23:00:21 done  vlaa_gui rd_noskills_a_w task 731: score=1.0 status=completed
+2026-12-23 23:00:21 start vlaa_gui rd_noskills_a_w task 732
+2026-12-23 23:05:23 done  vlaa_gui rd_noskills_a_w task 732: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:05:23 start vlaa_gui rd_noskills_a_w task 733
+2026-12-23 23:07:09 done  vlaa_gui rd_noskills_a_w task 733: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:07:09 start vlaa_gui rd_noskills_a_w task 734
+2026-12-23 23:08:51 done  vlaa_gui rd_noskills_a_w task 734: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:08:51 start vlaa_gui rd_noskills_a_w task 735
+2026-12-23 23:10:35 done  vlaa_gui rd_noskills_a_w task 735: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:10:35 === vlaa_gui noskills pass a: done
+2026-12-23 23:10:35 === vlaa_gui noskills pass b: start
+2026-12-23 23:10:35 resetting reddit
+2026-12-23 23:10:59 reset ok
+2026-12-23 23:10:59 start vlaa_gui rd_noskills_b_r task 27
+2026-12-23 23:11:04 start vlaa_gui rd_noskills_b_r task 28
+2026-12-23 23:11:09 start vlaa_gui rd_noskills_b_r task 29
+2026-12-23 23:12:44 done  vlaa_gui rd_noskills_b_r task 27: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:12:44 done  vlaa_gui rd_noskills_b_r task 28: score=0.0 status=stopped early: no model call succeeded
+2026-12-23 23:12:49 STOP: 5 runs in a row could not reach the model
