@@ -763,3 +763,6 @@
 2026-12-24 12:34:10 start agent_s3 sh_noskills_b_w task 509
 2026-12-24 13:04:24 done  agent_s3 sh_noskills_b_w task 509: score=0.0 status=timeout
 2026-12-24 13:04:24 start agent_s3 sh_noskills_b_w task 510
+2026-12-24 13:28:57 user: only no-skills passes; agent_s3:skills taken off the queue
+2026-12-24 13:34:33 done  agent_s3 sh_noskills_b_w task 510: score=0.0 status=timeout
+2026-12-24 13:34:33 chunk end (window over, writers left)
