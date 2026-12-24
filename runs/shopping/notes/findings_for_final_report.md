@@ -9,3 +9,4 @@
 - 24 Dec 13:42Z: the user wants only the no-skills passes; skills removed from combos.txt (none had run). Total is now 374 runs. Exit 10 after no-skills pass b is the end.
 - noskills b: 225 timed out with no answer and scored 1 (empty-answer credit). Check for more at the end.
 - noskills b: 313 also timed out with no answer and scored 1.
+- noskills b: 368 again timed out with no answer and scored 1 (as in pass a).
