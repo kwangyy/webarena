@@ -687,3 +687,4 @@
 2026-12-24 13:37:43 start agent_s3 rd_skills_a_w task 646
 2026-12-24 13:39:57 done  agent_s3 rd_skills_a_w task 646: score=0.0 status=completed
 2026-12-24 13:39:57 chunk end (window over, writers left)
+2026-12-24 13:43:49 skills passes removed from the queue at the user's request (no-skills only); skills pass a stopped at 80 of 106 runs, results kept; no no-skills runs left, hourly task paused
