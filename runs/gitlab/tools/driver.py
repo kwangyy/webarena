@@ -25,6 +25,8 @@ import subprocess
 import sys
 import time
 
+import usage_log
+
 REPO = os.path.expanduser("~/webarena")
 R = os.path.join(REPO, "results", "other_agents")
 HOME = "/root/gl_os_driver"
@@ -210,11 +212,14 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT,
+                            env=usage_log.run_env(agent, task, t))
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    if has_result(agent, task, t):  # before unclaim, which publishes
+        usage_log.add_to_result(agent, task, t, os.path.join(tdir(agent, task, t), "result.json"))
     unclaim(agent, task, t)
     if has_result(agent, task, t):
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
