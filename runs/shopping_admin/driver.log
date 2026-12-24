@@ -2006,3 +2006,5 @@
 2026-12-24 19:47:32 start agent_s3 gl_noskills_b_w task 736
 2026-12-24 19:52:17 done  agent_s3 gl_noskills_b_w task 736: score=0.0 status=completed
 2026-12-24 19:52:17 start agent_s3 gl_noskills_b_w task 742
+2026-12-24 19:54:25 done  agent_s3 gl_noskills_b_w task 742: score=1.0 status=completed
+2026-12-24 19:54:25 chunk end (window over, writers left)
