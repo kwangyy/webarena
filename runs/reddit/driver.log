@@ -309,3 +309,5 @@
 2026-12-24 09:39:54 site reset by hand after the capped usage test; pass b continues from writer 403, with the 3-failed-tries rule
 2026-12-24 09:40:13 chunk start (launch window 2100s)
 2026-12-24 09:40:13 start os_symphony rd_noskills_b_w task 403
+2026-12-24 09:41:34 done  os_symphony rd_noskills_b_w task 403: score=1.0 status=completed
+2026-12-24 09:41:34 start os_symphony rd_noskills_b_w task 404
