@@ -690,3 +690,4 @@
 2026-12-24 15:44:32 start vlaa_gui sh_noskills_b_r task 376
 2026-12-24 15:53:12 done  vlaa_gui sh_noskills_b_r task 376: score=1.0 status=failed (exit 1)
 2026-12-24 15:53:17 start vlaa_gui sh_noskills_b_r task 384
+2026-12-24 15:59:22 done  vlaa_gui sh_noskills_b_r task 360: score=0.0 status=stopped at the step limit without done() or fail()
