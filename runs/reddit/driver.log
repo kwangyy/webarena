@@ -464,3 +464,15 @@
 2026-12-23 23:09:36 start agent_s3 rd_noskills_b_w task 728
 2026-12-23 23:10:50 done  agent_s3 rd_noskills_b_w task 728: score=0.0 status=stopped early: no model call succeeded
 2026-12-23 23:10:50 STOP: 5 runs in a row could not reach the model
+2026-12-24 05:15:17 started dockerd
+2026-12-24 05:15:37 usage test run (not part of any pass): agent_s3 task 27 tag usagetest
+2026-12-24 05:15:37 start agent_s3 usagetest task 27
+2026-12-24 05:22:55 usage test run (not part of any pass): agent_s3 task 723 tag usagetest
+2026-12-24 05:22:55 start agent_s3 usagetest task 723
+2026-12-24 05:43:42 started dockerd
+2026-12-24 05:43:49 low-reasoning test run (not part of any pass): agent_s3 task 723 tag usagelow
+2026-12-24 05:43:49 start agent_s3 usagelow task 723
+2026-12-24 06:25:51 resumed by the user (default reasoning): credit-error runs 722 724 725 727 728 (0 steps, HTTP 402) set aside for rerun; per-run usage logging on
+2026-12-24 06:26:16 started dockerd
+2026-12-24 06:26:16 chunk start (launch window 2100s)
+2026-12-24 06:26:22 start agent_s3 rd_noskills_b_w task 722
