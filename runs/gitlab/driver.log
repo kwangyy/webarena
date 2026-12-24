@@ -431,3 +431,5 @@
 2026-12-24 10:13:56 start vlaa_gui gl_noskills_a_w task 804
 2026-12-24 10:32:33 done  vlaa_gui gl_noskills_a_w task 804: score=0.0 status=failed (exit 1)
 2026-12-24 10:32:33 start vlaa_gui gl_noskills_a_w task 805
+2026-12-24 11:02:36 done  vlaa_gui gl_noskills_a_w task 805: score=0.0 status=timeout
+2026-12-24 11:02:36 chunk end (window over, writers left)
