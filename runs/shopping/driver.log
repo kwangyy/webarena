@@ -600,3 +600,5 @@
 2026-12-24 13:21:45 done  vlaa_gui sh_noskills_b_r task 280: score=0.0 status=timeout
 2026-12-24 13:33:35 done  vlaa_gui sh_noskills_b_r task 281: score=0.0 status=timeout
 2026-12-24 13:33:35 chunk end (window over, readers left)
+2026-12-24 13:34:53 chunk start (launch window 2100s)
+2026-12-24 13:34:53 start vlaa_gui sh_noskills_b_r task 282
