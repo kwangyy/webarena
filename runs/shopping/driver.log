@@ -719,3 +719,6 @@
 2026-12-24 17:20:29 done  vlaa_gui sh_noskills_b_r task 794: score=1.0 status=timeout
 2026-12-24 17:22:35 done  vlaa_gui sh_noskills_b_r task 797: score=1.0 status=failed (exit 1)
 2026-12-24 17:22:35 chunk end (window over, readers left)
+2026-12-24 17:28:50 started dockerd
+2026-12-24 17:28:50 chunk start (launch window 2100s)
+2026-12-24 17:29:00 start vlaa_gui sh_noskills_b_r task 798
