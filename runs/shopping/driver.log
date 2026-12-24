@@ -596,3 +596,5 @@
 2026-12-24 16:24:14 start os_symphony sh_noskills_b_r task 281
 2026-12-24 16:24:19 start os_symphony sh_noskills_b_r task 282
 2026-12-24 16:24:24 start os_symphony sh_noskills_b_r task 283
+2026-12-24 16:54:29 done  os_symphony sh_noskills_b_r task 281: score=0.0 status=timeout
+2026-12-24 16:54:29 done  os_symphony sh_noskills_b_r task 282: score=0.0 status=timeout
