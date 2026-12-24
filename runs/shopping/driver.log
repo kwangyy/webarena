@@ -626,3 +626,4 @@
 2026-12-24 14:31:50 start vlaa_gui sh_noskills_b_r task 319
 2026-12-24 14:35:20 done  vlaa_gui sh_noskills_b_r task 302: score=1.0 status=completed
 2026-12-24 14:35:25 start vlaa_gui sh_noskills_b_r task 320
+2026-12-24 14:40:15 done  vlaa_gui sh_noskills_b_r task 313: score=1.0 status=failed (exit 1)
