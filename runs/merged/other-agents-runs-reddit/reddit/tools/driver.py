@@ -178,6 +178,51 @@ def model_down_count(delta_status: str | None = None) -> int:
     return n
 
 
+USAGE = os.path.join(HOME, "usage")
+USAGE_HOOK = os.path.join(HOME, "usage_hook")
+
+
+def usage_log(agent: str, task: int, t: str) -> str:
+    return os.path.join(USAGE, agent, f"{task}_{t}.jsonl")
+
+
+def usage_env(agent: str, task: int, t: str) -> dict:
+    """The run's environment: usage_hook/sitecustomize.py logs each model call to the run's own file."""
+    p = usage_log(agent, task, t)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    if os.path.exists(p):  # an earlier try of this run
+        os.replace(p, f"{p}.{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}")
+    old = os.environ.get("PYTHONPATH")
+    return {**os.environ, "SA_USAGE_LOG": p, "PYTHONPATH": USAGE_HOOK + (os.pathsep + old if old else "")}
+
+
+def add_usage(agent: str, task: int, t: str) -> None:
+    """Add a "usage" block (calls, failed calls, tokens, cost; per agent:<model> / grader:<model>) to result.json."""
+    try:
+        rp = os.path.join(tdir(agent, task, t), "result.json")
+        d = json.load(open(rp))
+        lp = usage_log(agent, task, t)
+        rows = [json.loads(x) for x in open(lp)] if os.path.exists(lp) else []
+        grader = "openai/gpt-4.1"
+        tokens = ("prompt_tokens", "completion_tokens", "cached_tokens", "reasoning_tokens")
+
+        def total(rs: list) -> dict:
+            out = {"calls": len(rs), "failed_calls": sum(not x["ok"] for x in rs),
+                   "calls_without_cost": sum(x["ok"] and x.get("cost") is None for x in rs)}
+            out.update({k: sum(x.get(k) or 0 for x in rs) for k in tokens})
+            out["cost"] = round(sum(x.get("cost") or 0 for x in rs), 6)
+            return out
+
+        by: dict[str, list] = {}
+        for x in rows:
+            by.setdefault(("grader:" if x["model"] == grader else "agent:") + x["model"], []).append(x)
+        d["usage"] = {**total(rows), "by_model": {k: total(v) for k, v in sorted(by.items())}}
+        json.dump(d, open(rp + ".tmp", "w"), indent=2, ensure_ascii=False)
+        os.replace(rp + ".tmp", rp)
+    except Exception as e:  # noqa: BLE001 - usage logging must never stop the driver
+        log(f"usage block not written for {agent} {t} task {task}: {e!r}")
+
+
 def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log_dir = os.path.join(R, agent, f"_parallel_logs_{t}")
     os.makedirs(log_dir, exist_ok=True)
@@ -185,11 +230,13 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=usage_env(agent, task, t))
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    if has_result(agent, task, t):
+        add_usage(agent, task, t)  # before the publish that unclaim starts
     unclaim(agent, task, t)
     if has_result(agent, task, t):
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
