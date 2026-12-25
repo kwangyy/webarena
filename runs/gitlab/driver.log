@@ -843,3 +843,5 @@
 2026-12-25 03:21:53 start vlaa_gui gl_noskills_b_w task 803
 2026-12-25 03:24:22 done  vlaa_gui gl_noskills_b_w task 803: score=1.0 status=completed
 2026-12-25 03:24:22 start vlaa_gui gl_noskills_b_w task 804
+2026-12-25 03:54:34 done  vlaa_gui gl_noskills_b_w task 804: score=0.0 status=timeout
+2026-12-25 03:54:34 chunk end (window over, writers left)
