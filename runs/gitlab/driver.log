@@ -880,3 +880,5 @@
 2026-12-25 08:58:41 start os_symphony gl_noskills_b_w task 525
 2026-12-25 09:28:49 done  os_symphony gl_noskills_b_w task 525: score=1.0 status=timeout
 2026-12-25 09:28:49 chunk end (window over, writers left)
+2026-12-25 09:28:53 chunk start (launch window 2100s) site gitlab
+2026-12-25 09:28:53 start os_symphony gl_noskills_b_w task 526
