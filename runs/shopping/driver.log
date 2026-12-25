@@ -847,3 +847,10 @@
 2026-12-24 15:50:20 done  agent_s3 sh_noskills_b_w task 693: score=1.0 status=completed
 2026-12-24 15:50:20 === agent_s3 noskills pass b: done
 2026-12-24 15:50:20 ALL DONE
+2026-12-25 06:49:14 user: rerun 794 of pass b without the failed-tries rule, from a freshly reset site
+2026-12-25 06:49:23 started dockerd
+2026-12-25 06:49:23 chunk start (launch window 2100s)
+2026-12-25 06:49:33 === agent_s3 noskills pass b: start
+2026-12-25 06:49:33 resetting shopping
+2026-12-25 06:50:38 reset ok
+2026-12-25 06:50:38 start agent_s3 sh_noskills_b_r task 794
