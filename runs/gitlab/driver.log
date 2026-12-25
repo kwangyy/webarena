@@ -701,3 +701,6 @@
 2026-12-25 09:29:09 start os_symphony gl_noskills_b_w task 484
 2026-12-25 09:31:34 done  os_symphony gl_noskills_b_w task 484: score=1.0 status=completed
 2026-12-25 09:31:34 start os_symphony gl_noskills_b_w task 485
+2026-12-25 09:33:47 done  os_symphony gl_noskills_b_w task 485: score=1.0 status=completed
+2026-12-25 09:33:47 === os_symphony noskills pass b: done
+2026-12-25 09:33:47 ALL DONE
