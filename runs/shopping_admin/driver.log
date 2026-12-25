@@ -2135,3 +2135,5 @@
 2026-12-25 11:22:07 start os_symphony gl_noskills_b_w task 805
 2026-12-25 11:52:12 done  os_symphony gl_noskills_b_w task 805: score=0.0 status=timeout
 2026-12-25 11:52:12 start os_symphony gl_noskills_b_w task 806
+2026-12-25 12:22:18 done  os_symphony gl_noskills_b_w task 806: score=0.0 status=timeout
+2026-12-25 12:22:18 chunk end (window over, writers left)
