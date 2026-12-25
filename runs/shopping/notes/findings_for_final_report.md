@@ -11,3 +11,5 @@
 - noskills b: 313 also timed out with no answer and scored 1.
 - noskills b: 368 again timed out with no answer and scored 1 (as in pass a).
 - noskills b empty-answer credits so far: 225, 313, 368, 792, 793, 795 (all timeouts with no answer, scored 1).
+- noskills b writers 509, 510: timeouts in both passes. 438: timeout in b, 1 in a. 508: 1 in b (1599 s), timeout in a.
+- noskills b: 516, 517 = 1 (positions 9 and 10 in Emma's wishlist); 518-520 = 0 with the product added, at positions 11-13, so on page 2. Confirms the 10-per-page cause. 521 and 528 = 0 in both passes; b answers not read yet.
