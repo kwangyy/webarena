@@ -954,3 +954,5 @@
 2026-12-25 14:07:31 start os_symphony gl_noskills_b_w task 667
 2026-12-25 14:23:17 done  os_symphony gl_noskills_b_w task 667: score=1.0 status=completed
 2026-12-25 14:23:17 start os_symphony gl_noskills_b_w task 668
+2026-12-25 14:51:41 done  os_symphony gl_noskills_b_w task 668: score=0.0 status=completed
+2026-12-25 14:51:41 chunk end (window over, writers left)
