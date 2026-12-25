@@ -59,6 +59,9 @@ elif SITE != "shopping_admin":
     COMBOS = []  # no combinations chosen for this site yet: run nothing
 READERS = [int(x) for line in open(os.path.join(R, f"{SITE}_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, f"{SITE}_writers.txt")) if not line.startswith("#") for x in line.split()]
+# User, 2026-12-25: split of GitLab os_symphony pass b; this machine runs writers 736-811 only.
+READERS = []
+WRITERS = [t for t in WRITERS if 736 <= t <= 811]
 MODEL_DOWN = "stopped early: no model call succeeded"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-2"
@@ -268,7 +271,7 @@ def main() -> None:
 
     for agent, setting in COMBOS:
         opts = ["--skills-dir", "jiuwen_skills"] if setting == "skills" else []
-        for p in ("a", "b"):
+        for p in ("b",):
             rt, wt = tag(setting, p, "r"), tag(setting, p, "w")
             if all(done(agent, t, rt) for t in READERS) and all(done(agent, t, wt) for t in WRITERS):
                 continue

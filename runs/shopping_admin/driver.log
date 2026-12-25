@@ -2074,3 +2074,10 @@
 2026-12-24 23:27:34 done  agent_s3 gl_noskills_b_w task 811: score=0.0 status=completed
 2026-12-24 23:27:34 === agent_s3 noskills pass b: done
 2026-12-24 23:27:34 ALL DONE
+2026-12-25 03:24:59 manual: MERGED other-agents-runs-2 (7849bf3a) into other-agents-runs -> da0e9a01 (user approved 03:23). ALL_RESULTS rows 3401 -> 3588 (gitlab agent_s3 173 replaced by 360). other-agents-runs-2 kept.
+2026-12-25 08:36:00 manual: SWITCH (user, relayed 08:32): os_symphony no-skills pass b, writers 736-811 (29) only; split with another machine. Backups state/*.bak_os_*.
+2026-12-25 08:36:00 chunk start (launch window 2100s) site gitlab
+2026-12-25 08:36:00 === os_symphony noskills pass b: start
+2026-12-25 08:36:00 resetting gitlab
+2026-12-25 08:37:21 reset ok
+2026-12-25 08:37:21 start os_symphony gl_noskills_b_w task 736
