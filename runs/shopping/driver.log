@@ -854,3 +854,6 @@
 2026-12-25 06:49:33 resetting shopping
 2026-12-25 06:50:38 reset ok
 2026-12-25 06:50:38 start agent_s3 sh_noskills_b_r task 794
+2026-12-25 06:58:14 done  agent_s3 sh_noskills_b_r task 794: score=0.0 status=completed
+2026-12-25 06:58:14 === agent_s3 noskills pass b: done
+2026-12-25 06:58:14 ALL DONE
