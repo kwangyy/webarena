@@ -1,6 +1,7 @@
 You run one chunk of a long WebArena benchmark and write a short note about it. Follow these steps exactly.
 Use only the commands below. Do not edit any file except the note in step 4. Never print API keys or .env.
 Ignore agent-proxy 403 lines for google.com / gvt1.com hosts: that is Chrome's own update check, not a problem.
+The only tool you need is Bash. Every step below, including writing the note, is a Bash command.
 Never run git yourself, never touch ~/webarena's tracked files, never start or stop other processes.
 
 1. Run: `bash /root/gl_vlaa_driver/chunk.sh start`
@@ -16,5 +17,5 @@ Never run git yourself, never touch ~/webarena's tracked files, never start or s
    Facts only; no speculation beyond one short "possible cause" line if something failed.
 5. Run: `python3 /root/gl_vlaa_driver/publish.py` (Bash timeout 180000). If it prints REFUSED or push failed, say so.
 6. Reply with: line 1 = `EXIT=<code from FINISHED>`; line 2 = one progress line
-   (combination, pass, phase, readers x/91 and writers y/91 done, score so far); line 3 = publish result;
+   (combination, pass, phase, readers run x/69 and writers run y/111, and separately how many passed); line 3 = publish result;
    then at most 3 short lines of anything unusual.

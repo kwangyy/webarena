@@ -2074,3 +2074,79 @@
 2026-12-24 23:27:34 done  agent_s3 gl_noskills_b_w task 811: score=0.0 status=completed
 2026-12-24 23:27:34 === agent_s3 noskills pass b: done
 2026-12-24 23:27:34 ALL DONE
+2026-12-25 03:24:59 manual: MERGED other-agents-runs-2 (7849bf3a) into other-agents-runs -> da0e9a01 (user approved 03:23). ALL_RESULTS rows 3401 -> 3588 (gitlab agent_s3 173 replaced by 360). other-agents-runs-2 kept.
+2026-12-25 08:36:00 manual: SWITCH (user, relayed 08:32): os_symphony no-skills pass b, writers 736-811 (29) only; split with another machine. Backups state/*.bak_os_*.
+2026-12-25 08:36:00 chunk start (launch window 2100s) site gitlab
+2026-12-25 08:36:00 === os_symphony noskills pass b: start
+2026-12-25 08:36:00 resetting gitlab
+2026-12-25 08:37:21 reset ok
+2026-12-25 08:37:21 start os_symphony gl_noskills_b_w task 736
+2026-12-25 08:51:32 done  os_symphony gl_noskills_b_w task 736: score=0.0 status=completed
+2026-12-25 08:51:32 start os_symphony gl_noskills_b_w task 742
+2026-12-25 08:56:21 done  os_symphony gl_noskills_b_w task 742: score=1.0 status=completed
+2026-12-25 08:56:21 start os_symphony gl_noskills_b_w task 743
+2026-12-25 09:03:50 done  os_symphony gl_noskills_b_w task 743: score=1.0 status=completed
+2026-12-25 09:03:50 start os_symphony gl_noskills_b_w task 744
+2026-12-25 09:07:15 done  os_symphony gl_noskills_b_w task 744: score=1.0 status=completed
+2026-12-25 09:07:15 start os_symphony gl_noskills_b_w task 745
+2026-12-25 09:28:08 done  os_symphony gl_noskills_b_w task 745: score=1.0 status=completed
+2026-12-25 09:28:08 chunk end (window over, writers left)
+2026-12-25 09:28:24 chunk start (launch window 2100s) site gitlab
+2026-12-25 09:28:24 start os_symphony gl_noskills_b_w task 746
+2026-12-25 09:35:13 done  os_symphony gl_noskills_b_w task 746: score=1.0 status=completed
+2026-12-25 09:35:13 start os_symphony gl_noskills_b_w task 747
+2026-12-25 09:39:35 done  os_symphony gl_noskills_b_w task 747: score=1.0 status=completed
+2026-12-25 09:39:35 start os_symphony gl_noskills_b_w task 748
+2026-12-25 09:47:16 done  os_symphony gl_noskills_b_w task 748: score=1.0 status=completed
+2026-12-25 09:47:16 start os_symphony gl_noskills_b_w task 749
+2026-12-25 09:54:39 done  os_symphony gl_noskills_b_w task 749: score=1.0 status=completed
+2026-12-25 09:54:39 start os_symphony gl_noskills_b_w task 750
+2026-12-25 09:58:44 done  os_symphony gl_noskills_b_w task 750: score=1.0 status=completed
+2026-12-25 09:58:44 start os_symphony gl_noskills_b_w task 751
+2026-12-25 10:03:24 done  os_symphony gl_noskills_b_w task 751: score=1.0 status=completed
+2026-12-25 10:03:24 chunk end (window over, writers left)
+2026-12-25 10:03:42 chunk start (launch window 2100s) site gitlab
+2026-12-25 10:03:43 start os_symphony gl_noskills_b_w task 752
+2026-12-25 10:06:59 done  os_symphony gl_noskills_b_w task 752: score=1.0 status=completed
+2026-12-25 10:06:59 start os_symphony gl_noskills_b_w task 753
+2026-12-25 10:09:05 done  os_symphony gl_noskills_b_w task 753: score=1.0 status=completed
+2026-12-25 10:09:05 start os_symphony gl_noskills_b_w task 754
+2026-12-25 10:11:02 done  os_symphony gl_noskills_b_w task 754: score=1.0 status=completed
+2026-12-25 10:11:02 start os_symphony gl_noskills_b_w task 755
+2026-12-25 10:13:17 done  os_symphony gl_noskills_b_w task 755: score=1.0 status=completed
+2026-12-25 10:13:17 start os_symphony gl_noskills_b_w task 756
+2026-12-25 10:15:51 done  os_symphony gl_noskills_b_w task 756: score=1.0 status=completed
+2026-12-25 10:15:51 start os_symphony gl_noskills_b_w task 799
+2026-12-25 10:21:53 done  os_symphony gl_noskills_b_w task 799: score=1.0 status=completed
+2026-12-25 10:21:53 start os_symphony gl_noskills_b_w task 800
+2026-12-25 10:37:37 done  os_symphony gl_noskills_b_w task 800: score=1.0 status=completed
+2026-12-25 10:37:37 start os_symphony gl_noskills_b_w task 801
+2026-12-25 10:43:03 done  os_symphony gl_noskills_b_w task 801: score=1.0 status=completed
+2026-12-25 10:43:03 chunk end (window over, writers left)
+2026-12-25 10:43:19 chunk start (launch window 2100s) site gitlab
+2026-12-25 10:43:20 start os_symphony gl_noskills_b_w task 802
+2026-12-25 10:47:17 done  os_symphony gl_noskills_b_w task 802: score=1.0 status=completed
+2026-12-25 10:47:17 start os_symphony gl_noskills_b_w task 803
+2026-12-25 10:51:39 done  os_symphony gl_noskills_b_w task 803: score=1.0 status=completed
+2026-12-25 10:51:39 start os_symphony gl_noskills_b_w task 804
+2026-12-25 11:21:51 done  os_symphony gl_noskills_b_w task 804: score=0.0 status=timeout
+2026-12-25 11:21:51 chunk end (window over, writers left)
+2026-12-25 11:22:07 chunk start (launch window 2100s) site gitlab
+2026-12-25 11:22:07 start os_symphony gl_noskills_b_w task 805
+2026-12-25 11:52:12 done  os_symphony gl_noskills_b_w task 805: score=0.0 status=timeout
+2026-12-25 11:52:12 start os_symphony gl_noskills_b_w task 806
+2026-12-25 12:22:18 done  os_symphony gl_noskills_b_w task 806: score=0.0 status=timeout
+2026-12-25 12:22:18 chunk end (window over, writers left)
+2026-12-25 12:22:28 chunk start (launch window 2100s) site gitlab
+2026-12-25 12:22:28 start os_symphony gl_noskills_b_w task 807
+2026-12-25 12:30:02 done  os_symphony gl_noskills_b_w task 807: score=1.0 status=completed
+2026-12-25 12:30:02 start os_symphony gl_noskills_b_w task 808
+2026-12-25 12:33:09 done  os_symphony gl_noskills_b_w task 808: score=1.0 status=completed
+2026-12-25 12:33:09 start os_symphony gl_noskills_b_w task 809
+2026-12-25 12:37:19 done  os_symphony gl_noskills_b_w task 809: score=1.0 status=completed
+2026-12-25 12:37:19 start os_symphony gl_noskills_b_w task 810
+2026-12-25 12:53:36 done  os_symphony gl_noskills_b_w task 810: score=0.0 status=completed
+2026-12-25 12:53:36 start os_symphony gl_noskills_b_w task 811
+2026-12-25 12:59:20 done  os_symphony gl_noskills_b_w task 811: score=1.0 status=completed
+2026-12-25 12:59:20 === os_symphony noskills pass b: done
+2026-12-25 12:59:20 ALL DONE

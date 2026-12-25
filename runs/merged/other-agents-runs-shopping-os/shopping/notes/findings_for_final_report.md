@@ -1,0 +1,18 @@
+# Findings to include in the final report
+- 516-520 (noskills a) scored 0 although the product WAS added (rows in wishlist_item). Emma's wishlist shows 10 items per page, oldest first, and the grader reads page 1 only. Earlier writers (465-469, 512-515) plus one item added by a reader (SEPHORA brush, 23 Dec 12:53Z) had filled page 1. Agent S3 noskills a: 516 scored 1, 517-520 scored 0. No grading changed.
+- 528-531: grader wants the literal text "it broke after three days of use"; agent paraphrased it (read for 528, 529, 531). 529 also used the wrong order.
+- 521: footer form subscribed emma.lopez@example.com as a guest (customer_id 0), so the account's General Subscription box stays unticked. Agent S3 also 0.
+- Empty-answer credit (noskills a): 368, 792, 793 timed out with no answer and scored 1 (confirmed). Without them pass a is 94/187, readers 63/130 (all three are readers).
+- 510 rerun after the credit error; usage logged from that rerun onward.
+- Rule "3 failed tries in a row" was on only for writers 586 and 587 (noskills a) and ended neither run; removed 24 Dec 10:22Z on the user's word. Agents run as published.
+- 653-657 (noskills a, all 0; Agent S3 a also all 0): the task says "broke after just three days of use" but the grader needs "(it) broke after three days of use", so copying the task's wording fails. 653, 654, 655, 657 had every other required item; 656 also mistyped the SKU (B0041MSF25 for B0041MSF2S). Benchmark flaw, no grading changed.
+- 24 Dec 13:42Z: the user wants only the no-skills passes; skills removed from combos.txt (none had run). Total is now 374 runs. Exit 10 after no-skills pass b is the end.
+- noskills b: 225 timed out with no answer and scored 1 (empty-answer credit). Check for more at the end.
+- noskills b: 313 also timed out with no answer and scored 1.
+- noskills b: 368 again timed out with no answer and scored 1 (as in pass a).
+- noskills b empty-answer credits so far: 225, 313, 368, 792, 793, 795 (all timeouts with no answer, scored 1).
+- noskills b writers 509, 510: timeouts in both passes. 438: timeout in b, 1 in a. 508: 1 in b (1599 s), timeout in a.
+- noskills b: 516, 517 = 1 (positions 9 and 10 in Emma's wishlist); 518-520 = 0 with the product added, at positions 11-13, so on page 2. Confirms the 10-per-page cause. 521 and 528 = 0 in both passes; b answers not read yet.
+- noskills b 528-531 = 0 again: agent wrote 'broke after only three days of use' (grader wants 'it broke after three days of use'). 528, 530, 531 had the right order id and amount; 529 again the wrong order (161, 56.35 instead of 148, 169.95). b 521 = 0: same guest-address newsletter subscription as in a.
+- noskills b: at 25 Dec 05:00Z (midnight store time) the shop's own daily job sales_clean_quotes deleted expired 2023 carts (quote_item 571 -> 21) between writers 585 and 586. Emma's active cart stayed; orders, wishlist, reviews unaffected. Normal site behaviour, not caused by the agent.
+- 653-657 = 0 in b as well. FINAL b: readers 63/130, writers 34/57, 97/187, 25 timeouts, cost 17.76.

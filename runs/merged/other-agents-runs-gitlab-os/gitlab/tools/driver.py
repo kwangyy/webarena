@@ -25,6 +25,8 @@ import subprocess
 import sys
 import time
 
+import usage_log
+
 REPO = os.path.expanduser("~/webarena")
 R = os.path.join(REPO, "results", "other_agents")
 HOME = "/root/gl_os_driver"
@@ -56,6 +58,15 @@ elif SITE != "shopping_admin":
     COMBOS = []  # no combinations chosen for this site yet: run nothing
 READERS = [int(x) for line in open(os.path.join(R, f"{SITE}_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, f"{SITE}_writers.txt")) if not line.startswith("#") for x in line.split()]
+# Work split (the user, 2026-12-25): writers_<pass>.txt, if present, holds the only writers of that pass to run here.
+def writers_here(p: str) -> list[int]:
+    f = os.path.join(HOME, f"writers_{p}.txt")
+    if not os.path.exists(f):
+        return WRITERS
+    keep = {int(x) for x in open(f).read().split()}
+    return [t for t in WRITERS if t in keep]
+
+
 MODEL_DOWN = "stopped early: no model call succeeded"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-5"
@@ -210,11 +221,14 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT,
+                            env=usage_log.run_env(agent, task, t))
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    if has_result(agent, task, t):  # before unclaim, which publishes
+        usage_log.add_to_result(agent, task, t, os.path.join(tdir(agent, task, t), "result.json"))
     unclaim(agent, task, t)
     if has_result(agent, task, t):
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
@@ -259,14 +273,15 @@ def main() -> None:
         opts = ["--skills-dir", "jiuwen_skills"] if setting == "skills" else []
         for p in ("a", "b"):
             rt, wt = tag(setting, p, "r"), tag(setting, p, "w")
-            if all(done(agent, t, rt) for t in READERS) and all(done(agent, t, wt) for t in WRITERS):
+            W = writers_here(p)
+            if all(done(agent, t, rt) for t in READERS) and all(done(agent, t, wt) for t in W):
                 continue
             if time.time() >= deadline:
                 log("chunk end (window over)")
                 return
             marker = os.path.join(STATE, f"{S['state']}reset_{agent}_{setting}_{p}")
             # A writer cut off without a result (not a startup crash) means the site is half-changed.
-            dirty = [t for t in WRITERS if os.path.isdir(tdir(agent, t, wt)) and not has_result(agent, t, wt)
+            dirty = [t for t in W if os.path.isdir(tdir(agent, t, wt)) and not has_result(agent, t, wt)
                      and not chrome_crash(agent, t, wt)]
             if dirty:
                 ok = os.path.join(STATE, f"{S['state']}redo_ok_{agent}_{setting}_{p}")
@@ -276,14 +291,14 @@ def main() -> None:
                     sys.exit(6)
                 os.remove(ok)
                 log(f"writer(s) {dirty} cut off in {agent} {setting} pass {p}: redo this pass's writers from a reset")
-                for t in WRITERS:
+                for t in W:
                     set_aside(agent, t, wt, "pass_redo")
                     g = os.path.join(STATE, f"gaveup_{agent}_{t}_{wt}")
                     if os.path.exists(g):
                         os.remove(g)
                 if os.path.exists(marker):
                     os.remove(marker)
-            for t in WRITERS:  # startup crashes only: safe to rerun
+            for t in W:  # startup crashes only: safe to rerun
                 if os.path.isdir(tdir(agent, t, wt)) and not has_result(agent, t, wt):
                     set_aside(agent, t, wt, "chrome_crash")
             for t in READERS:
@@ -325,7 +340,7 @@ def main() -> None:
 
             # Writers, one at a time.
             tries = {}
-            todo = [t for t in WRITERS if not done(agent, t, wt)]
+            todo = [t for t in W if not done(agent, t, wt)]
             while todo and time.time() < deadline:
                 t = todo.pop(0)
                 proc = launch(agent, t, wt, opts)
@@ -336,7 +351,7 @@ def main() -> None:
                     open(os.path.join(STATE, "STOP"), "w").write("model down\n")
                     log("STOP: 5 runs in a row could not reach the model")
                     sys.exit(3)
-            if not all(done(agent, t, wt) for t in WRITERS):
+            if not all(done(agent, t, wt) for t in W):
                 log("chunk end (window over, writers left)")
                 return
             log(f"=== {agent} {setting} pass {p}: done")

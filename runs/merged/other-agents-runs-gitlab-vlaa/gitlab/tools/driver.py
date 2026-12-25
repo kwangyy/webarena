@@ -25,6 +25,8 @@ import subprocess
 import sys
 import time
 
+import usage  # per-run token and cost log (usage.py, usage_hook/)
+
 REPO = os.path.expanduser("~/webarena")
 R = os.path.join(REPO, "results", "other_agents")
 HOME = "/root/gl_vlaa_driver"
@@ -56,6 +58,8 @@ elif SITE != "shopping_admin":
     COMBOS = []  # no combinations chosen for this site yet: run nothing
 READERS = [int(x) for line in open(os.path.join(R, f"{SITE}_readers.txt")) if not line.startswith("#") for x in line.split()]
 WRITERS = [int(x) for line in open(os.path.join(R, f"{SITE}_writers.txt")) if not line.startswith("#") for x in line.split()]
+READERS = []
+WRITERS = [t for t in WRITERS if 522 <= t <= 670]
 MODEL_DOWN = "stopped early: no model call succeeded"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-6"
@@ -210,13 +214,17 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=usage.env(agent, task, t))
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
     unclaim(agent, task, t)
     if has_result(agent, task, t):
+        try:
+            usage.add_to_result(os.path.join(tdir(agent, task, t), "result.json"), agent, task, t)
+        except Exception as e:  # never let the usage log affect a run
+            log(f"usage summary failed for {agent} {t} task {task}: {e!r}")
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
         sc = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("score")
         log(f"done  {agent} {t} task {task}: score={sc} status={st}")
@@ -257,7 +265,7 @@ def main() -> None:
 
     for agent, setting in COMBOS:
         opts = ["--skills-dir", "jiuwen_skills"] if setting == "skills" else []
-        for p in ("a", "b"):
+        for p in ("b",):
             rt, wt = tag(setting, p, "r"), tag(setting, p, "w")
             if all(done(agent, t, rt) for t in READERS) and all(done(agent, t, wt) for t in WRITERS):
                 continue

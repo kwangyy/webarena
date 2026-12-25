@@ -1,30 +1,30 @@
 # All other_agents runs (merged)
 
-Built 2026-12-24 13:54 UTC from other-agents-runs and the 10 branches under runs/merged/. One row per run in ALL_RESULTS.jsonl (site and source_branch added; credit_error_402 marks 0-score runs from the OpenRouter 402 stop around 23:05-23:40 UTC 2026-12-23 (ended_by model_unavailable), which are not real results). Each site has 91 or fewer tasks per kind; shopping_admin is 91 readers + 91 writers per pass.
+Built 2026-12-25 15:29 UTC from other-agents-runs and the 10 branches under runs/merged/. One row per run in ALL_RESULTS.jsonl (site and source_branch added; credit_error_402 marks 0-score runs from the OpenRouter 402 stop around 23:05-23:40 UTC 2026-12-23 (ended_by model_unavailable), which are not real results). Each site has 91 or fewer tasks per kind; shopping_admin is 91 readers + 91 writers per pass.
 
-Updated 2026-12-24 20:10 UTC: only the other-agents-runs-reddit-vlaa rows (final state, 212 runs) were replaced. Rows from the other branches are still as of the build time above.
-
-Updated 2026-12-25 03:24 UTC: the other-agents-runs-2 gitlab rows (final state, 360 runs) were replaced; its runs/ re-copied under runs/merged/other-agents-runs-2/.
-
-Finished categories (no-skills passes done, merged at their final state): shopping_admin (cloud-1, all 3 agents, passes a and b), reddit agent_s3 (cloud-4), reddit vlaa_gui (cloud-10) and gitlab agent_s3 (cloud-2).
+Finished categories: all 10 machines have finished their no-skills passes, and every results branch is merged here at its final state (2026-12-25). GitLab os_symphony pass b is split across three branches: all readers and writers 389-485 from cloud-5 (other-agents-runs-gitlab-os), writers 522-670 from cloud-6 (other-agents-runs-gitlab-vlaa) and writers 736-811 from cloud-2 (other-agents-runs-2); each of its 180 tasks appears exactly once.
 
 | Site | Agent | Skills | Pass | Machine(s) | Finished | Passed | 402 zeros | Still marked running |
 |---|---|---|---|---|---|---|---|---|
 | gitlab | agent_s3 | noskills | a | cloud-2 | 180 | 133 | 0 | 0 |
 | gitlab | agent_s3 | noskills | b | cloud-2 | 180 | 125 | 0 | 0 |
-| gitlab | os_symphony | noskills | a | cloud-5 | 115 | 77 | 5 | 0 |
-| gitlab | vlaa_gui | noskills | a | cloud-6 | 148 | 97 | 5 | 0 |
+| gitlab | os_symphony | noskills | a | cloud-5 | 180 | 134 | 0 | 0 |
+| gitlab | os_symphony | noskills | b | cloud-2, cloud-5, cloud-6 | 180 | 132 | 0 | 0 |
+| gitlab | vlaa_gui | noskills | a | cloud-6 | 180 | 126 | 0 | 0 |
+| gitlab | vlaa_gui | noskills | b | cloud-6 | 180 | 131 | 0 | 0 |
 | reddit | agent_s3 | noskills | a | cloud-4 | 106 | 80 | 0 | 0 |
 | reddit | agent_s3 | noskills | b | cloud-4 | 106 | 88 | 0 | 0 |
 | reddit | agent_s3 | skills | a | cloud-4 | 80 | 63 | 0 | 0 |
-| reddit | os_symphony | noskills | a | cloud-9 | 106 | 78 | 1 | 0 |
-| reddit | os_symphony | noskills | b | cloud-9 | 6 | 0 | 6 | 2 |
+| reddit | os_symphony | noskills | a | cloud-9 | 106 | 78 | 0 | 0 |
+| reddit | os_symphony | noskills | b | cloud-9 | 106 | 87 | 0 | 0 |
 | reddit | vlaa_gui | noskills | a | cloud-10 | 106 | 81 | 0 | 0 |
 | reddit | vlaa_gui | noskills | b | cloud-10 | 106 | 82 | 0 | 0 |
 | shopping | agent_s3 | noskills | a | cloud-3 | 187 | 102 | 0 | 0 |
-| shopping | agent_s3 | noskills | b | cloud-3 | 79 | 35 | 7 | 2 |
-| shopping | os_symphony | noskills | a | cloud-7 | 151 | 80 | 1 | 0 |
-| shopping | vlaa_gui | noskills | a | cloud-8 | 173 | 86 | 5 | 0 |
+| shopping | agent_s3 | noskills | b | cloud-3 | 187 | 100 | 0 | 0 |
+| shopping | os_symphony | noskills | a | cloud-7 | 187 | 97 | 0 | 0 |
+| shopping | os_symphony | noskills | b | cloud-7 | 187 | 97 | 0 | 0 |
+| shopping | vlaa_gui | noskills | a | cloud-8 | 187 | 97 | 0 | 0 |
+| shopping | vlaa_gui | noskills | b | cloud-8 | 187 | 98 | 0 | 0 |
 | shopping_admin | agent_s3 | noskills | a | cloud-1 | 182 | 119 | 0 | 0 |
 | shopping_admin | agent_s3 | noskills | b | cloud-1 | 182 | 118 | 0 | 0 |
 | shopping_admin | agent_s3 | skills | a | cloud-1, wsl-pc | 172 | 129 | 0 | 0 |
@@ -35,7 +35,7 @@ Finished categories (no-skills passes done, merged at their final state): shoppi
 | shopping_admin | vlaa_gui | noskills | a | cloud-1 | 182 | 113 | 0 | 0 |
 | shopping_admin | vlaa_gui | noskills | b | cloud-1 | 182 | 120 | 0 | 0 |
 | shopping_admin | vlaa_gui | skills | a | cloud-2 | 128 | 93 | 0 | 0 |
-| **total** | | | | | **3584** | **2397** | **30** | **4** |
+| **total** | | | | | **4673** | **3121** | **0** | **0** |
 
 Note: shopping_admin agent_s3 skills pass a: 79 readers ran on wsl-pc (other-agents-runs-3); 45 of them were also run on cloud-1. The user chose to use the wsl-pc results for that pass; cloud-1 imported the 41 it lacked (shown in runs/shopping_admin with machine wsl-pc). Here each wsl-pc run is counted once, from other-agents-runs-3; the 38 cloud-1 duplicates are kept as rows with machine cloud-1.
 Note: the skills passes were stopped on 2026-12-24 when the user said only the no-skills passes are to be run; skills results already finished are kept.

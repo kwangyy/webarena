@@ -60,7 +60,8 @@ def main() -> int:
                      "task_id": int(task), "score": d.get("score"), "status": d.get("agent_status"),
                      "ended_by": d.get("ended_by"), "answer": d.get("answer"), "steps": d.get("steps"),
                      "agent_seconds": d.get("agent_seconds"), "eval_types": d.get("eval_types"),
-                     "grade_error": d.get("grade_error"), "machine": MACHINE})
+                     "grade_error": d.get("grade_error"), "machine": MACHINE,
+                     **{k: d[k] for k in ("usage", "failed_tries_rule") if k in d}})
     # Runs in flight on this machine (claims), so other machines can avoid them.
     try:
         claims = json.load(open(os.path.join(HOME, "state", "running.json")))
@@ -81,8 +82,10 @@ def main() -> int:
     shutil.copy(os.path.join(HOME, "driver.log"), os.path.join(OUT, "driver.log"))
     for n in glob.glob(os.path.join(HOME, "notes", "*.md")):
         shutil.copy(n, os.path.join(OUT, "notes", os.path.basename(n)))
-    for t in ("driver.py", "report.py", "publish.py", "chunk.sh", "SUBAGENT_PROMPT.md", "reset_site.sh", "combos.txt"):
+    for t in ("driver.py", "report.py", "publish.py", "chunk.sh", "SUBAGENT_PROMPT.md", "reset_site.sh", "combos.txt",
+              "usage_log.py", "usage_hook/sitecustomize.py"):
         if os.path.exists(os.path.join(HOME, t)):
+            os.makedirs(os.path.dirname(os.path.join(OUT, "tools", t)), exist_ok=True)
             shutil.copy(os.path.join(HOME, t), os.path.join(OUT, "tools", t))
 
     # Logs of the runs finished since the last publish.

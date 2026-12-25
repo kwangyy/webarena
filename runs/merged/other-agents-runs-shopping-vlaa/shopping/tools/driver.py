@@ -24,6 +24,9 @@ import subprocess
 import sys
 import time
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import usage  # per-run usage logging (usage.py, usage_hook/)
+
 REPO = os.path.expanduser("~/webarena")
 R = os.path.join(REPO, "results", "other_agents")
 HOME = "/root/sh_vlaa_driver"
@@ -45,6 +48,7 @@ MODEL_DOWN = "stopped early: no model call succeeded"
 # Run claims: a run in flight is published as a "running" row (machine + start time) so other machines avoid it.
 MACHINE = "cloud-8"
 RUNNING = os.path.join(HOME, "state", "running.json")
+USAGE_LOGS: dict[tuple, str] = {}  # (agent, task, tag) -> usage log of the run in flight
 
 
 def _claims() -> dict:
@@ -184,12 +188,18 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     f = open(os.path.join(log_dir, f"{task}.log"), "w")
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
+    env, USAGE_LOGS[(agent, task, t)] = usage.run_env(agent, task, t)
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=env)
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
+    if has_result(agent, task, t):  # before unclaim: it publishes in the background
+        try:
+            usage.add_to_result(os.path.join(tdir(agent, task, t), "result.json"), USAGE_LOGS.pop((agent, task, t)))
+        except Exception as exc:  # logging must never stop the benchmark
+            log(f"usage not recorded for {agent} {t} task {task}: {exc!r}")
     unclaim(agent, task, t)
     if has_result(agent, task, t):
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
