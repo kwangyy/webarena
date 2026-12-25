@@ -837,3 +837,5 @@
 2026-12-25 01:28:50 started dockerd
 2026-12-25 01:28:50 chunk start (launch window 2100s)
 2026-12-25 01:29:00 start vlaa_gui sh_noskills_b_w task 589
+2026-12-25 01:59:13 done  vlaa_gui sh_noskills_b_w task 589: score=0.0 status=timeout
+2026-12-25 01:59:13 start vlaa_gui sh_noskills_b_w task 653
