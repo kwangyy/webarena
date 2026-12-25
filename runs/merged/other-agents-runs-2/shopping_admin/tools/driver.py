@@ -22,6 +22,9 @@ import json
 import os
 import shutil
 import subprocess
+sys_path_home = __import__('os').path.dirname(__import__('os').path.abspath(__file__))
+import sys as _sys; _sys.path.insert(0, sys_path_home)
+import usage_summary
 import sys
 import time
 
@@ -209,14 +212,22 @@ def launch(agent: str, task: int, t: str, opts: list[str]) -> subprocess.Popen:
     f = open(os.path.join(log_dir, f"{task}.log"), "w")
     log(f"start {agent} {t} task {task}")
     claim(agent, task, t)
+    usage_log = os.path.join(log_dir, f"{task}.usage.jsonl")
+    if os.path.exists(usage_log):
+        os.remove(usage_log)  # a retry starts a fresh log
     return subprocess.Popen([PY, RUN_TASK, str(task), "--agent", agent, "--tag", t, *opts],
-                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+                            cwd=REPO, stdout=f, stderr=subprocess.STDOUT, env=usage_summary.run_env(usage_log))
 
 
 def finished(agent: str, task: int, t: str, tries: dict, writer: bool = False) -> str:
     """After a run ends: 'ok', 'retry' or 'gaveup'."""
     unclaim(agent, task, t)
     if has_result(agent, task, t):
+        try:
+            usage_summary.add_to_result(os.path.join(tdir(agent, task, t), "result.json"),
+                                        os.path.join(R, agent, f"_parallel_logs_{t}", f"{task}.usage.jsonl"))
+        except Exception as e:
+            log(f"usage summary failed for {agent} {t} task {task}: {e}")
         st = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("agent_status")
         sc = json.load(open(os.path.join(tdir(agent, task, t), "result.json"))).get("score")
         log(f"done  {agent} {t} task {task}: score={sc} status={st}")
