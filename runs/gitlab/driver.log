@@ -863,3 +863,6 @@
 2026-12-25 05:41:18 start vlaa_gui gl_noskills_b_w task 810
 2026-12-25 05:44:30 done  vlaa_gui gl_noskills_b_w task 810: score=0.0 status=completed
 2026-12-25 05:44:30 start vlaa_gui gl_noskills_b_w task 811
+2026-12-25 05:49:26 done  vlaa_gui gl_noskills_b_w task 811: score=0.0 status=completed
+2026-12-25 05:49:26 === vlaa_gui noskills pass b: done
+2026-12-25 05:49:26 ALL DONE
