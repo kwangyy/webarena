@@ -526,3 +526,5 @@
 2026-12-24 20:54:14 start os_symphony rd_noskills_b_w task 735
 2026-12-25 03:25:07 user approved rerunning only task 735 of pass b (cut off by a container restart); site reset by hand, other 94 writers kept
 2026-12-25 03:25:08 cleared stale run claims: os_symphony/735_rd_noskills_b_w
+2026-12-25 03:25:08 chunk start (launch window 2100s)
+2026-12-25 03:25:08 start os_symphony rd_noskills_b_w task 735
