@@ -14,3 +14,4 @@
 - noskills b writers 509, 510: timeouts in both passes. 438: timeout in b, 1 in a. 508: 1 in b (1599 s), timeout in a.
 - noskills b: 516, 517 = 1 (positions 9 and 10 in Emma's wishlist); 518-520 = 0 with the product added, at positions 11-13, so on page 2. Confirms the 10-per-page cause. 521 and 528 = 0 in both passes; b answers not read yet.
 - noskills b 528-531 = 0 again: agent wrote 'broke after only three days of use' (grader wants 'it broke after three days of use'). 528, 530, 531 had the right order id and amount; 529 again the wrong order (161, 56.35 instead of 148, 169.95). b 521 = 0: same guest-address newsletter subscription as in a.
+- noskills b: at 25 Dec 05:00Z (midnight store time) the shop's own daily job sales_clean_quotes deleted expired 2023 carts (quote_item 571 -> 21) between writers 585 and 586. Emma's active cart stayed; orders, wishlist, reviews unaffected. Normal site behaviour, not caused by the agent.
