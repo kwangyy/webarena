@@ -1,6 +1,6 @@
 # No-skills runs: harness comparison
 
-Built 2026-12-25 from ALL_RESULTS.jsonl (in this folder): one row per run from all 10 results branches and the wsl-pc runs, merged at other-agents-runs 5d1c8d25. Every number below can be recomputed from it: a task passed when score >= 1; cost is the row's cost_usd (from the usage block in the run's result.json; null where nothing was logged). Only the no-skills setting, passes a and b, sites GitLab, Reddit, Shopping and Shopping admin. The full branches (scripts, logs, trajectories) are kept in the history of this branch before the commit that trimmed it, and in the user's archive.
+Built 2026-12-25 from ALL_RESULTS.jsonl (in this folder): one row per run from all 10 results branches and the wsl-pc runs, merged at other-agents-runs 5d1c8d25. Every number below can be recomputed from it: a task passed when score >= 1; cost is the row's cost_usd (from the usage block in the run's result.json; null where nothing was logged). Only the no-skills setting, passes a and b, sites GitLab, Reddit, Shopping, Shopping admin and GitLab + Wikipedia (tasks 556-561, added 2026-12-26). The full branches (scripts, logs, trajectories) are kept in the history of this branch before the commit that trimmed it, and in the user's archive.
 
 ## Setup
 
@@ -25,9 +25,12 @@ Built 2026-12-25 from ALL_RESULTS.jsonl (in this folder): one row per run from a
 | Shopping admin (182) | agent_s3 | 119/182 | 118/182 | 65.1% |
 | Shopping admin (182) | os_symphony | 118/182 | 112/182 | 63.2% |
 | Shopping admin (182) | vlaa_gui | 113/182 | 120/182 | 64.0% |
-| **All sites (655)** | **agent_s3** | **434/655** | **431/655** | **66.0%** |
-| **All sites (655)** | **os_symphony** | **427/655** | **428/655** | **65.3%** |
-| **All sites (655)** | **vlaa_gui** | **417/655** | **431/655** | **64.7%** |
+| GitLab + Wikipedia (6) | agent_s3 | 3/6 | 4/6 | 58.3% |
+| GitLab + Wikipedia (6) | os_symphony | 3/6 | 3/6 | 50.0% |
+| GitLab + Wikipedia (6) | vlaa_gui | 3/6 | 4/6 | 58.3% |
+| **All sites (661)** | **agent_s3** | **437/661** | **435/661** | **66.0%** |
+| **All sites (661)** | **os_symphony** | **430/661** | **431/661** | **65.1%** |
+| **All sites (661)** | **vlaa_gui** | **420/661** | **435/661** | **64.7%** |
 
 ## Cost per run (logged runs only)
 
@@ -47,11 +50,14 @@ Usage logging started on 2026-12-23/24 and at different times on each machine, s
 | Shopping admin | agent_s3 | 364 | 0 | none logged | none logged |
 | Shopping admin | os_symphony | 364 | 0 | none logged | none logged |
 | Shopping admin | vlaa_gui | 364 | 0 | none logged | none logged |
-| **All sites** | **agent_s3** | **1310** | **313** | **23.71** | **0.076** |
-| **All sites** | **os_symphony** | **1310** | **581** | **50.72** | **0.087** |
-| **All sites** | **vlaa_gui** | **1310** | **529** | **36.49** | **0.069** |
+| GitLab + Wikipedia | agent_s3 | 12 | 0 | none logged | none logged |
+| GitLab + Wikipedia | os_symphony | 12 | 0 | none logged | none logged |
+| GitLab + Wikipedia | vlaa_gui | 12 | 0 | none logged | none logged |
+| **All sites** | **agent_s3** | **1322** | **313** | **23.71** | **0.076** |
+| **All sites** | **os_symphony** | **1322** | **581** | **50.72** | **0.087** |
+| **All sites** | **vlaa_gui** | **1322** | **529** | **36.49** | **0.069** |
 
-Nothing was logged for the Shopping admin no-skills passes: they finished before per-run logging existed there (it started on 2026-12-24 06:25 UTC, during the agent_s3 skills pass, whose runs average $0.087 per logged run). Reddit agent_s3 has 12 logged runs only.
+Nothing was logged for the Shopping admin no-skills passes: they finished before per-run logging existed there (it started on 2026-12-24 06:25 UTC, during the agent_s3 skills pass, whose runs average $0.087 per logged run). Reddit agent_s3 has 12 logged runs only. Nothing was logged for GitLab + Wikipedia either.
 
 ## Known caveats
 
@@ -64,3 +70,4 @@ From the run notes under runs/merged/<branch>/<site>/notes/ unless marked otherw
 - Shopping wishlist tasks: the grader reads only page 1 of the wishlist (10 items, oldest first), so items added by earlier runs push new ones off it; 516-520 scored 0 although the item was added (shopping-os notes, findings_for_final_report.md).
 - Refund tasks graded on an exact phrase: reported by the coordinating session; not found in the merged run notes.
 - Shopping admin agent_s3 skills and other skills passes are not part of this comparison.
+- GitLab + Wikipedia (tasks 556-561, wsl-pc): the prompt does not give Wikipedia's address and says to stay on the start site, and none of the 36 run logs mentions Wikipedia, so these scores measure GitLab use. With 6 tasks per pass, one task is 16.7 points. os_symphony hit the 30-minute limit once in each pass (559 in a, 560 in b). The 17 map tasks were not run.
